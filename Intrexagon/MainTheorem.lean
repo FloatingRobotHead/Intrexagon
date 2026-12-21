@@ -1,8 +1,15 @@
-import Intrexagon.AngularGeometry
-import Intrexagon.Topology
-import Intrexagon.TrefoilGeometry
+module
+
+import all Mathlib.Basic.Real.Basic
+
+public import Intrexagon.AngularGeometry
+public import Intrexagon.Topology
+public import Intrexagon.TrefoilGeometry
 
 @[expose] public section
+
+set_option backward.isDefEq.respectTransparency false
+set_option backward.defeqAttrib.useBackward true
 
 /-! ## WildIntrexagon -/
 section

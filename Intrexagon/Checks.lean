@@ -1,6 +1,13 @@
-import Intrexagon.Construction
+module
+
+import all Mathlib.Basic.Real.Basic
+
+public import Intrexagon.Construction
 
 @[expose] public section
+
+set_option backward.isDefEq.respectTransparency false
+set_option backward.defeqAttrib.useBackward true
 
 /-! ## CheckMilestones -/
 section

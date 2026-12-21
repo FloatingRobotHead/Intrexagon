@@ -1,8 +1,15 @@
-import Intrexagon.MainTheorem
-import Intrexagon.TrefoilGeometry
-import Mathlib.Data.Nat.Find
+module
+
+import all Mathlib.Basic.Real.Basic
+
+public import Intrexagon.MainTheorem
+public import Intrexagon.TrefoilGeometry
+public import Mathlib.Data.Nat.Find
 
 @[expose] public section
+
+set_option backward.isDefEq.respectTransparency false
+set_option backward.defeqAttrib.useBackward true
 
 /-! ## Intrexagon.RationalBounds -/
 section

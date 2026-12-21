@@ -1,0 +1,121 @@
+version: "v0.4"
+project:
+  name: "The Intrexagon theorem for all knots"
+  description: >-
+    A Lean formalization that every nontrivial continuous embedding of a circle
+    into Euclidean three-space contains six points in cyclic order whose
+    consecutive straight chords form an embedded trefoil of either handedness.
+    No tameness, smoothness, analyticity or rectifiability is assumed, so the
+    theorem includes wild knots. Nontriviality and the trefoil conclusion are
+    expressed using ambient isotopies with jointly continuous forward and
+    inverse maps. The six vertices lie on the original embedding.
+  authors: ["Gabriel Aiden"]
+  responsible_maintainers: ["Gabriel Aiden"]
+  license: "Apache-2.0"
+classification:
+  arxiv: ["math.GT"]
+  msc2020: ["57K10", "68V15"]
+sources:
+  - title: "The Intrexagon theorem for all knots: project statement and proof account"
+    authors: ["Gabriel Aiden"]
+    type: "other"
+    relationship: "other"
+    location: "MATHEMATICS.md; Intrexagon/MainTheorem.lean"
+    note: >-
+      Project account of the full continuous-embedding claim and its Lean
+      development. This is not an independently refereed publication or a
+      priority certification. The source-based classification below records
+      the existing inscribed-trefoil literature; the proof is not represented
+      as a formalization of either cited paper's proof.
+  - title: "Inscribed Trefoil Knots"
+    authors: ["Cole Hugelmeyer"]
+    type: "paper"
+    id: "arXiv:1804.09818"
+    location: "https://arxiv.org/abs/1804.09818"
+    relationship: "adapts"
+    note: >-
+      Direct precedent for the cyclic six-vertex inscribed-trefoil conclusion.
+      The submitted theorem extends its scope by dropping analyticity,
+      nonvanishing derivative and the nonzero quadratic Conway-coefficient
+      hypothesis, and admitting wild embeddings. This relationship records
+      extension of the result, not reuse of that paper's proof.
+  - title: "Smooth Knots with Odd Quadratic Term of the Conway Polynomial Have Inscribed Trefoils"
+    authors: ["Jonah Yoshida"]
+    type: "paper"
+    id: "arXiv:2410.05543"
+    location: "https://arxiv.org/abs/2410.05543"
+    relationship: "background"
+    note: >-
+      Smooth-knot result with an odd quadratic Conway coefficient, and a
+      both-handedness result in the analytic case. This submission claims
+      existence of either handedness, not both, and does not formalize that paper.
+related_formalizations:
+  - id: "https://github.com/FloatingRobotHead/Intrexagon/tree/54235e537557f6317a0af946a19264a648c1aed6"
+    authors: ["Gabriel Aiden"]
+    relationship: "builds-on"
+    note: >-
+      Exact public baseline of the full proof. This package splits existing
+      consolidated sections into module-format files, adds a standalone
+      Challenge/Solution pair and metadata. Proof and definition bodies are preserved; module-migration.json records
+      section hashes, and compatibility-edits.json records visibility changes.
+      All substantive Lean proof sources are included in this repository.
+  - id: "https://github.com/Toolbloxindex/solved-problems"
+    authors: ["Tomás Correia"]
+    relationship: "adapts"
+    note: >-
+      Inherited attribution for the knot-complement argument in the Topology
+      section: release v0.0.202612030029, results/mo-202487/proof.lean,
+      Apache-2.0. The original attribution and license notice are retained.
+      The historical upstream release identity has not been independently
+      authenticated during packaging. The adapted source is included here.
+status:
+  scope: >-
+    One compared endpoint, PalomarIntrexagon.universal_intrexagon, states the
+    full theorem for all nontrivial continuous circle embeddings, including
+    wild knots. Additional source lemmas and examples support or accompany
+    this endpoint; they are not separately advertised registration claims.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "OpenAI ChatGPT; complete historical model identifiers not recorded"
+        - "OpenAI Codex, GPT-6; Palomar package preparation"
+      framework: "ChatGPT and Codex"
+      tool_setup: >-
+        Substantial AI assistance in mathematical development, Lean code,
+        proof adaptation, compilation, verification and documentation.
+      prompting_notes: >-
+        Gabriel Aiden directed development of the full theorem and requested
+        its submission to Palomar. This package preserves the existing proof
+        section bodies while satisfying the source-layout requirements.
+  notes: >-
+    Historical costs and complete model/contribution records are not available.
+    No complete line-by-line human review is asserted.
+fidelity:
+  divergences: >-
+    Knots are represented by continuous period-one real lifts injective on
+    [0,1), equivalent to parametrizing an embedded circle. Ambient isotopy is
+    explicit, not merely complement equivalence. The polygon uses half-open
+    straight edges so shared endpoints are represented once. The adapter
+    retains the curve and all its fields and introduces no additional
+    hypothesis. No assertion of both trefoil handednesses is made.
+review:
+  status: "self-assessed"
+  reviewers: []
+  notes: >-
+    Package preparation includes source-preservation checks and reproducible
+    compilation. Commit-specific full mechanical verification is recorded by
+    the pinned Palomar workflow. See VALIDATION.md for checks and limits.
+    No independent human referee report, novelty certification or completed
+    Palomar registration is claimed by this metadata.
+alignment:
+  namespace: "PalomarIntrexagon"
+  statements:
+    - source: "Every nontrivial continuous knot contains an inscribed trefoil hexagon"
+      lean: "PalomarIntrexagon.universal_intrexagon"
+      module: "Solution"
+      status: "proved"
+      note: "Direct application of Tame.universal_intrexagon; no tameness assumption."

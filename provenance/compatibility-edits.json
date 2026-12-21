@@ -1,0 +1,242 @@
+[
+  {
+    "file": "Intrexagon/TrefoilGeometry/Part01.lean",
+    "old": "private noncomputable def coord :=",
+    "new": "noncomputable def coord :=",
+    "reason": "Make a helper used in the public exposed interface visible."
+  },
+  {
+    "file": "Intrexagon/TrefoilGeometry/Part02.lean",
+    "old": "private def chart := frameMap (standardVertices 0) (standardVertices 1)",
+    "new": "def chart := frameMap (standardVertices 0) (standardVertices 1)",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/TrefoilGeometry/Part02.lean",
+    "old": "private def screen : Space \u2192\u2097[\u211d] Space where",
+    "new": "def screen : Space \u2192\u2097[\u211d] Space where",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/TrefoilGeometry/Part02.lean",
+    "old": "private def alignment : Space \u2243\u2097[\u211d] Space :=",
+    "new": "def alignment : Space \u2243\u2097[\u211d] Space :=",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/TrefoilGeometry/Part01.lean",
+    "old": "private noncomputable def weight (h : Fin 6 \u2192 \u211d) (i : Fin 6) (s : \u211d) : \u211d :=",
+    "new": "noncomputable def weight (h : Fin 6 \u2192 \u211d) (i : Fin 6) (s : \u211d) : \u211d :=",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/TrefoilGeometry/Part01.lean",
+    "old": "private noncomputable def canon (i : Fin 6) (s : Time) : Fin 6 \u00d7 Ico (0:\u211d) 1 :=",
+    "new": "noncomputable def canon (i : Fin 6) (s : Time) : Fin 6 \u00d7 Ico (0:\u211d) 1 :=",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/TrefoilGeometry/Part01.lean",
+    "old": "private abbrev M := Matrix (Fin 3) (Fin 3) \u211d",
+    "new": "abbrev M := Matrix (Fin 3) (Fin 3) \u211d",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/TrefoilGeometry/Part01.lean",
+    "old": "private abbrev V := Fin 3 \u2192 \u211d",
+    "new": "abbrev V := Fin 3 \u2192 \u211d",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/TrefoilGeometry/Part01.lean",
+    "old": "private noncomputable def reflect (m : Bool) : M := diagonal ![1,1,if m then -1 else 1]",
+    "new": "noncomputable def reflect (m : Bool) : M := diagonal ![1,1,if m then -1 else 1]",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/TrefoilGeometry/Part01.lean",
+    "old": "private noncomputable def deformable (A : M) : Prop :=",
+    "new": "noncomputable def deformable (A : M) : Prop :=",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/TrefoilGeometry/Part01.lean",
+    "old": "private def xz (x z : \u211d) : M :=",
+    "new": "def xz (x z : \u211d) : M :=",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/TrefoilGeometry/Part01.lean",
+    "old": "private def yz (y z : \u211d) : M :=",
+    "new": "def yz (y z : \u211d) : M :=",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/TrefoilGeometry/Part01.lean",
+    "old": "private def familyHomeo (f g : Time \u2192 Plane \u2192 Plane)",
+    "new": "def familyHomeo (f g : Time \u2192 Plane \u2192 Plane)",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/LocalGeometry/Part03.lean",
+    "old": "private structure Sides (X : Type) [TopologicalSpace X] where",
+    "new": "structure Sides (X : Type) [TopologicalSpace X] where",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/LocalGeometry/Part02.lean",
+    "old": "private def stationary {t : \u2115 \u2192 \u211d} (hh : AtPlane J K p h 0 y) :",
+    "new": "def stationary {t : \u2115 \u2192 \u211d} (hh : AtPlane J K p h 0 y) :",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/LocalGeometry/Part02.lean",
+    "old": "private def Matches (f : T \u2192 V) (z h : T \u2192 \u211d) (p : \u211d \u00d7 V) (b : \u211d) : Prop :=",
+    "new": "def Matches (f : T \u2192 V) (z h : T \u2192 \u211d) (p : \u211d \u00d7 V) (b : \u211d) : Prop :=",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/LocalGeometry/Part01.lean",
+    "old": "private def normalize (c h : Z \u2192 \u211d) (cc : Continuous c) (ch : Continuous h)",
+    "new": "def normalize (c h : Z \u2192 \u211d) (cc : Continuous c) (ch : Continuous h)",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/LocalGeometry/Part01.lean",
+    "old": "private def penalty (f : T \u2192 M) (z h : T \u2192 \u211d) (u : M) (a b : \u211d) (i : T) :=",
+    "new": "def penalty (f : T \u2192 M) (z h : T \u2192 \u211d) (u : M) (a b : \u211d) (i : T) :=",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/LocalGeometry/Part01.lean",
+    "old": "private def enlarge (s : \u211d) (x : Pt) : Pt := (s*x.1,x.2)",
+    "new": "def enlarge (s : \u211d) (x : Pt) : Pt := (s*x.1,x.2)",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/LocalGeometry/Part05.lean",
+    "old": "private def outgoing (A : \u03b9 \u2192 Set P) (t u : Finset \u03b9) :=",
+    "new": "def outgoing (A : \u03b9 \u2192 Set P) (t u : Finset \u03b9) :=",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/Topology/Part03.lean",
+    "old": "private abbrev RearData := (Fin 6 \u2192 \u211d) \u00d7 LineParam \u00d7 (Fin 3 \u2192 Time)",
+    "new": "abbrev RearData := (Fin 6 \u2192 \u211d) \u00d7 LineParam \u00d7 (Fin 3 \u2192 Time)",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/Topology/Part03.lean",
+    "old": "private def startAt (K : Knot) (P : Set Space) (r : Bool) (a q : \u211a) : Set \u211d :=",
+    "new": "def startAt (K : Knot) (P : Set Space) (r : Bool) (a q : \u211a) : Set \u211d :=",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/Topology/Part02.lean",
+    "old": "private abbrev Contact := Option (Fin 3 \u2192 Bool)",
+    "new": "abbrev Contact := Option (Fin 3 \u2192 Bool)",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/Topology/Part02.lean",
+    "old": "private def fits (P : Set Space) (i j : Fin 4) (l : Fin 3) (m : Fin 4)",
+    "new": "def fits (P : Set Space) (i j : Fin 4) (l : Fin 3) (m : Fin 4)",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/Topology/Part02.lean",
+    "old": "private def castFrame {\u03c4 \u03c4' : \u211d} (e : \u03c4 = \u03c4') (x : FrameBase \u03c4) : FrameBase \u03c4' := e \u25b8 x",
+    "new": "def castFrame {\u03c4 \u03c4' : \u211d} (e : \u03c4 = \u03c4') (x : FrameBase \u03c4) : FrameBase \u03c4' := e \u25b8 x",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/Topology/Part02.lean",
+    "old": "private def strictRates (v d : Coeff) (x y : \u211d) : Prop :=",
+    "new": "def strictRates (v d : Coeff) (x y : \u211d) : Prop :=",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/Topology/Part01.lean",
+    "old": "private noncomputable abbrev partAt (x a : X) := connectedComponentIn {x}\u1d9c a",
+    "new": "noncomputable abbrev partAt (x a : X) := connectedComponentIn {x}\u1d9c a",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/Topology/Part01.lean",
+    "old": "private def cuts (a b c : X) : Set X :=",
+    "new": "def cuts (a b c : X) : Set X :=",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/Topology/Part01.lean",
+    "old": "private def frameOp (A U W Z : Space) : Space \u2192L[\u211d] Space :=",
+    "new": "def frameOp (A U W Z : Space) : Space \u2192L[\u211d] Space :=",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/Topology/Part01.lean",
+    "old": "private def color {d : \u2115} (a : \u211d) : ZMod d := if a < 0 then 1 else 0",
+    "new": "def color {d : \u2115} (a : \u211d) : ZMod d := if a < 0 then 1 else 0",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/Topology/Part01.lean",
+    "old": "private def modelLinear : Point \u2192\u2097[\u211d] Space where",
+    "new": "def modelLinear : Point \u2192\u2097[\u211d] Space where",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/Topology/Part01.lean",
+    "old": "private def sliceMap (x y z : Model.Point) : (\u211d \u00d7 \u211d) \u2192\u1d43[\u211d] Model.Point :=",
+    "new": "def sliceMap (x y z : Model.Point) : (\u211d \u00d7 \u211d) \u2192\u1d43[\u211d] Model.Point :=",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/Topology/Part04.lean",
+    "old": "private def rawCols (z : TestPoint D.\u03c4) :=",
+    "new": "def rawCols (z : TestPoint D.\u03c4) :=",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/Topology/Part06.lean",
+    "old": "private def wave (t : \u211d) := min (4*t-1) (3-4*t)",
+    "new": "def wave (t : \u211d) := min (4*t-1) (3-4*t)",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/Topology/Part06.lean",
+    "old": "private def band (r d : \u211d) := max 0 (2*r-d) / r",
+    "new": "def band (r d : \u211d) := max 0 (2*r-d) / r",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/Topology/Part06.lean",
+    "old": "private def turn (r \u03b8 : \u211d) (z : \u2102) : \u2102 :=",
+    "new": "def turn (r \u03b8 : \u211d) (z : \u2102) : \u2102 :=",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/Topology/Part06.lean",
+    "old": "private def swing (r \u03b8 : \u211d \u2192 \u211d) (s : Time) (p : E) : E :=",
+    "new": "def swing (r \u03b8 : \u211d \u2192 \u211d) (s : Time) (p : E) : E :=",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/Topology/Part06.lean",
+    "old": "private def shift (a b x : \u211d) :=",
+    "new": "def shift (a b x : \u211d) :=",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/Topology/Part06.lean",
+    "old": "private def adj (a b : \u211d) (z : \u2102) : \u2102 := z + \u2191(shift a b z.re - z.re)",
+    "new": "def adj (a b : \u211d) (z : \u2102) : \u2102 := z + \u2191(shift a b z.re - z.re)",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  },
+  {
+    "file": "Intrexagon/Topology/Part06.lean",
+    "old": "private def triangle : Fin 3 \u2192 Space := ![!\u2082[0,0,0], !\u2082[0,1,0], !\u2082[0,0,1]]",
+    "new": "def triangle : Fin 3 \u2192 Space := ![!\u2082[0,0,0], !\u2082[0,1,0], !\u2082[0,0,1]]",
+    "reason": "Expose helper required by module-format public definitions; body unchanged."
+  }
+]

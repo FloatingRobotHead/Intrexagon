@@ -1,6 +1,7 @@
-name = "TameIntrexagonComplete"
-defaultTargets = ["Intrexagon"]
-leanOptions = {maxHeartbeats = 1400000}
+name = "Intrexagon"
+defaultTargets = ["Intrexagon", "Challenge", "Solution"]
+[leanOptions]
+maxHeartbeats = 1400000
 
 [[lean_lib]]
 name = "Intrexagon"
@@ -10,3 +11,10 @@ roots = ["Intrexagon.Checks"]
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4.git"
 rev = "v4.36.0"
+
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
