@@ -3,6 +3,7 @@ module
 import all Mathlib.Basic.Real.Basic
 
 public import Intrexagon.Construction
+public meta import Intrexagon.Construction
 
 @[expose] public section
 

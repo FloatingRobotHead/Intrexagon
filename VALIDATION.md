@@ -1,5 +1,11 @@
 # Verification of this package
 
+All 31 packaged Lean files compiled successfully with Lean 4.36.0 during
+preparation. `validation/local-build.json` records the source and dependency
+hashes, compilation times and log hashes. The standalone Solution axiom audit
+is retained in `validation/axioms.txt` and lists only the three permitted
+standard axioms. Source preservation and metadata-schema checks passed.
+
 This package selects one full-theorem endpoint in `comparator.json`.
 `Challenge.lean` has one intentional proof hole and imports only Mathlib.
 The Solution applies the existing full theorem, with no added hypothesis.

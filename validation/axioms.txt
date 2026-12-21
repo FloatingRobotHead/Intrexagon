@@ -1,0 +1,4 @@
+'PalomarIntrexagon.universal_intrexagon' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem PalomarIntrexagon.universal_intrexagon : ∀ (K : PalomarIntrexagon.Knot),
+  ¬PalomarIntrexagon.IsUnknot (Set.range K.curve) → PalomarIntrexagon.HasTrefoilHexagon K :=
+<not imported>
