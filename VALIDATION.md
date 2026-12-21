@@ -14,7 +14,7 @@ below 10,000 lines. The standalone Challenge is below 300 lines and 32 KiB.
 To rebuild every source with bounded concurrency:
 
 ```sh
-lake env python3 scripts/rebuild.py --jobs 3
+lake env python3 scripts/rebuild.py --jobs 2
 ```
 
 This writes source and dependency hashes, timings and diagnostics under

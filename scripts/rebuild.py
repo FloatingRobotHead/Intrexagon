@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Compile every packaged Lean module with bounded parallelism.
 
-Run: lake env python3 scripts/rebuild.py --jobs 4
+Run: lake env python3 scripts/rebuild.py --jobs 2
 This is an additional reproducibility check, not a replacement for Comparator.
 Outputs and logs stay under .lake/palomar-check. No historical objects are used.
 """
@@ -11,7 +11,7 @@ import subprocess, time
 
 root = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser(description=__doc__)
-parser.add_argument('--jobs', type=int, default=4)
+parser.add_argument('--jobs', type=int, default=2)
 parser.add_argument('--resume', action='store_true', help='reuse only objects with matching source and dependency hashes')
 args = parser.parse_args()
 if args.jobs < 1:
@@ -29,7 +29,7 @@ topo = graphlib.TopologicalSorter(graph)
 topo.prepare()
 env = os.environ.copy()
 env['LEAN_PATH'] = str(objects) + os.pathsep + env.get('LEAN_PATH', '')
-env['LEAN_NUM_THREADS'] = '1'
+env['LEAN_NUM_THREADS'] = '4'
 results = {}
 cached = {}
 record_path = dest / 'build.json'
@@ -47,7 +47,7 @@ def build(m):
     if (old.get('exit') == 0 and all(old.get(k) == v for k,v in signature.items())
             and obj.exists() and old.get('olean_sha256') == sha(obj)):
         return old
-    argv = ['lean', '-j1', '-DmaxHeartbeats=1400000', '-R', '.',
+    argv = ['lean', '-j4', '-DmaxHeartbeats=1400000', '-R', '.',
             str(source.relative_to(root)), '-o', str(obj)]
     log = logs / (m + '.log')
     start = time.monotonic()

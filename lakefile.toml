@@ -5,7 +5,37 @@ maxHeartbeats = 1400000
 
 [[lean_lib]]
 name = "Intrexagon"
-roots = ["Intrexagon.Checks"]
+roots = [
+  "Intrexagon.AngularGeometry",
+  "Intrexagon.AngularGeometry.Part01",
+  "Intrexagon.AngularGeometry.Part02",
+  "Intrexagon.Checks",
+  "Intrexagon.Construction",
+  "Intrexagon.Foundations",
+  "Intrexagon.Foundations.Part01",
+  "Intrexagon.Foundations.Part02",
+  "Intrexagon.Foundations.Part03",
+  "Intrexagon.Foundations.Part04",
+  "Intrexagon.LocalGeometry",
+  "Intrexagon.LocalGeometry.Part01",
+  "Intrexagon.LocalGeometry.Part02",
+  "Intrexagon.LocalGeometry.Part03",
+  "Intrexagon.LocalGeometry.Part04",
+  "Intrexagon.LocalGeometry.Part05",
+  "Intrexagon.LocalGeometry.Part06",
+  "Intrexagon.LocalGeometry.Part07",
+  "Intrexagon.MainTheorem",
+  "Intrexagon.Topology",
+  "Intrexagon.Topology.Part01",
+  "Intrexagon.Topology.Part02",
+  "Intrexagon.Topology.Part03",
+  "Intrexagon.Topology.Part04",
+  "Intrexagon.Topology.Part05",
+  "Intrexagon.Topology.Part06",
+  "Intrexagon.TrefoilGeometry",
+  "Intrexagon.TrefoilGeometry.Part01",
+  "Intrexagon.TrefoilGeometry.Part02"
+]
 
 [[require]]
 name = "mathlib"
