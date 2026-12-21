@@ -4,11 +4,11 @@
 
 This work arose from collaboration with:
 
-- Dimos Goundaroulis
-- Jason Cantarella
 - De Witt Sumners
-- Guy Nir
+- Dimos Goundaroulis
 - Erez Aiden
+- Guy Nir
+- Jason Cantarella
 
 
 ## Palomar submission
