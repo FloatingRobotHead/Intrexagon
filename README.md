@@ -1,5 +1,10 @@
 # The intrexagon theorem
 
+**Working draft:** The universal theorem passed the full Palomar preflight at
+`d7c83a41901d270b1c0ec6c8c7d7cdbb70ca814b`. The corollary modules in
+this branch currently fail the Solution build; its seven-claim comparator has
+not passed. This branch must not be submitted as a verified package.
+
 - For every nontrivial knot in ℝ³, there exist six distinct points on the knot such that connecting them by straight segments in the order they appear on the knot, and closing the polygon, forms an inscribed hexagonal trefoil.
 
 
