@@ -39,16 +39,6 @@ sources:
       nonvanishing derivative and the nonzero quadratic Conway-coefficient
       hypothesis, and admitting wild embeddings. This relationship records
       extension of the result, not reuse of that paper's proof.
-related_formalizations:
-  - id: "https://github.com/FloatingRobotHead/Intrexagon/tree/54235e537557f6317a0af946a19264a648c1aed6"
-    authors: ["Gabriel Aiden"]
-    relationship: "builds-on"
-    note: >-
-      Exact public baseline of the full proof. This package splits existing
-      consolidated sections into module-format files, adds a standalone
-      Challenge/Solution pair and metadata. Proof and definition bodies are preserved; module-migration.json records
-      section hashes, and compatibility-edits.json records visibility changes.
-      All substantive Lean proof sources are included in this repository.
 status:
   scope: >-
     One compared endpoint, PalomarIntrexagon.universal_intrexagon, states the
