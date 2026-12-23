@@ -6,7 +6,10 @@ project:
     three-space contains an inscribed hexagonal trefoil. One can choose six
     points on the knot so that joining them by straight segments in the order
     they occur forms an embedded trefoil. The theorem includes wild knots
-    and requires no smoothness or other regularity assumption.
+    and requires no smoothness or other regularity assumption. From the
+    inscribed hexagon we prove strict Fáry–Milnor total curvature, a
+    nondegenerate segment in the explicitly defined second hull, and a
+    plane with six separated contacts and six distinct knot points.
   authors: ["Gabriel Aiden", "Erez Aiden", "Jason Cantarella", "Dimos Gkountaroulis", "Guy Nir", "DeWitt Sumners"]
   responsible_maintainers: ["Gabriel Aiden"]
   license: "Apache-2.0"
@@ -14,17 +17,6 @@ classification:
   arxiv: ["math.GT"]
   msc2020: ["57K10", "68V15"]
 sources:
-  - title: "The Intrexagon theorem for all knots: project statement and proof account"
-    authors: ["Gabriel Aiden", "Erez Aiden", "Jason Cantarella", "Dimos Gkountaroulis", "Guy Nir", "DeWitt Sumners"]
-    type: "other"
-    relationship: "other"
-    location: "MATHEMATICS.md; Intrexagon/MainTheorem.lean"
-    note: >-
-      Project account of the full continuous-embedding claim and its Lean
-      development. This is not an independently refereed publication or a
-      priority certification. The source-based classification below records
-      the earlier inscribed-trefoil result; the proof is not represented
-      as a formalization of that paper's proof.
   - title: "Inscribed Trefoil Knots"
     authors: ["Cole Hugelmeyer"]
     type: "paper"
@@ -39,10 +31,11 @@ sources:
       extension of the result, not reuse of that paper's proof.
 status:
   scope: >-
-    One compared endpoint, PalomarIntrexagon.universal_intrexagon, states the
-    full theorem for all nontrivial continuous circle embeddings, including
-    wild knots. Additional source lemmas and examples support or accompany
-    this endpoint; they are not separately advertised registration claims.
+    Seven compared endpoints state the universal inscribed-trefoil theorem
+    and six corollary declarations in three families: strict polygonal total
+    curvature, the second hull and its segment/contact formulation, and a
+    six-contact plane with six distinct coplanar knot points. All quantify over
+    nontrivial continuous knots without tameness, including wild knots.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -90,3 +83,15 @@ alignment:
       module: "Solution"
       status: "proved"
       note: "Direct application of Tame.universal_intrexagon; no tameness assumption."
+    - source: "Strict Fáry–Milnor total curvature for every nontrivial continuous knot"
+      lean: "PalomarIntrexagon.Curvature.fary_milnor"
+      module: "Solution"
+      status: "proved"
+    - source: "The second hull is nonempty and contains a nondegenerate segment, with plane contacts"
+      lean: "PalomarIntrexagon.ClassicalKnots.second_hull"
+      module: "Solution"
+      status: "proved"
+    - source: "Six separated plane contacts and six distinct coplanar knot points"
+      lean: "PalomarIntrexagon.ClassicalKnots.milnor_six_intersections"
+      module: "Solution"
+      status: "proved"
