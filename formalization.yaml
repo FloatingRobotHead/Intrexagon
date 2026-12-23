@@ -25,8 +25,8 @@ sources:
       Project account of the full continuous-embedding claim and its Lean
       development. This is not an independently refereed publication or a
       priority certification. The source-based classification below records
-      the existing inscribed-trefoil literature; the proof is not represented
-      as a formalization of either cited paper's proof.
+      the earlier inscribed-trefoil result; the proof is not represented
+      as a formalization of that paper's proof.
   - title: "Inscribed Trefoil Knots"
     authors: ["Cole Hugelmeyer"]
     type: "paper"
@@ -39,16 +39,6 @@ sources:
       nonvanishing derivative and the nonzero quadratic Conway-coefficient
       hypothesis, and admitting wild embeddings. This relationship records
       extension of the result, not reuse of that paper's proof.
-  - title: "Smooth Knots with Odd Quadratic Term of the Conway Polynomial Have Inscribed Trefoils"
-    authors: ["Jonah Yoshida"]
-    type: "paper"
-    id: "arXiv:2410.05543"
-    location: "https://arxiv.org/abs/2410.05543"
-    relationship: "background"
-    note: >-
-      Smooth-knot result with an odd quadratic Conway coefficient, and a
-      both-handedness result in the analytic case. This submission claims
-      existence of either handedness, not both, and does not formalize that paper.
 related_formalizations:
   - id: "https://github.com/FloatingRobotHead/Intrexagon/tree/54235e537557f6317a0af946a19264a648c1aed6"
     authors: ["Gabriel Aiden"]
