@@ -20,17 +20,14 @@ project:
 classification:
   arxiv: ["math.GT"]
 sources:
-  - title: "Original proof of the universal Intrexagon theorem and corollaries"
+  - title: "The Intrexagon theorem"
     type: "original-proof"
     relationship: "other"
-    location: "Intrexagon/MainTheorem.lean; Intrexagon/Corollaries/Universal.lean"
     note: >-
       The submitted Lean development presents the Intrexagon theorem and its proof.
   - title: "Inscribed Trefoil Knots"
     authors: ["Cole Hugelmeyer"]
-    type: "paper"
     id: "arXiv:1804.09818"
-    location: "https://arxiv.org/abs/1804.09818"
     relationship: "background"
     note: >-
       Background literature establishing an inscribed-trefoil result under
@@ -45,18 +42,9 @@ status:
     [MATHEMATICS.md](MATHEMATICS.md) for definitions and literature,
     [formalization.yaml](formalization.yaml) for provenance, and
     [VALIDATION.md](VALIDATION.md) for reproducible verification.
-  sorry_count: 0
-  sorry_in_definitions: 0
-  axioms: ["propext", "Quot.sound", "Classical.choice"]
 automation:
   methods:
     - method: "agent"
-      models:
-        - "Claude Fable"
-        - "ChatGPT Astra 6.2"
-        - "ChatGPT Astra 6.3"
-        - "OpenAI Codex"
-      framework: "ChatGPT and Codex"
       tool_setup: >-
         OpenAI Codex assisted with Palomar packaging, proof integration,
         compilation, verification, and documentation under Gabriel Aiden's direction.
