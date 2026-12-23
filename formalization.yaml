@@ -2,13 +2,15 @@ version: "v0.4"
 project:
   name: "The Intrexagon theorem for all knots"
   description: >-
-    A Lean formalization that every nontrivial continuous embedding of a circle
-    into Euclidean three-space contains six points in cyclic order whose
-    consecutive straight chords form an embedded trefoil of either handedness.
-    No tameness, smoothness, analyticity or rectifiability is assumed, so the
-    theorem includes wild knots. Nontriviality and the trefoil conclusion are
-    expressed using ambient isotopies with jointly continuous forward and
-    inverse maps. The six vertices lie on the original embedding.
+    We prove in Lean that every nontrivial knot in ℝ³ contains an inscribed
+    hexagonal trefoil. One can choose six points on the knot such that joining
+    them by straight segments in the order they appear along the knot forms
+    a trefoil. The theorem applies to all nontrivial knots, including wild
+    knots, without any additional regularity assumptions.
+
+    As corollaries, we obtain the Fáry–Milnor theorem, establish that every
+    nontrivial knot has a nonempty second hull, and extend Milnor’s six-point
+    theorem to all nontrivial knots without the finite-crookedness assumption.
   authors: ["Gabriel Aiden", "Erez Aiden", "Jason Cantarella", "Dimos Gkountaroulis", "Guy Nir", "DeWitt Sumners"]
   responsible_maintainers: ["Gabriel Aiden"]
   license: "Apache-2.0"
