@@ -1,7 +1,7 @@
 name: Palomar mechanical preflight
 on:
   push:
-    branches: [main, palomar/full-intrexagon]
+    branches: [main, palomar/full-intrexagon, work/full-corollaries]
   workflow_dispatch:
 permissions:
   contents: read
