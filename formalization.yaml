@@ -2,12 +2,12 @@ version: "v0.4"
 project:
   name: "The Intrexagon theorem for all knots"
   description: >-
-    We prove in Lean that every nontrivial continuous knot in Euclidean
+    The verified main theorem proves that every nontrivial continuous knot in Euclidean
     three-space contains an inscribed hexagonal trefoil. One can choose six
     points on the knot so that joining them by straight segments in the order
     they occur forms an embedded trefoil. The theorem includes wild knots
     and requires no smoothness or other regularity assumption. From the
-    inscribed hexagon we prove strict Fáry–Milnor total curvature, a
+    inscribed hexagon this draft proposes strict Fáry–Milnor total curvature, a
     nondegenerate segment in the explicitly defined second hull, and a
     plane with six separated contacts and six distinct knot points.
   authors: ["Gabriel Aiden", "Erez Aiden", "Jason Cantarella", "Dimos Gkountaroulis", "Guy Nir", "DeWitt Sumners"]
@@ -37,7 +37,9 @@ sources:
       hypothesis, and admitting wild embeddings. This is background comparison; the Lean proof does not use that paper.
 status:
   scope: >-
-    Seven compared endpoints state the universal inscribed-trefoil theorem
+    Working draft only: its Solution build fails for missing supporting
+    declarations in copied corollary modules. Seven proposed compared endpoints
+    state the universal inscribed-trefoil theorem
     and six corollary declarations in three families: strict polygonal total
     curvature, the second hull and its segment/contact formulation, and a
     six-contact plane with six distinct coplanar knot points. All quantify over
@@ -76,8 +78,9 @@ review:
   status: "self-assessed"
   reviewers: []
   notes: >-
-    Package preparation includes source-preservation checks and reproducible
-    compilation. Commit-specific full mechanical verification is recorded by
+    The seven-claim work branch currently fails full mechanical preflight.
+    Only the main theorem at commit d7c83a41901d270b1c0ec6c8c7d7cdbb70ca814b
+    has a passing report. Commit-specific full mechanical verification is recorded by
     the pinned Palomar workflow. See VALIDATION.md for checks and limits.
     No independent human referee report, novelty certification or completed
     Palomar registration is claimed by this metadata.
@@ -87,29 +90,29 @@ alignment:
     - source: "Every nontrivial continuous knot contains an inscribed trefoil hexagon"
       lean: "PalomarIntrexagon.universal_intrexagon"
       module: "Solution"
-      status: "proved"
+      status: "unverified"
       note: "Direct application of Tame.universal_intrexagon; no tameness assumption."
     - source: "Strict Fáry–Milnor total curvature for every nontrivial continuous knot"
       lean: "PalomarIntrexagon.Curvature.fary_milnor"
       module: "Solution"
-      status: "proved"
+      status: "unverified"
     - source: "The second hull is nonempty and contains a nondegenerate segment, with plane contacts"
       lean: "PalomarIntrexagon.ClassicalKnots.second_hull"
       module: "Solution"
-      status: "proved"
+      status: "unverified"
     - source: "Six separated plane contacts and six distinct coplanar knot points"
       lean: "PalomarIntrexagon.ClassicalKnots.milnor_six_intersections"
       module: "Solution"
-      status: "proved"
+      status: "unverified"
     - source: "Nondegenerate segment in the second hull"
       lean: "PalomarIntrexagon.ClassicalKnots.second_hull_segment"
       module: "Solution"
-      status: "proved"
+      status: "unverified"
     - source: "Two plane excursions through each point of the second-hull segment"
       lean: "PalomarIntrexagon.ClassicalKnots.second_hull_contacts"
       module: "Solution"
-      status: "proved"
+      status: "unverified"
     - source: "Six distinct coplanar knot points"
       lean: "PalomarIntrexagon.ClassicalKnots.six_distinct_coplanar_points"
       module: "Solution"
-      status: "proved"
+      status: "unverified"
