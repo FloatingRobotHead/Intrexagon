@@ -13,8 +13,8 @@ total curvature strictly greater than four pi. -/
 theorem universal_fary_milnor (K : Knot)
     (kn : ¬ IsUnknot (range K.curve)) :
     ENNReal.ofReal (4 * Real.pi) < totalCurvature K := by
-  obtain ⟨t, ord, mem, tr⟩ := Tame.universal_intrexagon K kn
-  have h := hexagon_total_curvature tr
+  obtain ⟨t, ord, mem, tr⟩ := Tame.universal_certificate K kn
+  have h := certificate_total_curvature tr
   have pos : 0 < turn6 (K.curve ∘ t) :=
     (by positivity : 0 < 4 * Real.pi).trans h
   apply lt_of_lt_of_le ((ENNReal.ofReal_lt_ofReal_iff pos).mpr h)
@@ -35,9 +35,8 @@ theorem universal_second_hull (K : Knot)
     (kn : ¬ IsUnknot (range K.curve)) :
     (Hull.secondHull K).Nonempty := by
   obtain ⟨_, _, _, _, P, Q, _, seg⟩ :=
-    Hull.of_six_points (Tame.universal_intrexagon K kn)
-  exact ⟨P, by simpa only [edge_zero] using
-    seg 0 ⟨le_rfl, zero_le_one⟩⟩
+    Hull.of_six_points (Tame.universal_certificate K kn)
+  exact ⟨P, by simpa only [edge_zero] using (seg 0 ⟨le_rfl, zero_le_one⟩)⟩
 
 /-- The explicitly defined second hull contains a nondegenerate segment
 for every nontrivial continuous knot. -/
@@ -46,7 +45,7 @@ theorem universal_second_hull_segment (K : Knot)
     ∃ P Q : Space, P ≠ Q ∧
       ∀ u ∈ Icc (0 : ℝ) 1, edge P Q u ∈ Hull.secondHull K := by
   obtain ⟨_, _, _, _, P, Q, w, seg⟩ :=
-    Hull.of_six_points (Tame.universal_intrexagon K kn)
+    Hull.of_six_points (Tame.universal_certificate K kn)
   exact ⟨P, Q, w.1, seg⟩
 
 /-- Every plane through the resulting segment has two excursions on one
@@ -58,7 +57,7 @@ theorem universal_second_hull_contacts (K : Knot)
         Hull.Excursions (fun t => H (K.curve t) - H (edge P Q u)) ∨
         Hull.Excursions (fun t => H (edge P Q u) - H (K.curve t)) := by
   obtain ⟨_, _, _, _, P, Q, w, seg⟩ :=
-    Hull.of_six_points (Tame.universal_intrexagon K kn)
+    Hull.of_six_points (Tame.universal_certificate K kn)
   exact ⟨P, Q, w.1, fun u hu H h => Hull.actual_contacts (seg u hu H h)⟩
 
 /-- Some plane has six separated contacts with any nontrivial continuous
@@ -69,7 +68,7 @@ theorem universal_milnor_six_intersections (K : Knot)
       t 5 < t 0 + 1 ∧ (∀ i, H (K.curve (t i)) ≠ s) ∧
       (∀ i, t i < x i ∧ x i < (if i = 5 then t 0 + 1 else t (i + 1))) ∧
       ∀ i, H (K.curve (x i)) = s := by
-  obtain ⟨t, ord, mem, tr⟩ := Tame.universal_intrexagon K kn
+  obtain ⟨t, ord, mem, tr⟩ := Tame.universal_certificate K kn
   obtain ⟨H, s, nz, h0, h1, h2, h3, h4, h5⟩ := alternating_plane tr
   simp only [Function.comp_apply] at h0 h1 h2 h3 h4 h5
   let g := fun r => H (K.curve r)

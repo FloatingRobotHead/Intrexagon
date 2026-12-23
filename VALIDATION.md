@@ -1,11 +1,13 @@
 # Verification of this package
 
-The original 31 packaged Lean files compiled successfully with Lean 4.36.0
-during preparation. The corollary modules and seven-claim comparator require
-a commit-specific mechanical check before submission. `validation/local-build.json` records the source and dependency
-hashes, compilation times and log hashes. The standalone Solution axiom audit
-is retained in `validation/axioms.txt` and lists only the three permitted
-standard axioms. Source preservation and metadata-schema checks passed.
+All 37 packaged Lean files compile together with Lean 4.36.0, including the
+universal theorem and all six corollary endpoints. The main theorem's proof
+bodies remain unchanged. The corollaries use the universal six-point certificate;
+the old knot-complement argument is absent from this source tree.
+
+`validation/corollary-build.json` records the compiled Lean source hashes and
+the seven public endpoints. The pinned Palomar workflow records the independent
+checks for the exact commit. Its full result must be checked before submission.
 
 This package selects the full theorem and six corollary endpoints in
 `comparator.json`. `Challenge.lean` has seven intentional proof holes and
@@ -39,3 +41,11 @@ outcome. No independent human referee report is asserted.
 Toolchain: Lean 4.36.0. Mathlib is pinned by the committed manifest to
 `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. The only permitted axioms are
 `propext`, `Quot.sound`, and `Classical.choice`.
+
+For independent statement comparison and kernel replay, run `lake comparator`.
+It builds and exports the Challenge and Solution with the required primitive
+kernel declarations, checks all seven statements and the axiom allowlist, and
+replays the solution in Lean's kernel. Additional checkers can be configured via
+`external_kernels` in a copy of `comparator.json`, including
+`["con-leche", "--verified", "--jobs=2"]` and
+`["con-ron", "--verified", "--jobs=2"]`.

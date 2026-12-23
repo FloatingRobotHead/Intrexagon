@@ -1,20 +1,6 @@
 module
 
-public import Intrexagon.Corollaries.ConeAngles
-
-
-/-!
-# Strict curvature and hull constructions
-
-This module collects the following parts of the argument:
-- DirectHull
--/
-
-/-! ## Direct Hull -/
-
-section
--- BEGIN ORIGINAL: DirectHull
-
+public import Intrexagon.Corollaries.FaryMilnor
 
 @[expose] public section
 namespace Tame.Hull
@@ -31,22 +17,15 @@ theorem segment_transfer {K : Knot} {t : Fin 6 → ℝ}
   linarith only [pos]
 
 
-theorem of_six_points {K : Knot} (h : HasTrefoilHexagon K) :
+theorem of_six_points {K : Knot} (h : Minor.HasCertificate K) :
     ∃ t : Fin 6 → ℝ, StrictMono t ∧ t 5 < t 0 + 1 ∧ TrefoilHexagon (K.curve ∘ t) ∧
       ∃ P Q : Space, Witness (K.curve ∘ t) P Q ∧
         ∀ u ∈ Icc (0 : ℝ) 1, edge P Q u ∈ secondHull K := by
-  obtain ⟨t,o,m,tr⟩ := h
-  obtain ⟨P,Q,w⟩ := Direct.arbitrary_hexagon tr
+  obtain ⟨t,o,m,cert⟩ := h
+  obtain ⟨P,Q,w⟩ := cert.hull_witness
   have width : t 5 < t 0 + 1 := by linarith [(m 0).1,(m 5).2]
-  exact ⟨t,o,width,tr,P,Q,w,segment_transfer o width w⟩
+  exact ⟨t,o,width,cert.trefoil,P,Q,w,segment_transfer o width w⟩
 
-theorem from_statement (main : MainClaim) (K : Knot) (tame : IsTame K)
-    (ne : ¬ IsUnknot (range K.curve)) : (secondHull K).Nonempty := by
-  obtain ⟨_,_,_,_,P,Q,_,seg⟩ := of_six_points (main K tame ne)
-  exact ⟨P,by simpa only [edge_zero] using seg 0 ⟨le_rfl,zero_le_one⟩⟩
-
-#print axioms of_six_points
-#print axioms from_statement
 end Tame.Hull
 namespace Tame.Hull
 open Set
@@ -114,18 +93,6 @@ end Tame.Hull
 namespace Tame.Hull
 open Set
 
-/-- An endpoint stated using actual zeros of every plane equation. -/
-theorem second_hull_contacts (main : MainClaim) {K : Knot} (tame : IsTame K)
-    (ne : ¬ IsUnknot (range K.curve)) :
-    ∃ P Q : Space, P ≠ Q ∧ ∀ u ∈ Icc (0 : ℝ) 1,
-      ∀ H : Space →ₗ[ℝ] ℝ, H ≠ 0 →
-        Excursions (fun t => H (K.curve t) - H (edge P Q u)) ∨
-        Excursions (fun t => H (edge P Q u) - H (K.curve t)) := by
-  obtain ⟨_,_,_,_,P,Q,w,seg⟩ := of_six_points (main K tame ne)
-  exact ⟨P,Q,w.1,fun u hu H h => actual_contacts (seg u hu H h)⟩
-
-#print axioms second_hull_contacts
 end Tame.Hull
--- END ORIGINAL: DirectHull
-end
+
 end

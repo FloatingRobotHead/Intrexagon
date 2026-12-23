@@ -45,6 +45,27 @@ gives an unknot isotopy (`unknot_of_no_certificate`). Contraposition yields
 `universal_intrexagon`. These names identify the formal argument, rather than
 replacing its proof with an assumed certificate or classification theorem.
 
+## Corollary proofs
+
+The corollaries start from `universal_certificate` on the original continuous
+knot. `CertificateConsequences.lean` reads the certificate's signed affine
+relations and positive coefficient inequalities. These yield a segment witness
+for the second hull and alternating signs for planes through three consecutive
+vertices. This step uses no tameness assumption.
+
+`FaryMilnor.lean` splits the six-edge turning into two direction circuits and
+proves that their combined turning is strictly greater than four pi. The six
+ordered samples are one of the polygons in the definition of total curvature,
+so the same strict lower bound holds for its supremum, allowing infinity.
+
+`DirectHull.lean` transfers the finite segment witness to the original knot.
+Its contact formulation uses continuity to isolate excursions bounded by zeros
+of each plane equation. `BridgeBound.lean` constructs a plane whose values
+alternate strictly on the six vertices. The intermediate value theorem gives
+one contact in each intervening open arc; injectivity of the knot makes the
+six spatial contact points distinct. `Universal.lean` exposes these conclusions
+without a tameness hypothesis.
+
 ## Mathematical context
 
 Cole Hugelmeyer's [Inscribed Trefoil Knots](https://arxiv.org/abs/1804.09818)

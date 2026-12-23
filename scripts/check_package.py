@@ -26,7 +26,13 @@ challenge=(root/'Challenge.lean').read_text()
 solution=(root/'Solution.lean').read_text()
 assert len(challenge.splitlines())<300 and len(challenge.encode())<32*1024
 assert all(x.startswith('Mathlib.') for x in re.findall(r'^public import (.+)$',challenge,re.M))
-assert solution.replace('public import Intrexagon.MainTheorem\n\n','').replace(
-    'exact Tame.universal_intrexagon ⟨K.curve, K.periodic, K.continuous, K.embedded⟩ nontrivial','sorry')==challenge
+# Statement equality for all seven endpoints is checked by Lake Comparator.
+assert 'public import Intrexagon.Corollaries.Universal' in solution
+assert not re.search(r'\bsorry\b', solution)
+config=json.loads((root/'comparator.json').read_text())
+assert len(config['theorem_names']) == 7
+for p in (root/'Intrexagon').rglob('*.lean'):
+    assert not re.search(r'\b(sorry|sorryAx)\b',p.read_text()),p
+    assert not re.search(r'MO202487|not_homeomorphic_knot',p.read_text()),p
 assert not re.search(r'^.*\bimport Challenge\b',solution,re.M)
-print(f'PASS: {len(sources)} Lean files, maximum {max(len(p.read_text().splitlines()) for p in sources)} lines; all source bodies match baseline after reversing {len(edits)} recorded compatibility edits.')
+print(f'PASS: {len(sources)} Lean files, maximum {max(len(p.read_text().splitlines()) for p in sources)} lines; original main-theorem source bodies match baseline after reversing {len(edits)} recorded compatibility edits.')
