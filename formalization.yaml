@@ -17,18 +17,24 @@ classification:
   arxiv: ["math.GT"]
   msc2020: ["57K10", "68V15"]
 sources:
+  - title: "Original proof of the universal Intrexagon theorem and corollaries"
+    type: "original-proof"
+    relationship: "other"
+    location: "Intrexagon/MainTheorem.lean; Intrexagon/Corollaries/Universal.lean"
+    note: >-
+      This formalization is the source of the submitted statements and proofs.
+      It is not a separate publication or a citation to an earlier dependency.
   - title: "Inscribed Trefoil Knots"
     authors: ["Cole Hugelmeyer"]
     type: "paper"
     id: "arXiv:1804.09818"
     location: "https://arxiv.org/abs/1804.09818"
-    relationship: "adapts"
+    relationship: "background"
     note: >-
       Direct precedent for the cyclic six-vertex inscribed-trefoil conclusion.
       The submitted theorem extends its scope by dropping analyticity,
       nonvanishing derivative and the nonzero quadratic Conway-coefficient
-      hypothesis, and admitting wild embeddings. This relationship records
-      extension of the result, not reuse of that paper's proof.
+      hypothesis, and admitting wild embeddings. This is background comparison; the Lean proof does not use that paper.
 status:
   scope: >-
     Seven compared endpoints state the universal inscribed-trefoil theorem
@@ -93,5 +99,17 @@ alignment:
       status: "proved"
     - source: "Six separated plane contacts and six distinct coplanar knot points"
       lean: "PalomarIntrexagon.ClassicalKnots.milnor_six_intersections"
+      module: "Solution"
+      status: "proved"
+    - source: "Nondegenerate segment in the second hull"
+      lean: "PalomarIntrexagon.ClassicalKnots.second_hull_segment"
+      module: "Solution"
+      status: "proved"
+    - source: "Two plane excursions through each point of the second-hull segment"
+      lean: "PalomarIntrexagon.ClassicalKnots.second_hull_contacts"
+      module: "Solution"
+      status: "proved"
+    - source: "Six distinct coplanar knot points"
+      lean: "PalomarIntrexagon.ClassicalKnots.six_distinct_coplanar_points"
       module: "Solution"
       status: "proved"
