@@ -8,7 +8,7 @@ analyticity, smoothness, finite length or a curvature assumption.
 ## Exact statement
 
 `Challenge.lean` imports only Mathlib and defines every project-specific
-notion used by nine compared theorems: the universal Intrexagon theorem and eight
+notion used by seven compared theorems: the universal Intrexagon theorem and six
 corollaries.
 A knot is a continuous period-one map from the real line, injective on
 `[0,1)`. Periodicity induces a continuous map from the parameter circle;
@@ -64,9 +64,9 @@ and commuting loops for the round-circle complement. No external knot-specific
 nontriviality theorem is assumed.
 
 `CoreThree.lean` proves Fáry–Milnor, nonemptiness of the second hull, and the
-six-component plane-section result. `Further.lean` proves the segment, crookedness,
-four-point sections, open six-component sections, and superbridge bounds. All
-eight statements apply to arbitrary nontrivial continuous knots.
+six-component plane-section result. `Further.lean` proves the selected segment,
+open six-component sections, and superbridge bounds. All
+six selected statements apply to arbitrary nontrivial continuous knots.
 
 ## Corollary conventions
 
@@ -78,9 +78,9 @@ eight statements apply to arbitrary nontrivial continuous knots.
   contact to count twice. The segment claim does not assert nonempty interior.
 - `SixAt` gives six points in distinct connected components of one plane
   section. Thus the points are distinct, but transversality is not asserted.
-- `peaks` counts distinct knot points at which a height has a non-strict local
-  maximum. `peakComponents` instead counts connected components of that set,
-  grouping connected flat maxima. Both allow infinity.
+- `peakSet` is the set of knot points at which a height has a non-strict local
+  maximum. `peakComponents` counts connected components of that set,
+  grouping connected flat maxima and allowing an infinite count.
 - The open family is open in continuous linear functional/level coordinates.
   One fixed inscribed hexagon witnesses alternating heights throughout it.
 - `superbridgeIndex` is the infimum over all continuous ambient-isotopic
@@ -89,7 +89,7 @@ eight statements apply to arbitrary nontrivial continuous knots.
   extension; it does not silently impose genericity or smoothness.
 
 The full development also proves additional conclusions, including dyadic
-sampling results in `MainTheorem.lean`. Those are not among the nine compared
+sampling results in `MainTheorem.lean`. Those are not among the seven compared
 endpoints selected for this submission.
 
 ## Mathematical context
@@ -110,6 +110,6 @@ is not an exhaustive novelty search or a claim of priority.
 Gabriel Aiden directed the mathematics and Lean formalization with substantial
 AI assistance. The Lean proof is included in this repository.
 
-The selected claims are the main theorem and the eight corollaries listed in
+The selected claims are the main theorem and the six corollaries listed in
 the README, with the definitions above. No independent human peer review is
 asserted.

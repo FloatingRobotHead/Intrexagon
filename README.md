@@ -5,7 +5,7 @@
 
 ## Corollaries
 
-The following eight results hold for all nontrivial knots, including wild
+The following six results hold for all nontrivial knots, including wild
 knots, as corollaries of the Intrexagon theorem. Their proofs use the theorem's
 statement alone and are verified with Lean and con-leche.
 
@@ -15,8 +15,6 @@ statement alone and are verified with Lean and con-leche.
 | Second hull | The second hull is nonempty under the stated plane-contact convention. |
 | Milnor six-point theorem | Some plane section has at least six connected components, hence six distinct knot points, without a finite-crookedness assumption. |
 | Second-hull segment | The second hull contains a nondegenerate closed line segment. |
-| Crookedness bound | Every nonzero linear height has at least two distinct local-maximum points. |
-| Four-point sections in every direction | In each plane direction, some parallel plane contains at least four distinct points of the knot. |
 | Open family of six-point sections | A nonempty open family of plane parameters gives six-component sections and at least three connected components of local maxima. |
 | Superbridge bound | The component-count superbridge index defined here is at least three, over all continuous ambient-isotopic representatives. |
 
@@ -36,7 +34,7 @@ statement alone and are verified with Lean and con-leche.
 
 The standalone statement is [Challenge.lean](Challenge.lean);
 [Solution.lean](Solution.lean) applies the full theorem.
-The nine compared endpoints are the universal Intrexagon theorem and the eight
+The seven compared endpoints are the universal Intrexagon theorem and the six
 corollaries above, all covering nontrivial continuous knots, including wild
 knots. See
 [MATHEMATICS.md](MATHEMATICS.md) for definitions and literature,

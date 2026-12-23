@@ -137,11 +137,9 @@ def SixSections (K : Knot) : Prop := ∃ H s, SixAt K H s
 def Zigzag (v : Fin 6 → Space) (H : Form) (s : ℝ) : Prop :=
   s < H (v 0) ∧ H (v 1) < s ∧ s < H (v 2) ∧ H (v 3) < s ∧ s < H (v 4) ∧ H (v 5) < s
 
-/-- Non-strict local maxima, counted as points of the knot. -/
+/-- Set of knot points that are non-strict local maxima. -/
 def peakSet (K : Knot) (H : Form) : Set Space :=
   K.curve '' {x | IsLocalMax (H ∘ K.curve) x}
-
-def peaks (K : Knot) (H : Form) : ENat := (peakSet K H).encard
 
 /-- Flat maxima are counted by their connected components. -/
 def peakComponents (K : Knot) (H : Form) : ENat :=
@@ -183,22 +181,6 @@ open Set
 /-- The second hull contains a nondegenerate closed segment. -/
 theorem second_hull_segment (K : Knot) (kn : ¬ IsUnknot (range K.curve)) :
     ∃ P Q : Space, P ≠ Q ∧ segment ℝ P Q ⊆ Hull.secondHull K := by
-  sorry
-end PalomarIntrexagon.ClassicalKnots
-
-namespace PalomarIntrexagon.ClassicalKnots
-open Set
-/-- Every nonzero linear height has at least two local-maximum points. -/
-theorem crookedness (K : Knot) (kn : ¬ IsUnknot (range K.curve)) (H : Form) (ne : H ≠ 0) :
-    2 ≤ peaks K H := by
-  sorry
-end PalomarIntrexagon.ClassicalKnots
-
-namespace PalomarIntrexagon.ClassicalKnots
-open Set
-/-- For each plane direction, some parallel plane contains four distinct knot points. -/
-theorem four_sections (K : Knot) (kn : ¬ IsUnknot (range K.curve)) (H : Form) (ne : H ≠ 0) :
-    ∃ s : ℝ, 4 ≤ (range K.curve ∩ {p | H p = s}).encard := by
   sorry
 end PalomarIntrexagon.ClassicalKnots
 
