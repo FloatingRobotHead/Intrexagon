@@ -16,7 +16,7 @@ classification:
 sources:
   - title: "The Intrexagon theorem for all knots: project statement and proof account"
     authors: ["Gabriel Aiden", "Erez Aiden", "Jason Cantarella", "Dimos Gkountaroulis", "Guy Nir", "DeWitt Sumners"]
-    type: "other"
+    type: "original-proof"
     relationship: "other"
     location: "MATHEMATICS.md; Intrexagon/MainTheorem.lean"
     note: >-
@@ -30,13 +30,12 @@ sources:
     type: "paper"
     id: "arXiv:1804.09818"
     location: "https://arxiv.org/abs/1804.09818"
-    relationship: "adapts"
+    relationship: "background"
     note: >-
       Direct precedent for the cyclic six-vertex inscribed-trefoil conclusion.
       The submitted theorem extends its scope by dropping analyticity,
       nonvanishing derivative and the nonzero quadratic Conway-coefficient
-      hypothesis, and admitting wild embeddings. This relationship records
-      extension of the result, not reuse of that paper's proof.
+      hypothesis, and admitting wild embeddings. This is a background comparison, not a source for the Lean proof.
 status:
   scope: >-
     One compared endpoint, PalomarIntrexagon.universal_intrexagon, states the
