@@ -9,7 +9,7 @@ project:
     theorem includes wild knots. Nontriviality and the trefoil conclusion are
     expressed using ambient isotopies with jointly continuous forward and
     inverse maps. The six vertices lie on the original embedding.
-  authors: ["Gabriel Aiden"]
+  authors: ["Erez Aiden", "Gabriel Aiden", "Jason Cantarella", "Dimos Gkountaroulis", "Guy Nir", "DeWitt Sumners"]
   responsible_maintainers: ["Gabriel Aiden"]
   license: "Apache-2.0"
 classification:
@@ -17,7 +17,7 @@ classification:
   msc2020: ["57K10", "68V15"]
 sources:
   - title: "The Intrexagon theorem for all knots: project statement and proof account"
-    authors: ["Gabriel Aiden"]
+    authors: ["Erez Aiden", "Gabriel Aiden", "Jason Cantarella", "Dimos Gkountaroulis", "Guy Nir", "DeWitt Sumners"]
     type: "other"
     relationship: "other"
     location: "MATHEMATICS.md; Intrexagon/MainTheorem.lean"
@@ -81,6 +81,8 @@ automation:
   methods:
     - method: "agent"
       models:
+        - "Anthropic Claude Fable; used in earlier theorem development"
+        - "OpenAI ChatGPT Astra 6.2 and Astra 6.3; used in mathematical proof development and Lean formalization"
         - "OpenAI ChatGPT; complete historical model identifiers not recorded"
         - "OpenAI Codex, GPT-6; Palomar package preparation"
       framework: "ChatGPT and Codex"
