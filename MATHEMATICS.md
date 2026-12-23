@@ -68,8 +68,7 @@ The package retains the baseline's proof sections, separated into files that
 meet Palomar's size and module requirements. The migration inventory records
 hashes of the preserved bodies; a separate compatibility inventory records
 visibility modifiers required by the module system. Legacy elaboration settings
-are made explicit. These changes do not change theorem statements or proofs. Existing source attribution, including the
-adapted knot-complement section credited to Tomás Correia, remains present.
+are made explicit. These changes do not change theorem statements or proofs.
 
 One theorem is selected for registration. Classical corollaries and examples
 remaining in the inherited source are not additional registered claims.
