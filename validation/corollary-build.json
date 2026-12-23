@@ -6,24 +6,61 @@
     "PalomarIntrexagon.universal_intrexagon",
     "PalomarIntrexagon.Curvature.fary_milnor",
     "PalomarIntrexagon.ClassicalKnots.second_hull",
-    "PalomarIntrexagon.ClassicalKnots.second_hull_segment",
-    "PalomarIntrexagon.ClassicalKnots.second_hull_contacts",
     "PalomarIntrexagon.ClassicalKnots.milnor_six_intersections",
-    "PalomarIntrexagon.ClassicalKnots.six_distinct_coplanar_points"
+    "PalomarIntrexagon.ClassicalKnots.second_hull_segment",
+    "PalomarIntrexagon.ClassicalKnots.crookedness",
+    "PalomarIntrexagon.ClassicalKnots.four_sections",
+    "PalomarIntrexagon.ClassicalKnots.open_six",
+    "PalomarIntrexagon.ClassicalKnots.superbridge_lower"
   ],
   "sources": {
-    "Challenge.lean": "4836200f4f317a25bd6dcad4eb401b7d5c9aaae3ec18d2503f6b41cf9175de89",
+    "Challenge.lean": "6e587414e76526cc9fba0380cfffcb0b04911b5cdaa99d7ebe2d4e6adc680137",
     "Intrexagon/AngularGeometry/Part01.lean": "97f58f79c9dade71f4326b1ca129d6ae4cb54ec583b5fe00ffab558b72b4de8b",
     "Intrexagon/AngularGeometry/Part02.lean": "1e1db545cb1132bec029beca07d98f3d2f85a6ad393e1777b4f4222701104852",
     "Intrexagon/AngularGeometry.lean": "4929fd821fc6f8157afcbb8ef5c00109a73caac5d3550c3c17f260405238dfed",
     "Intrexagon/Checks.lean": "0486b1f2396dbe8cb5629c5b128340c09353828e9b58c022e0d5deae54e8abe4",
+    "Intrexagon/Consequences/Alternation.lean": "1fcd8c567483df62dc0f041168cdbf18334249a052fec76896ed75fc972aa91b",
+    "Intrexagon/Consequences/Angles.lean": "70ce57dc0214e3c4cf11930dc3ceb1a48e010e4ccd93c291ac08eaa25b2cc609",
+    "Intrexagon/Consequences/Arbitrary.lean": "1969f984430a4d1f80d4e46c4a0f5de2b1a5eaa97fb4f522c931863e81afd80d",
+    "Intrexagon/Consequences/ArcRealize.lean": "0a064f3c5d375f44381c9dc5690f2b0980748c251db2e1443c95e1d8d7e35ab8",
+    "Intrexagon/Consequences/Axes.lean": "9b57dee6101df31a71f500bd987d11c1d96108449764b6fdb6e9ee528cd04e92",
+    "Intrexagon/Consequences/Bridge.lean": "75f98e261a20cdd80b434c42c1d4c5007398cff8e169a1949ea9d0ba46b5eb15",
+    "Intrexagon/Consequences/CoreThree.lean": "f8c82e4c28db1d48b10604b7a9668e9703bd6023fd11bc01db22a41a9a4cea4c",
+    "Intrexagon/Consequences/Curvature.lean": "fc42ce2c1d34240e0bd850d8962fb9c0a2c0955fff8f43361bf97436a6bf26c2",
+    "Intrexagon/Consequences/CutGeometry.lean": "c99f6d17f18698da2cc2f7fd860762dcd9a11385fbdf0498f1b3463295f130b2",
+    "Intrexagon/Consequences/Cuts.lean": "60fdca1423e16f7d85ef7a4467d9b5ed625c6000788fea64eeb52e5aa1b09ba3",
+    "Intrexagon/Consequences/DirectHull.lean": "494958580fcd0098b283b8977fb02eab2d1a7b571960c27ba1f3229c8799a9d0",
+    "Intrexagon/Consequences/Ear.lean": "e1e83be4eef5b3f3bd61df8e1cd5f17b3880bcebc4f3dca27ff2f773f7ced78a",
+    "Intrexagon/Consequences/Frames.lean": "ab99af259ab28f66b6ad25bfd0c725c140482d1e009e1d4f10b377ac0ee42772",
+    "Intrexagon/Consequences/Further.lean": "333d6ea23e0011725b12c58e9eedb420afa292b44afd9bdcfa5e356001af52af",
+    "Intrexagon/Consequences/GeneralPosition.lean": "6a8b9295d1db621be191907f199c041d2611c4a43a53668a20bcfa395347d4c6",
+    "Intrexagon/Consequences/Heights.lean": "488925d9e5ec8950422ceec405db121501b620512f9ad83c02db03949641c15a",
+    "Intrexagon/Consequences/Limit.lean": "69d2c5db7f66143b539bea6969f5e12fbea5750cb7b21dbab4e2fe43dab9737f",
+    "Intrexagon/Consequences/Minors.lean": "db15f7df6cd2310b6bd5fe89261c05342d5d281d2133f0782edbbb0dbfd4a972",
+    "Intrexagon/Consequences/MonoMotion.lean": "9cd356d8190b1659e9cccdf55bb60f9e825599d3ea3140f68f12f42256087da0",
+    "Intrexagon/Consequences/Move.lean": "9825c3af8fddc97426e8fb96e361f50e063490845f6c7d5536a4eac358ceb57e",
+    "Intrexagon/Consequences/OrderEnvelope.lean": "69a42bd92d595aa4f81e4ded6f81cf8051bc2098bdf3de45363758490af3b725",
+    "Intrexagon/Consequences/OrderExtension.lean": "e15bbdd0cc7e6dd3092dc5e6e8d591b2ed855021f307c4a3140e13ccfebbe1fc",
+    "Intrexagon/Consequences/PairCoordinates.lean": "416a61153317756e031cfcc624078dcf55ee1a855ccb5ae6df341135307c9acb",
+    "Intrexagon/Consequences/PairSpace.lean": "15e554742c93875a4244c54345a4998283253f233bb0cfbc950fd887d646ba87",
+    "Intrexagon/Consequences/Parametrize.lean": "39d6fdd7abf1683c91f4595352cf293d99cbe9ca18c27505726d219b624f9639",
+    "Intrexagon/Consequences/Projection.lean": "aff6090c8fc661e0cd57fde4088b28f8659df4d0268d7a2f27880f892726fdb5",
+    "Intrexagon/Consequences/Radial.lean": "ddace312718994974cd25a40cea44d68e7edf394814a731c09acaadabb31a661",
+    "Intrexagon/Consequences/Removal.lean": "620f1022fb887a7d62c04a9d4f9a73424e88f588466f9f5708b16b87ef625820",
+    "Intrexagon/Consequences/Round.lean": "c0df4e8bc6e69172486acce1f9e93a65a2ba51e5e4f5afab438f874bf6f4724a",
+    "Intrexagon/Consequences/Secant.lean": "640041c79807f0652927d525b17487ace5e697cd73a9b29b265578abf1821a96",
+    "Intrexagon/Consequences/Sections.lean": "45cd14187caa9872f226c79d69ee0552ac02781773f868fd9e0787f5eb1ab037",
+    "Intrexagon/Consequences/Sheets.lean": "85f0f5c2ec72bb7bfacc1f44cfb2390444785fb2733cb9cd8e7e0b2566dcc455",
+    "Intrexagon/Consequences/Signs.lean": "e9a1b1977ea9d54b6916d8aed3a1c5cfb532bc50ef255999a1cb327bb9ced5b2",
+    "Intrexagon/Consequences/Tame/Affine.lean": "9957ed01e627cbac507458e847e0d1aa8495facb988c7dc39bded078dc159afd",
+    "Intrexagon/Consequences/Tame/Cyclic.lean": "ae27f51a2c518415c34f87e082b5031b93d5028565bf06bdd83198d10f915364",
+    "Intrexagon/Consequences/Tame/Stability.lean": "f540409a0842770a25cabc9d184f5a53fef2275e9bf63285dadde42cda5fc2d6",
+    "Intrexagon/Consequences/Tame/Statement.lean": "a56160e9ab154e9f72d4a5387c4b2955894161fc3d1979eb99715d362b2ec912",
+    "Intrexagon/Consequences/Tame/TriangleTest.lean": "8634914707b87ea6333874e5208fcd26cdd1812665ae66245945e06f66755748",
+    "Intrexagon/Consequences/TorusObstruction.lean": "3268457b761e2174712899187fd6e71eaed263490ee19696b53cb49f8b32e335",
+    "Intrexagon/Consequences/Transport.lean": "0ef07aa8f3534c577ab6d049325a839fdfe2bba842dd33d0e9915cb0b81b63b8",
+    "Intrexagon/Consequences/Turns.lean": "7b3b29282ae3a89235254e3c8ca4f70295d2673cebfc3eab226d7bcdb839b8cb",
     "Intrexagon/Construction.lean": "6b15c48047f7aa3e97a11fcef063b662bb95bef335512ac3e4ec49f9c23889f2",
-    "Intrexagon/Corollaries/BridgeBound.lean": "c2285fcd0622be4c5ecef7bbfa524a00594a7e2860c926b6cf7e127b7f4b458e",
-    "Intrexagon/Corollaries/CertificateConsequences.lean": "7c56d435933dfcf76a1d0383aa0e13e5fe39994d17ceaa0d846bc7318cefa344",
-    "Intrexagon/Corollaries/CertificateGeometry.lean": "b3106d63d1b3131585de8d55bb95d95a4f9c589d9287cbf8cf279d82422c76eb",
-    "Intrexagon/Corollaries/DirectHull.lean": "0308cc665bd809ce5ad5c91a4c56f4d476d8bcd9ba3f185d0beb0e27fc20560d",
-    "Intrexagon/Corollaries/FaryMilnor.lean": "a2005a69ba7f50fbb948a859dd15c6999b1c5f8a4a3c7e4226b20bd57fac69a4",
-    "Intrexagon/Corollaries/Universal.lean": "ba93ed5318998a3675291533252730186fe775a974c598412d9ad86d418b0150",
     "Intrexagon/Foundations/Part01.lean": "7ed508d7c4d8aa50742ceea2d2f64e131a9a8d84e7bbc4da7d80f7e4920bde64",
     "Intrexagon/Foundations/Part02.lean": "62de25a376bbf997e001d68c724e53010fc364428b85e7bb8c68040df3aca322",
     "Intrexagon/Foundations/Part03.lean": "e87bf01bd6a4d854e0d1a2999938e9529e4d064e6dc55214b59cf7771c3dde73",
@@ -48,6 +85,42 @@
     "Intrexagon/TrefoilGeometry/Part01.lean": "70551eb8ded5aa9d6bc936f0d4e260a68edfb72229fc146531a0a653c3dcf874",
     "Intrexagon/TrefoilGeometry/Part02.lean": "5b890d19e97c0d81a2a88c0130eafa8bec92474d0038fca4b48559c1a17293ae",
     "Intrexagon/TrefoilGeometry.lean": "f2fdb17cf5756c9b6b6e3e054fb694d27dc352abdc44e6ad8a5be1ed1b16a439",
-    "Solution.lean": "4f68ff984ed6d38d47255556c7e76a03932765938dda30b860e547832767a220"
+    "Solution.lean": "e7d4712a949551142d97e34c723154e06360426ff97ff7c54ad37e7ec77d5cef",
+    "scripts/AuditCorollaries.lean": "84825b70e8fbabb36d0c19068f63f25ea218234d9c603e4886d97c315dee50fa",
+    "scripts/CorollaryClient.lean": "64774faa6e7e02f522bdc30702bd524a8063aadc843e4274f404b8eb29ab4fb1"
+  },
+  "verification": {
+    "statement_comparison": "passed for all nine endpoints",
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "con-leche": {
+      "status": "accepted",
+      "mode": "--verified",
+      "declarations": 69442
+    },
+    "independent_library_audit": {
+      "status": "passed",
+      "modules": 40,
+      "declarations": 613,
+      "includes_opaque_proof_bodies": true
+    },
+    "source_preservation": "Original main-theorem bodies and forty independent source modules match their recorded baselines after reversing the documented port edits.",
+    "local_comparator_sandbox": false,
+    "protected_preflight": "The pinned Palomar workflow checks the exact commit; consult its full-mode result."
+  },
+  "exports": {
+    "Challenge": {
+      "bytes": 85489076,
+      "sha256": "8e99bf0426b5f9679028422bea32c3935bd90c1ab1db42f83a82ebe06d437316",
+      "seconds": 10.998185021999234
+    },
+    "Solution": {
+      "bytes": 636764268,
+      "sha256": "2f8b0bbe7bab1efdc7b042ce9c732a9c95e87fcd2122aecc39999a540e7f78f8",
+      "seconds": 45.32550797600197
+    }
   }
 }

@@ -8,8 +8,8 @@ analyticity, smoothness, finite length or a curvature assumption.
 ## Exact statement
 
 `Challenge.lean` imports only Mathlib and defines every project-specific
-notion used by seven compared theorems: the universal Intrexagon theorem and six
-corollary formulations in three families.
+notion used by nine compared theorems: the universal Intrexagon theorem and eight
+corollaries.
 A knot is a continuous period-one map from the real line, injective on
 `[0,1)`. Periodicity induces a continuous map from the parameter circle;
 injectivity on a fundamental interval makes that map injective. Compactness
@@ -47,24 +47,50 @@ replacing its proof with an assumed certificate or classification theorem.
 
 ## Corollary proofs
 
-The corollaries start from `universal_certificate` on the original continuous
-knot. `CertificateConsequences.lean` reads the certificate's signed affine
-relations and positive coefficient inequalities. These yield a segment witness
-for the second hull and alternating signs for planes through three consecutive
-vertices. This step uses no tameness assumption.
+The forty modules in `Intrexagon/Consequences` form a separate proof library.
+They import Mathlib and each other, without importing the main Intrexagon proof.
+Their sole Intrexagon premise is `IndependentIntrexagon.IntrexagonTheorem`:
+every nontrivial continuous knot has an inscribed trefoil hexagon. They do not
+access the certificate or its construction. `Bridge.lean` supplies this premise
+using only `Tame.universal_intrexagon`; `Solution.lean` applies the resulting
+corollaries to the same underlying continuous curve.
 
-`FaryMilnor.lean` splits the six-edge turning into two direction circuits and
-proves that their combined turning is strictly greater than four pi. The six
-ordered samples are one of the polygons in the definition of total curvature,
-so the same strict lower bound holds for its supremum, allowing infinity.
+`Arbitrary.lean` derives the finite geometric facts from an arbitrary embedded
+trefoil hexagon. Its nontriviality obstruction is proved by the independent
+three-sheet covering construction in `Turns.lean`, `Sheets.lean`, `Transport.lean`,
+`Axes.lean`, `Round.lean`, `Projection.lean`, `Radial.lean`, `Parametrize.lean`, and
+`TorusObstruction.lean`. These give noncommuting loops for the trefoil complement
+and commuting loops for the round-circle complement. No external knot-specific
+nontriviality theorem is assumed.
 
-`DirectHull.lean` transfers the finite segment witness to the original knot.
-Its contact formulation uses continuity to isolate excursions bounded by zeros
-of each plane equation. `BridgeBound.lean` constructs a plane whose values
-alternate strictly on the six vertices. The intermediate value theorem gives
-one contact in each intervening open arc; injectivity of the knot makes the
-six spatial contact points distinct. `Universal.lean` exposes these conclusions
-without a tameness hypothesis.
+`CoreThree.lean` proves Fáry–Milnor, nonemptiness of the second hull, and the
+six-component plane-section result. `Further.lean` proves the segment, crookedness,
+four-point sections, open six-component sections, and superbridge bounds. All
+eight statements apply to arbitrary nontrivial continuous knots.
+
+## Corollary conventions
+
+- Total curvature is the supremum of total exterior turning over all cyclic
+  polygonal samples with at least three distinct parameters. It takes values
+  in the extended nonnegative reals, so infinite curvature is allowed.
+- The second hull uses the explicit `Wave`/`FourCuts` convention in
+  `Challenge.lean`. Alternating weak and strict inequalities allow a glancing
+  contact to count twice. The segment claim does not assert nonempty interior.
+- `SixAt` gives six points in distinct connected components of one plane
+  section. Thus the points are distinct, but transversality is not asserted.
+- `peaks` counts distinct knot points at which a height has a non-strict local
+  maximum. `peakComponents` instead counts connected components of that set,
+  grouping connected flat maxima. Both allow infinity.
+- The open family is open in continuous linear functional/level coordinates.
+  One fixed inscribed hexagon witnesses alternating heights throughout it.
+- `superbridgeIndex` is the infimum over all continuous ambient-isotopic
+  representatives of the supremum, over nonzero linear heights, of
+  `peakComponents`. The bound concerns precisely this component-count
+  extension; it does not silently impose genericity or smoothness.
+
+The full development also proves additional conclusions, including dyadic
+sampling results in `MainTheorem.lean`. Those are not among the nine compared
+endpoints selected for this submission.
 
 ## Mathematical context
 
@@ -84,7 +110,6 @@ is not an exhaustive novelty search or a claim of priority.
 Gabriel Aiden directed the mathematics and Lean formalization with substantial
 AI assistance. The Lean proof is included in this repository.
 
-The selected claims include strict polygonal total curvature greater than
-4π, the second hull with a nondegenerate segment and its specified plane-contact
-convention, and a plane with six separated contacts and six distinct knot points.
-The contact result makes no transversality or component-count assertion. No independent human peer review is asserted.
+The selected claims are the main theorem and the eight corollaries listed in
+the README, with the definitions above. No independent human peer review is
+asserted.

@@ -1,34 +1,13 @@
 module
 
-public import Intrexagon.Corollaries.FaryMilnor
+public import Intrexagon.Consequences.Arbitrary
 
 @[expose] public section
-namespace Tame.Hull
+
+set_option backward.isDefEq.respectTransparency false
+set_option backward.defeqAttrib.useBackward true
+namespace IndependentIntrexagon.Hull
 open Set Filter Topology
-theorem segment_transfer {K : Knot} {t : Fin 6 → ℝ}
-    (ord : StrictMono t) (width : t 5 < t 0 + 1)
-    {P Q : Space} (w : Witness (K.curve ∘ t) P Q) :
-    ∀ u ∈ Icc (0 : ℝ) 1, edge P Q u ∈ secondHull K := by
-  rintro u ⟨lo,hi⟩ H ne
-  apply transfer ord width
-  apply w.2 H _ ne
-  simp only [edge,map_add,map_smul,smul_eq_mul]
-  have pos := mul_nonneg (mul_nonneg lo (sub_nonneg.mpr hi)) (sq_nonneg (H P - H Q))
-  linarith only [pos]
-
-
-theorem of_six_points {K : Knot} (h : Minor.HasCertificate K) :
-    ∃ t : Fin 6 → ℝ, StrictMono t ∧ t 5 < t 0 + 1 ∧ TrefoilHexagon (K.curve ∘ t) ∧
-      ∃ P Q : Space, Witness (K.curve ∘ t) P Q ∧
-        ∀ u ∈ Icc (0 : ℝ) 1, edge P Q u ∈ secondHull K := by
-  obtain ⟨t,o,m,cert⟩ := h
-  obtain ⟨P,Q,w⟩ := cert.hull_witness
-  have width : t 5 < t 0 + 1 := by linarith [(m 0).1,(m 5).2]
-  exact ⟨t,o,width,cert.trefoil,P,Q,w,segment_transfer o width w⟩
-
-end Tame.Hull
-namespace Tame.Hull
-open Set
 
 /-- Two separate excursions into one open half-space in a single period.
 The middle contacts may coincide at a tangency, as may the outer contacts
@@ -77,22 +56,18 @@ theorem actual_contacts {K : Knot} {H : Space →ₗ[ℝ] ℝ} {s : ℝ}
     Excursions (fun t => H (K.curve t)-s) ∨ Excursions (fun t => s-H (K.curve t)) := by
   obtain ⟨a,b,c,d,ab,bc,cd,da,w⟩ := cuts
   have cg := (H.continuous_of_finiteDimensional.comp K.continuous).sub (continuous_const (y:=s))
-  have ch := (continuous_const (y:=s)).sub (H.continuous_of_finiteDimensional.comp K.continuous)
+  have ch : Continuous (fun t => s-H (K.curve t)) := (continuous_const (y:=s)).sub (H.continuous_of_finiteDimensional.comp K.continuous)
   have pg : Function.Periodic (fun t => H (K.curve t)-s) 1 := fun x => by simp only [K.periodic x]
   have ph : Function.Periodic (fun t => s-H (K.curve t)) 1 := fun x => by simp only [K.periodic x]
   have loop : a+1 < b+1 := by linarith
   rcases w with ⟨A,B,C,D⟩|⟨A,B,C,D⟩|⟨A,B,C,D⟩|⟨A,B,C,D⟩
   · exact Or.inl (two cg pg bc cd da loop B C D (by rwa [K.periodic a]))
   · right
-    apply two ch ph ab bc cd da <;> simp only [Pi.sub_apply,Function.comp_apply] <;> linarith
+    apply two ch ph ab bc cd da <;> linarith
   · right
-    apply two ch ph bc cd da loop <;> simp only [Pi.sub_apply,Function.comp_apply,K.periodic a] <;> linarith
+    apply two ch ph bc cd da loop <;> (try rw [K.periodic a]) <;> linarith
   · exact Or.inl (two cg pg ab bc cd da A B C D)
-end Tame.Hull
+end IndependentIntrexagon.Hull
 
-namespace Tame.Hull
-open Set
-
-end Tame.Hull
 
 end

@@ -5,14 +5,24 @@
 
 ## Corollaries
 
-The following three theorems hold for all nontrivial knots, including wild
-knots, as corollaries of the Intrexagon theorem:
+The following eight results hold for all nontrivial knots, including wild
+knots, as corollaries of the Intrexagon theorem. Their proofs use the theorem's
+statement alone and are verified with Lean and con-leche.
 
 | Result | Consequence |
 | --- | --- |
 | Fáry–Milnor | Total curvature, defined as the supremum of turning angles of inscribed polygons, is strictly greater than 4π. |
-| Second hull | The second hull is nonempty; under the stated plane-contact convention, it contains a nondegenerate line segment. |
-| Milnor six-point theorem | Some plane contains six distinct points of the knot, without a finite-crookedness assumption. |
+| Second hull | The second hull is nonempty under the stated plane-contact convention. |
+| Milnor six-point theorem | Some plane section has at least six connected components, hence six distinct knot points, without a finite-crookedness assumption. |
+| Second-hull segment | The second hull contains a nondegenerate closed line segment. |
+| Crookedness bound | Every nonzero linear height has at least two distinct local-maximum points. |
+| Four-point sections in every direction | In each plane direction, some parallel plane contains at least four distinct points of the knot. |
+| Open family of six-point sections | A nonempty open family of plane parameters gives six-component sections and at least three connected components of local maxima. |
+| Superbridge bound | The component-count superbridge index defined here is at least three, over all continuous ambient-isotopic representatives. |
+
+See [MATHEMATICS.md](MATHEMATICS.md) for the contact and maximum-counting
+conventions. The [full development](Intrexagon/MainTheorem.lean) also contains
+other corollaries, which are outside the eight selected here.
 
 ## Authors
 
@@ -28,9 +38,9 @@ knots, as corollaries of the Intrexagon theorem:
 
 The standalone statement is [Challenge.lean](Challenge.lean);
 [Solution.lean](Solution.lean) applies the full theorem.
-The compared endpoints include the universal intrexagon theorem and six
-precise statements for the three corollary families, all covering nontrivial
-continuous knots, including wild knots. See
+The nine compared endpoints are the universal Intrexagon theorem and the eight
+corollaries above, all covering nontrivial continuous knots, including wild
+knots. See
 [MATHEMATICS.md](MATHEMATICS.md) for definitions and literature,
 [formalization.yaml](formalization.yaml) for provenance, and
 [VALIDATION.md](VALIDATION.md) for reproducible verification.

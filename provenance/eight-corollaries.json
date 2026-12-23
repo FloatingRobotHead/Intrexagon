@@ -1,0 +1,272 @@
+{
+  "archive": "Intrexagon-Eight-Independent-Lean436.zip",
+  "archive_sha256": "bbea984ac2f8b7fba6358f07a4c1840e8abfbd988fc95dda6396b0e50eff5617",
+  "transformation": "Module headers, public imports/exposed declarations, compatibility options, and namespace/import renaming only. Mathematical definitions and proofs unchanged. Recorded visibility edits expose helpers used by public definitions without changing their bodies. Recorded documentation edits describe the final definitions without project-development history.",
+  "modules": [
+    {
+      "source": "Alternation.lean",
+      "target": "Intrexagon/Consequences/Alternation.lean",
+      "source_sha256": "c1bafb84741c172560e517c342caac449ae9212b79b0c78bd146d2096f51ea5c",
+      "ported_sha256": "1fcd8c567483df62dc0f041168cdbf18334249a052fec76896ed75fc972aa91b"
+    },
+    {
+      "source": "Angles.lean",
+      "target": "Intrexagon/Consequences/Angles.lean",
+      "source_sha256": "80ad6a2184802ab66fc84bb635b15d15bb93be6975f97fe14f4ee67b5a1ed0bf",
+      "ported_sha256": "70ce57dc0214e3c4cf11930dc3ceb1a48e010e4ccd93c291ac08eaa25b2cc609"
+    },
+    {
+      "source": "Arbitrary.lean",
+      "target": "Intrexagon/Consequences/Arbitrary.lean",
+      "source_sha256": "85598e666b22f561fb35937f550b28fc600d0eb40498a83a299c9880e2f30a55",
+      "ported_sha256": "1969f984430a4d1f80d4e46c4a0f5de2b1a5eaa97fb4f522c931863e81afd80d"
+    },
+    {
+      "source": "ArcRealize.lean",
+      "target": "Intrexagon/Consequences/ArcRealize.lean",
+      "source_sha256": "0c3008da88aa9c14725dd0c2537465fc0389af5d46dd7b4aff030e41f9834537",
+      "ported_sha256": "0a064f3c5d375f44381c9dc5690f2b0980748c251db2e1443c95e1d8d7e35ab8"
+    },
+    {
+      "source": "Turns.lean",
+      "target": "Intrexagon/Consequences/Turns.lean",
+      "source_sha256": "53f606735b9dc4076d7a5c1e90861f8beb710840eb312cc781eba75c9d2b1ea9",
+      "ported_sha256": "7b3b29282ae3a89235254e3c8ca4f70295d2673cebfc3eab226d7bcdb839b8cb"
+    },
+    {
+      "source": "Sheets.lean",
+      "target": "Intrexagon/Consequences/Sheets.lean",
+      "source_sha256": "829482b57e104645766ce7cbb3eeddf42b04d9ebce0c8b53e9cb432120bdff31",
+      "ported_sha256": "85f0f5c2ec72bb7bfacc1f44cfb2390444785fb2733cb9cd8e7e0b2566dcc455"
+    },
+    {
+      "source": "Transport.lean",
+      "target": "Intrexagon/Consequences/Transport.lean",
+      "source_sha256": "c22ae2f9a9cf6b044bafc93340a5dc87da181577b376341ea9ac21923ce689cb",
+      "ported_sha256": "0ef07aa8f3534c577ab6d049325a839fdfe2bba842dd33d0e9915cb0b81b63b8"
+    },
+    {
+      "source": "Axes.lean",
+      "target": "Intrexagon/Consequences/Axes.lean",
+      "source_sha256": "bce64edaeb463ff4ea2a7f42eccff446af8e6f14bfeca5a46068cdcd5e14b75c",
+      "ported_sha256": "9b57dee6101df31a71f500bd987d11c1d96108449764b6fdb6e9ee528cd04e92"
+    },
+    {
+      "source": "Round.lean",
+      "target": "Intrexagon/Consequences/Round.lean",
+      "source_sha256": "2fa5a37048ced3589dfd34e1dedc51b4d02fe8b8067cd66f36268968b6f11f2a",
+      "ported_sha256": "c0df4e8bc6e69172486acce1f9e93a65a2ba51e5e4f5afab438f874bf6f4724a"
+    },
+    {
+      "source": "Projection.lean",
+      "target": "Intrexagon/Consequences/Projection.lean",
+      "source_sha256": "6a6eb6383bebb9fe2d794572e338089167586d9628d546851b8acc570bd92102",
+      "ported_sha256": "aff6090c8fc661e0cd57fde4088b28f8659df4d0268d7a2f27880f892726fdb5"
+    },
+    {
+      "source": "Radial.lean",
+      "target": "Intrexagon/Consequences/Radial.lean",
+      "source_sha256": "a3da3a4b346a62087c758881851b2e9f13bbaabae5664ec3481453a14ec1329d",
+      "ported_sha256": "ddace312718994974cd25a40cea44d68e7edf394814a731c09acaadabb31a661"
+    },
+    {
+      "source": "Parametrize.lean",
+      "target": "Intrexagon/Consequences/Parametrize.lean",
+      "source_sha256": "dc2747e5bebeb6340dd450d5cf70aac302fb7eebc9fa548a98da74bd22220e35",
+      "ported_sha256": "39d6fdd7abf1683c91f4595352cf293d99cbe9ca18c27505726d219b624f9639"
+    },
+    {
+      "source": "CoreThree.lean",
+      "target": "Intrexagon/Consequences/CoreThree.lean",
+      "source_sha256": "16f11daa304a647e185fe17e0422b20501e7783d59fb85ac5936e4b2fba4d63e",
+      "ported_sha256": "f8c82e4c28db1d48b10604b7a9668e9703bd6023fd11bc01db22a41a9a4cea4c"
+    },
+    {
+      "source": "Curvature.lean",
+      "target": "Intrexagon/Consequences/Curvature.lean",
+      "source_sha256": "c5f5d492cf8494847c2fb8f3e94ca772ead96e2e50399d94d5e164b9b9440038",
+      "ported_sha256": "fc42ce2c1d34240e0bd850d8962fb9c0a2c0955fff8f43361bf97436a6bf26c2"
+    },
+    {
+      "source": "CutGeometry.lean",
+      "target": "Intrexagon/Consequences/CutGeometry.lean",
+      "source_sha256": "798daf40a6836604c1afa605a61fd15dc5c6bf16ce7b66be8bc6685c58c37cb2",
+      "ported_sha256": "c99f6d17f18698da2cc2f7fd860762dcd9a11385fbdf0498f1b3463295f130b2"
+    },
+    {
+      "source": "Cuts.lean",
+      "target": "Intrexagon/Consequences/Cuts.lean",
+      "source_sha256": "72377e091d9ed2e012a6294710d1c29c302dd32d9aa0a2309366b13f637407ff",
+      "ported_sha256": "60fdca1423e16f7d85ef7a4467d9b5ed625c6000788fea64eeb52e5aa1b09ba3"
+    },
+    {
+      "source": "DirectHull.lean",
+      "target": "Intrexagon/Consequences/DirectHull.lean",
+      "source_sha256": "ec1b48caa72e779806b81e87ccde5c2a105778bf3be70213e8300cff66277b38",
+      "ported_sha256": "494958580fcd0098b283b8977fb02eab2d1a7b571960c27ba1f3229c8799a9d0"
+    },
+    {
+      "source": "Ear.lean",
+      "target": "Intrexagon/Consequences/Ear.lean",
+      "source_sha256": "acce73148fb4859261b83774475aa997d21ffaf2669a2d36ec10a3b6b2ecf6ed",
+      "ported_sha256": "e1e83be4eef5b3f3bd61df8e1cd5f17b3880bcebc4f3dca27ff2f773f7ced78a"
+    },
+    {
+      "source": "Frames.lean",
+      "target": "Intrexagon/Consequences/Frames.lean",
+      "source_sha256": "845cdf704010f0e60c62c6d321ffd0ebcbe3b8c59bab1b0a6722669adfc03d2b",
+      "ported_sha256": "ab99af259ab28f66b6ad25bfd0c725c140482d1e009e1d4f10b377ac0ee42772"
+    },
+    {
+      "source": "GeneralPosition.lean",
+      "target": "Intrexagon/Consequences/GeneralPosition.lean",
+      "source_sha256": "0ce77645ff144e9d9f4d3c07dcd2fcddc11a6ad959a34b1fe3ce7aa4f0a2e582",
+      "ported_sha256": "6a8b9295d1db621be191907f199c041d2611c4a43a53668a20bcfa395347d4c6"
+    },
+    {
+      "source": "Heights.lean",
+      "target": "Intrexagon/Consequences/Heights.lean",
+      "source_sha256": "ffd1a34e650ad7e6a5df546a1013d9916e440e40138d60007db23008d97805a0",
+      "ported_sha256": "488925d9e5ec8950422ceec405db121501b620512f9ad83c02db03949641c15a"
+    },
+    {
+      "source": "Limit.lean",
+      "target": "Intrexagon/Consequences/Limit.lean",
+      "source_sha256": "aeca12fcb8f8fac6c45ee5cc95ebaf13f8394a039cb70059911857929f05724c",
+      "ported_sha256": "69d2c5db7f66143b539bea6969f5e12fbea5750cb7b21dbab4e2fe43dab9737f"
+    },
+    {
+      "source": "Minors.lean",
+      "target": "Intrexagon/Consequences/Minors.lean",
+      "source_sha256": "73106e8682dc0f2bb4601a5d64ef5992005ea33179e1dfd28381c5187ff2250e",
+      "ported_sha256": "db15f7df6cd2310b6bd5fe89261c05342d5d281d2133f0782edbbb0dbfd4a972"
+    },
+    {
+      "source": "MonoMotion.lean",
+      "target": "Intrexagon/Consequences/MonoMotion.lean",
+      "source_sha256": "bfceddfeb0c86628ca2f8aa0416b740ce984f8978057cb8fb651800255619d6c",
+      "ported_sha256": "9cd356d8190b1659e9cccdf55bb60f9e825599d3ea3140f68f12f42256087da0"
+    },
+    {
+      "source": "Move.lean",
+      "target": "Intrexagon/Consequences/Move.lean",
+      "source_sha256": "32cd031c5637f444f3f6244fbac2ed37a4a4ac19cf8bbbcefd13176e001187d0",
+      "ported_sha256": "9825c3af8fddc97426e8fb96e361f50e063490845f6c7d5536a4eac358ceb57e"
+    },
+    {
+      "source": "OrderEnvelope.lean",
+      "target": "Intrexagon/Consequences/OrderEnvelope.lean",
+      "source_sha256": "b1dd72fdd2ceaeb3ec844d4ca7ed879f0dc96b888dbbc6f75b1ffa5f681de682",
+      "ported_sha256": "69a42bd92d595aa4f81e4ded6f81cf8051bc2098bdf3de45363758490af3b725"
+    },
+    {
+      "source": "OrderExtension.lean",
+      "target": "Intrexagon/Consequences/OrderExtension.lean",
+      "source_sha256": "53b378a38aa47a765e69e7fc0c9d0d6a7179b5cf7b187e2c3536ee9dae8ecced",
+      "ported_sha256": "e15bbdd0cc7e6dd3092dc5e6e8d591b2ed855021f307c4a3140e13ccfebbe1fc"
+    },
+    {
+      "source": "PairCoordinates.lean",
+      "target": "Intrexagon/Consequences/PairCoordinates.lean",
+      "source_sha256": "d9ded618564e8e36f3427524540e250bfa0b2fc125393cbc5cbc325aa1838a98",
+      "ported_sha256": "416a61153317756e031cfcc624078dcf55ee1a855ccb5ae6df341135307c9acb"
+    },
+    {
+      "source": "PairSpace.lean",
+      "target": "Intrexagon/Consequences/PairSpace.lean",
+      "source_sha256": "b6dc82b20f001df51c648647ae3faf0a23eb156379aa94ed3d48284a211da393",
+      "ported_sha256": "15e554742c93875a4244c54345a4998283253f233bb0cfbc950fd887d646ba87"
+    },
+    {
+      "source": "Removal.lean",
+      "target": "Intrexagon/Consequences/Removal.lean",
+      "source_sha256": "58381e8f62e867dbfe18b4dd37a80525d32884bae653e7a1817f23f3bd15618f",
+      "ported_sha256": "620f1022fb887a7d62c04a9d4f9a73424e88f588466f9f5708b16b87ef625820"
+    },
+    {
+      "source": "Secant.lean",
+      "target": "Intrexagon/Consequences/Secant.lean",
+      "source_sha256": "f11e28543e0e48e8c6b5314837ac7e10d993b14d3e337c4a75215e737956b79f",
+      "ported_sha256": "640041c79807f0652927d525b17487ace5e697cd73a9b29b265578abf1821a96"
+    },
+    {
+      "source": "Sections.lean",
+      "target": "Intrexagon/Consequences/Sections.lean",
+      "source_sha256": "6fefac6c14af2895384b6b84770f21b19e38ac04a5805e71b65f9c317d4e18fb",
+      "ported_sha256": "45cd14187caa9872f226c79d69ee0552ac02781773f868fd9e0787f5eb1ab037"
+    },
+    {
+      "source": "Signs.lean",
+      "target": "Intrexagon/Consequences/Signs.lean",
+      "source_sha256": "22838cf6067ddc43a95baa478468cb628239f3ee5eab8070cd73f438ac1118aa",
+      "ported_sha256": "e9a1b1977ea9d54b6916d8aed3a1c5cfb532bc50ef255999a1cb327bb9ced5b2"
+    },
+    {
+      "source": "Tame/Affine.lean",
+      "target": "Intrexagon/Consequences/Tame/Affine.lean",
+      "source_sha256": "4f3ef909c1a6f9f7ca77ffe2ada405e53b28bb67e8daf3b8315818314ca9bc2b",
+      "ported_sha256": "9957ed01e627cbac507458e847e0d1aa8495facb988c7dc39bded078dc159afd"
+    },
+    {
+      "source": "Tame/Cyclic.lean",
+      "target": "Intrexagon/Consequences/Tame/Cyclic.lean",
+      "source_sha256": "537802e9858b2da4b9ffa9e31464297ceb846eb7ae8d248d4f8d7ffaa5d18fb5",
+      "ported_sha256": "ae27f51a2c518415c34f87e082b5031b93d5028565bf06bdd83198d10f915364"
+    },
+    {
+      "source": "Tame/Stability.lean",
+      "target": "Intrexagon/Consequences/Tame/Stability.lean",
+      "source_sha256": "7b1c90df4f597beb803272cb9577e885989959092eba7f1dcb0f10deb21ad224",
+      "ported_sha256": "f540409a0842770a25cabc9d184f5a53fef2275e9bf63285dadde42cda5fc2d6"
+    },
+    {
+      "source": "Tame/Statement.lean",
+      "target": "Intrexagon/Consequences/Tame/Statement.lean",
+      "source_sha256": "9918448372264137f03d10dee40dfade8bed88869ba309581b048351683447f2",
+      "ported_sha256": "a56160e9ab154e9f72d4a5387c4b2955894161fc3d1979eb99715d362b2ec912"
+    },
+    {
+      "source": "Tame/TriangleTest.lean",
+      "target": "Intrexagon/Consequences/Tame/TriangleTest.lean",
+      "source_sha256": "295299f645ed57c111a47d82c61f2a2b5dfac5a4e5a1219a339e3ab239ab106d",
+      "ported_sha256": "8634914707b87ea6333874e5208fcd26cdd1812665ae66245945e06f66755748"
+    },
+    {
+      "source": "TorusObstruction.lean",
+      "target": "Intrexagon/Consequences/TorusObstruction.lean",
+      "source_sha256": "d295349490f63fe15808631b126ec2f0fd89ff39363e652d4e1adb6c889fe344",
+      "ported_sha256": "3268457b761e2174712899187fd6e71eaed263490ee19696b53cb49f8b32e335"
+    },
+    {
+      "source": "Further.lean",
+      "target": "Intrexagon/Consequences/Further.lean",
+      "source_sha256": "bbd8ff87e9c9d11aa6effaa90ca9f6d8da2268f0cd9430eec25dbfa6b91f7109",
+      "ported_sha256": "333d6ea23e0011725b12c58e9eedb420afa292b44afd9bdcfa5e356001af52af"
+    }
+  ],
+  "visibility_edits": [
+    {
+      "file": "Intrexagon/Consequences/Tame/Affine.lean",
+      "old": "private theorem mirror_cont",
+      "new": "theorem mirror_cont",
+      "reason": "The public mirrorHomeomorph structure exposes these continuity proof fields."
+    }
+  ],
+  "documentation_edits": [
+    {
+      "file": "Intrexagon/Consequences/Tame/Statement.lean",
+      "old": "/-!\n# The tame intrexagon problem\n\nThe time and space models, ambient isotopy, round circle, edge interpolation and\ntwo torus trefoils follow Trefoil/Statement.lean in the analytic Fixed_Return\nproject. Here the parametrized knot is only continuous. Tameness is a separate\nexistence statement about an ambient homeomorphism. It gives no regularity\nof the parametrization or geometrical control of the inscribed chords.\n-/",
+      "new": "/-!\n# Continuous knots and inscribed trefoil hexagons\n\nThe knot is a continuous periodic parametrization. Ambient isotopy, the round\ncircle, straight edges and both torus-trefoil images are defined explicitly.\nTameness is a separate predicate and is not assumed by the eight corollaries.\n-/"
+    },
+    {
+      "file": "Intrexagon/Consequences/Tame/Cyclic.lean",
+      "old": "/-! Adapted from Fixed_Return: Trefoil/Relabel and CyclicSourceOrder.\nOnly periodicity is needed to normalize the starting time. -/",
+      "new": "/-! Cyclic relabelling. Only periodicity is needed to normalize the starting time. -/"
+    },
+    {
+      "file": "Intrexagon/Consequences/Tame/Stability.lean",
+      "old": "/-! Embedded polygon stability. Adapted from Fixed_Return: Trefoil/Ambient,\nTrefoil/Stability, Trefoil/Interpolation and EmbeddedHexagonMotion.\nThe time domain and ambient isotopy agree with IndependentIntrexagon.Statement. -/",
+      "new": "/-! Embedded polygon stability, ambient motions, and interpolation.\nThe time domain and ambient isotopy are those of the statement module. -/"
+    }
+  ]
+}

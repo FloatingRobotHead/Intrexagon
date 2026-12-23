@@ -7,9 +7,10 @@ Outputs and logs stay under .lake/palomar-check. No historical objects are used.
 """
 from pathlib import Path
 import argparse, concurrent.futures, graphlib, hashlib, json, os, re
-import subprocess, time
+import subprocess, time, tomllib
 
 root = Path(__file__).resolve().parents[1]
+heartbeats = tomllib.loads((root/'lakefile.toml').read_text())['leanOptions']['maxHeartbeats']
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--jobs', type=int, default=2)
 parser.add_argument('--resume', action='store_true', help='reuse only objects with matching source and dependency hashes')
@@ -47,7 +48,7 @@ def build(m):
     if (old.get('exit') == 0 and all(old.get(k) == v for k,v in signature.items())
             and obj.exists() and old.get('olean_sha256') == sha(obj)):
         return old
-    argv = ['lean', '-j4', '-DmaxHeartbeats=1400000', '-R', '.',
+    argv = ['lean', '-j4', f'-DmaxHeartbeats={heartbeats}', '-R', '.',
             str(source.relative_to(root)), '-o', str(obj)]
     log = logs / (m + '.log')
     start = time.monotonic()

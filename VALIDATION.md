@@ -1,51 +1,54 @@
 # Verification of this package
 
-All 37 packaged Lean files compile together with Lean 4.36.0, including the
-universal theorem and all six corollary endpoints. The main theorem's proof
-bodies remain unchanged. The corollaries use the universal six-point certificate;
-the old knot-complement argument is absent from this source tree.
+The package combines the all-knots Intrexagon theorem with eight independent
+corollaries. `comparator.json` selects nine endpoints. `Challenge.lean` imports
+only Mathlib and has nine intentional proof holes; `Solution.lean` supplies the
+nine proofs with no tameness hypothesis.
 
-`validation/corollary-build.json` records the compiled Lean source hashes and
-the seven public endpoints. The pinned Palomar workflow records the independent
-checks for the exact commit. Its full result must be checked before submission.
+The forty independent proof modules import only Mathlib and each other.
+`Intrexagon/Consequences/Bridge.lean` supplies their theorem premise using
+`Tame.universal_intrexagon`. The compiled dependency audit checks the independent
+library separately, including opaque theorem bodies, for placeholders, local
+axioms, unsafe declarations, and references to the main proof or its certificate.
 
-This package selects the full theorem and six corollary endpoints in
-`comparator.json`. `Challenge.lean` has seven intentional proof holes and
-imports only Mathlib. `Solution.lean` applies the full theorem and its
-corollaries, with no tameness hypothesis.
+`provenance/eight-corollaries.json` records the source archive, source hashes,
+module-system port, and visibility edits. The definitions and proof bodies are
+preserved. `scripts/check_package.py` checks the ported hashes and the original
+main-theorem migration: it reverses the recorded compatibility modifiers and
+compares its baseline source bodies byte-for-byte.
 
-The original main-theorem migration preserves its baseline proof and definition bodies. Visibility
-changes are recorded in `provenance/compatibility-edits.json`; the preservation
-check reverses those modifiers and compares each section byte-for-byte.
-`provenance/module-migration.json` records the source commit, output modules,
-line counts and body hashes. Every submitted Lean file uses `module` and is
-below 10,000 lines. The standalone Challenge is below 300 lines and 32 KiB.
+Every packaged Lean file uses the module system and has fewer than 10,000 lines.
+The standalone Challenge has fewer than 300 lines and 32 KiB.
 
-To rebuild every source with bounded concurrency:
+```sh
+lake build
+python3 scripts/check_package.py
+bash scripts/audit_corollaries.sh
+lake comparator
+```
+
+For a fresh build of every source with bounded concurrency:
 
 ```sh
 lake env python3 scripts/rebuild.py --jobs 2
 ```
 
-This writes source and dependency hashes, timings and diagnostics under
-`.lake/palomar-check`. The driver checks all packaged source, not only the
-selected endpoint. Standard project builds use `lake build`.
+The rebuild writes source and dependency hashes, timings and diagnostics under
+`.lake/palomar-check`. `validation/corollary-build.json` records source hashes
+and the selected endpoints from the integrated verification.
 
-The `Palomar mechanical preflight` GitHub Actions workflow invokes Palomar's
-complete protected verifier in `full` mode at a pinned pipeline commit.
-Consult its result for the exact submitted source commit. A local build is
-not a substitute for that workflow, and a workflow pass is not an editorial
-decision or registration. This document does not predeclare a pending run's
-outcome. No independent human referee report is asserted.
+Comparator checks all nine statements, the permitted axioms, and replay in
+Lean's kernel. Independent replay uses con-leche and con-ron with `--verified`.
+The export/replay commands are in `scripts/verify_corollaries.py`; they use
+Lean's bundled `leanexport` and the configured endpoints.
+
+The `Palomar mechanical preflight` workflow invokes Palomar's complete protected
+verifier in `full` mode at a pinned pipeline commit. Consult its result for the
+exact submitted source commit. A local build is not a substitute for that
+workflow, and a workflow pass is not an editorial decision or registration.
+This document does not predeclare a pending run's outcome. No independent human
+referee report is asserted.
 
 Toolchain: Lean 4.36.0. Mathlib is pinned by the committed manifest to
 `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. The only permitted axioms are
 `propext`, `Quot.sound`, and `Classical.choice`.
-
-For independent statement comparison and kernel replay, run `lake comparator`.
-It builds and exports the Challenge and Solution with the required primitive
-kernel declarations, checks all seven statements and the axiom allowlist, and
-replays the solution in Lean's kernel. Additional checkers can be configured via
-`external_kernels` in a copy of `comparator.json`, including
-`["con-leche", "--verified", "--jobs=2"]` and
-`["con-ron", "--verified", "--jobs=2"]`.

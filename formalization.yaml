@@ -4,16 +4,27 @@ project:
   description: |-
     For every nontrivial knot in ℝ³, there exist six distinct points on the knot such that connecting them by straight segments in the order they appear on the knot, and closing the polygon, forms an inscribed hexagonal trefoil.
 
+
     ## Corollaries
 
-    The following three theorems hold for all nontrivial knots, including wild
-    knots, as corollaries of the Intrexagon theorem:
+    The following eight results hold for all nontrivial knots, including wild
+    knots, as corollaries of the Intrexagon theorem. Their proofs use the theorem's
+    statement alone and are verified with Lean and con-leche.
 
     | Result | Consequence |
     | --- | --- |
     | Fáry–Milnor | Total curvature, defined as the supremum of turning angles of inscribed polygons, is strictly greater than 4π. |
-    | Second hull | The second hull is nonempty; under the stated plane-contact convention, it contains a nondegenerate line segment. |
-    | Milnor six-point theorem | Some plane contains six distinct points of the knot, without a finite-crookedness assumption. |
+    | Second hull | The second hull is nonempty under the stated plane-contact convention. |
+    | Milnor six-point theorem | Some plane section has at least six connected components, hence six distinct knot points, without a finite-crookedness assumption. |
+    | Second-hull segment | The second hull contains a nondegenerate closed line segment. |
+    | Crookedness bound | Every nonzero linear height has at least two distinct local-maximum points. |
+    | Four-point sections in every direction | In each plane direction, some parallel plane contains at least four distinct points of the knot. |
+    | Open family of six-point sections | A nonempty open family of plane parameters gives six-component sections and at least three connected components of local maxima. |
+    | Superbridge bound | The component-count superbridge index defined here is at least three, over all continuous ambient-isotopic representatives. |
+
+    See [MATHEMATICS.md](MATHEMATICS.md) for the contact and maximum-counting
+    conventions. The [full development](Intrexagon/MainTheorem.lean) also contains
+    other corollaries, which are outside the eight selected here.
   authors: ["Gabriel Aiden","Erez Aiden","Jason Cantarella","Dimos Gkountaroulis","Guy Nir","DeWitt Sumners"]
   responsible_maintainers: ["Gabriel Aiden"]
   license: "Apache-2.0"
@@ -24,7 +35,8 @@ sources:
     type: "original-proof"
     relationship: "other"
     note: >-
-      The submitted Lean development presents the Intrexagon theorem and its proof.
+      The submitted Lean development presents the Intrexagon theorem and its proof,
+      together with eight corollaries proved from its statement.
   - title: "Inscribed Trefoil Knots"
     authors: ["Cole Hugelmeyer"]
     id: "arXiv:1804.09818"
@@ -36,9 +48,9 @@ status:
   scope: |-
     The standalone statement is [Challenge.lean](Challenge.lean);
     [Solution.lean](Solution.lean) applies the full theorem.
-    The compared endpoints include the universal intrexagon theorem and six
-    precise statements for the three corollary families, all covering nontrivial
-    continuous knots, including wild knots. See
+    The nine compared endpoints are the universal Intrexagon theorem and the eight
+    corollaries above, all covering nontrivial continuous knots, including wild
+    knots. See
     [MATHEMATICS.md](MATHEMATICS.md) for definitions and literature,
     [formalization.yaml](formalization.yaml) for provenance, and
     [VALIDATION.md](VALIDATION.md) for reproducible verification.
@@ -68,9 +80,11 @@ fidelity:
     the trefoil conclusion use ambient isotopy. The conclusion guarantees
     a trefoil of either handedness; it does not assert that both handednesses
     occur. The formal proof uses the standard Lean axioms propext,
-    Quot.sound, and Classical.choice.
+    Quot.sound, and Classical.choice. The corollary contact and maximum-counting
+    conventions are defined in Challenge.lean and explained in MATHEMATICS.md.
 review:
   status: "Self-assessed, with machine verification."
   notes: >-
-    The proof was checked by Lean and con-leche and passed Palomar's full
-    mechanical preflight. No independent human mathematical review is recorded.
+    The main theorem and all eight corollaries were checked by Lean and con-leche.
+    Palomar's full mechanical preflight checks the exact submitted commit.
+    No independent human mathematical review is recorded.

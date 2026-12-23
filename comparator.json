@@ -5,10 +5,12 @@
     "PalomarIntrexagon.universal_intrexagon",
     "PalomarIntrexagon.Curvature.fary_milnor",
     "PalomarIntrexagon.ClassicalKnots.second_hull",
-    "PalomarIntrexagon.ClassicalKnots.second_hull_segment",
-    "PalomarIntrexagon.ClassicalKnots.second_hull_contacts",
     "PalomarIntrexagon.ClassicalKnots.milnor_six_intersections",
-    "PalomarIntrexagon.ClassicalKnots.six_distinct_coplanar_points"
+    "PalomarIntrexagon.ClassicalKnots.second_hull_segment",
+    "PalomarIntrexagon.ClassicalKnots.crookedness",
+    "PalomarIntrexagon.ClassicalKnots.four_sections",
+    "PalomarIntrexagon.ClassicalKnots.open_six",
+    "PalomarIntrexagon.ClassicalKnots.superbridge_lower"
   ],
   "definition_names": [],
   "permitted_axioms": [
