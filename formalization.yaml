@@ -72,5 +72,5 @@ fidelity:
 review:
   status: "Self-assessed, with machine verification."
   notes: >-
-    Commit 44b9b27 was checked by Lean and con-leche and passed Palomar's full
+    The proof was checked by Lean and con-leche and passed Palomar's full
     mechanical preflight. No independent human mathematical review is recorded.
