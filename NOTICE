@@ -1,11 +1,5 @@
-This package includes the existing tame intrexagon and classical-corollary
-formalizations developed with substantial AI assistance under Gabriel Aiden's
-direction. The full-theorem statement adapter and submission documentation were prepared
-with OpenAI Codex on 20 December 2026.
+The Intrexagon theorem and its Lean formalization were developed with
+substantial AI assistance under Gabriel Aiden's direction.
 
-The current package uses Lean 4.36.0. The source-format changes made for this
-package are listed in provenance/module-migration.json.
-
-Lean, Mathlib, and their dependencies retain their own authorship and licenses.
-The cited mathematical literature is not relicensed by this package.
-
+The project uses Lean 4.36.0 and Mathlib. Lean, Mathlib, and their
+dependencies retain their own authorship and licenses.
