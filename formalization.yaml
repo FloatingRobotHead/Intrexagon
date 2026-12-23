@@ -59,15 +59,6 @@ related_formalizations:
       Challenge/Solution pair and metadata. Proof and definition bodies are preserved; module-migration.json records
       section hashes, and compatibility-edits.json records visibility changes.
       All substantive Lean proof sources are included in this repository.
-  - id: "https://github.com/Toolbloxindex/solved-problems"
-    authors: ["Tomás Correia"]
-    relationship: "adapts"
-    note: >-
-      Inherited attribution for the knot-complement argument in the Topology
-      section: release v0.0.202612030029, results/mo-202487/proof.lean,
-      Apache-2.0. The original attribution and license notice are retained.
-      The historical upstream release identity has not been independently
-      authenticated during packaging. The adapted source is included here.
 status:
   scope: >-
     One compared endpoint, PalomarIntrexagon.universal_intrexagon, states the
