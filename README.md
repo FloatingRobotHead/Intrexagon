@@ -20,9 +20,7 @@ statement alone and are verified with Lean and con-leche.
 | Open family of six-point sections | A nonempty open family of plane parameters gives six-component sections and at least three connected components of local maxima. |
 | Superbridge bound | The component-count superbridge index defined here is at least three, over all continuous ambient-isotopic representatives. |
 
-See [MATHEMATICS.md](MATHEMATICS.md) for the contact and maximum-counting
-conventions. The [full development](Intrexagon/MainTheorem.lean) also contains
-other corollaries, which are outside the eight selected here.
+**There are many more corollaries of the Intrexagon theorem.**
 
 ## Authors
 
