@@ -47,12 +47,10 @@ replacing its proof with an assumed certificate or classification theorem.
 ## Mathematical context
 
 Cole Hugelmeyer's [Inscribed Trefoil Knots](https://arxiv.org/abs/1804.09818)
-proves the six-point conclusion for analytic parametrizations with nonzero
-derivative and nonzero quadratic Conway coefficient. Jonah Yoshida's
-[smooth-knot result](https://arxiv.org/abs/2410.05543) treats an odd quadratic
-coefficient and also establishes both handednesses in the analytic case.
-The submitted statement removes those regularity and coefficient hypotheses
-and includes wild embeddings. It does not claim to formalize their proofs.
+proves a six-point conclusion for analytic parametrizations with nonzero
+derivative and nonzero quadratic Conway coefficient. The theorem submitted
+here applies to all nontrivial continuous knots, including wild knots.
+Its Lean proof does not import or formalize that paper's proof.
 
 This is a geometric knot-theory claim of interest to researchers studying
 inscribed polygons, knot invariants, and wild embeddings. Its generality
