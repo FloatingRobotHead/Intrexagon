@@ -57,17 +57,11 @@ inscribed polygons, knot invariants, and wild embeddings. Its generality
 requires careful review of the explicit definitions. The literature account
 is not an exhaustive novelty search or a claim of priority.
 
-## Provenance and scope
+## Scope and production
 
-Gabriel Aiden directed the project with substantial AI assistance in its
-mathematics, code and checking. The public baseline is
-[`54235e537557f6317a0af946a19264a648c1aed6`](https://github.com/FloatingRobotHead/Intrexagon/tree/54235e537557f6317a0af946a19264a648c1aed6).
-The package retains the baseline's proof sections, separated into files that
-meet Palomar's size and module requirements. The migration inventory records
-hashes of the preserved bodies; a separate compatibility inventory records
-visibility modifiers required by the module system. Legacy elaboration settings
-are made explicit. These changes do not change theorem statements or proofs.
+Gabriel Aiden directed the mathematics and Lean formalization with substantial
+AI assistance. The Lean proof is included in this repository.
 
-One theorem is selected for registration. Classical corollaries and examples
-remaining in the inherited source are not additional registered claims.
-No independent human peer review or completed Palomar registration is asserted.
+The selected result is the universal intrexagon theorem. The classical
+corollaries and examples in the source are not separately selected for
+registration. No independent human peer review is asserted.
