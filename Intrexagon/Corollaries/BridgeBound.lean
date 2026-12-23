@@ -86,7 +86,7 @@ theorem alternating_plane {v : V6} (tr : TrefoilHexagon v) :
     linarith
   all_goals simp only [LinearMap.sub_apply]; linarith
 
-private theorem cross {g : ℝ → ℝ} (cg : Continuous g) {a b s : ℝ} (ab : a<b)
+theorem cross {g : ℝ → ℝ} (cg : Continuous g) {a b s : ℝ} (ab : a<b)
     (sign : (g a<s ∧ s<g b) ∨ (g b<s ∧ s<g a)) :
     ∃ x ∈ Ioo a b, g x = s := by
   rcases sign with ⟨l,r⟩|⟨r,l⟩
