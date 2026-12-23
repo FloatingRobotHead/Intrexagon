@@ -8,7 +8,8 @@ analyticity, smoothness, finite length or a curvature assumption.
 ## Exact statement
 
 `Challenge.lean` imports only Mathlib and defines every project-specific
-notion used by its sole theorem, `PalomarIntrexagon.universal_intrexagon`.
+notion used by seven compared theorems: the universal Intrexagon theorem and six
+corollary formulations in three families.
 A knot is a continuous period-one map from the real line, injective on
 `[0,1)`. Periodicity induces a continuous map from the parameter circle;
 injectivity on a fundamental interval makes that map injective. Compactness
@@ -62,6 +63,7 @@ is not an exhaustive novelty search or a claim of priority.
 Gabriel Aiden directed the mathematics and Lean formalization with substantial
 AI assistance. The Lean proof is included in this repository.
 
-The selected result is the universal intrexagon theorem. The classical
-corollaries and examples in the source are not separately selected for
-registration. No independent human peer review is asserted.
+The selected claims include strict polygonal total curvature greater than
+4π, the second hull with a nondegenerate segment and its specified plane-contact
+convention, and a plane with six separated contacts and six distinct knot points.
+The contact result makes no transversality or component-count assertion. No independent human peer review is asserted.
