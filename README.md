@@ -2,6 +2,22 @@
 
 - For every nontrivial knot in ℝ³, there exist six distinct points on the knot such that connecting them by straight segments in the order they appear on the knot, and closing the polygon, forms an inscribed hexagonal trefoil.
 
+
+## Corollaries
+
+The inscribed hexagonal trefoil gives the following consequences for every
+nontrivial knot, including wild knots:
+
+| Result | Consequence |
+| --- | --- |
+| Fáry–Milnor | Total curvature, defined as the supremum of turning angles of inscribed polygons, is strictly greater than 4π. |
+| Second hull | The second hull is nonempty; under the stated plane-contact convention, it contains a nondegenerate line segment. |
+| Milnor six-point theorem | Some plane contains six distinct points of the knot, without a finite-crookedness assumption. |
+
+The selected Palomar endpoint is the universal intrexagon theorem. The
+corollaries are described here as consequences; they are not separate
+compared declarations in this commit.
+
 ## Authors
 
 - Gabriel Aiden
