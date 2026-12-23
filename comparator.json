@@ -2,7 +2,13 @@
   "challenge_module": "Challenge",
   "solution_module": "Solution",
   "theorem_names": [
-    "PalomarIntrexagon.universal_intrexagon"
+    "PalomarIntrexagon.universal_intrexagon",
+    "PalomarIntrexagon.Curvature.fary_milnor",
+    "PalomarIntrexagon.ClassicalKnots.second_hull",
+    "PalomarIntrexagon.ClassicalKnots.second_hull_segment",
+    "PalomarIntrexagon.ClassicalKnots.second_hull_contacts",
+    "PalomarIntrexagon.ClassicalKnots.milnor_six_intersections",
+    "PalomarIntrexagon.ClassicalKnots.six_distinct_coplanar_points"
   ],
   "definition_names": [],
   "permitted_axioms": [
