@@ -26,11 +26,11 @@ challenge=(root/'Challenge.lean').read_text()
 solution=(root/'Solution.lean').read_text()
 assert len(challenge.splitlines())<300 and len(challenge.encode())<32*1024
 assert all(x.startswith('Mathlib.') for x in re.findall(r'^public import (.+)$',challenge,re.M))
-# Statement equality for all seven endpoints is checked by Lake Comparator.
+# Statement equality for all six endpoints is checked by Lake Comparator.
 assert 'public import Intrexagon.Consequences.Bridge' in solution
 assert not re.search(r'\bsorry\b', solution)
 config=json.loads((root/'comparator.json').read_text())
-assert len(config['theorem_names']) == 7
+assert len(config['theorem_names']) == 6
 for p in (root/'Intrexagon').rglob('*.lean'):
     assert not re.search(r'\b(sorry|sorryAx)\b',p.read_text()),p
     assert not re.search(r'MO202487|not_homeomorphic_knot',p.read_text()),p
@@ -56,6 +56,6 @@ for m in port['modules']:
     imports=re.findall(r'^public import (.+)$',p.read_text(),re.M)
     assert all(i.startswith('Mathlib.') or (i.startswith('Intrexagon.Consequences.') and i!='Intrexagon.Consequences.Bridge') for i in imports),p
     assert not re.search(r'\bTame\.(universal|Minor)|universal_certificate',p.read_text()),p
-assert challenge.count('  sorry')==7
+assert challenge.count('  sorry')==6
 assert not list((root/'Intrexagon/Corollaries').glob('*.lean'))
-print('PASS: forty independent module hashes; seven standalone endpoints; independent import boundary.')
+print('PASS: forty independent module hashes; six standalone endpoints; independent import boundary.')

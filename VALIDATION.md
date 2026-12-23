@@ -1,9 +1,9 @@
 # Verification of this package
 
-The package combines the all-knots Intrexagon theorem with six selected independent
-corollaries. `comparator.json` selects seven endpoints. `Challenge.lean` imports
-only Mathlib and has seven intentional proof holes; `Solution.lean` supplies the
-seven proofs with no tameness hypothesis.
+The package combines the all-knots Intrexagon theorem with five selected independent
+corollaries. `comparator.json` selects six endpoints. `Challenge.lean` imports
+only Mathlib and has six intentional proof holes; `Solution.lean` supplies the
+six proofs with no tameness hypothesis.
 
 The forty independent proof modules import only Mathlib and each other.
 `Intrexagon/Consequences/Bridge.lean` supplies their theorem premise using
@@ -38,7 +38,7 @@ The rebuild writes source and dependency hashes, timings and diagnostics under
 and the endpoints from verification of the independent proof library. The
 current selection in `comparator.json` is a subset of those verified results.
 
-Comparator checks all seven statements, the permitted axioms, and replay in
+Comparator checks all six statements, the permitted axioms, and replay in
 Lean's kernel. Independent replay uses con-leche and con-ron with `--verified`.
 The export/replay commands are in `scripts/verify_corollaries.py`; they use
 Lean's bundled `leanexport` and the configured endpoints.

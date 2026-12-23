@@ -75,10 +75,6 @@ def edge (p q : Space) (s : ℝ) := (1-s) • p + s • q
 def polygonMap {n : ℕ} [NeZero n] (v : Fin n → Space) (a : Fin n × EdgeTime) : Space :=
   edge (v a.1) (v (a.1+1)) a.2
 
-def TrefoilHexagon (v : Fin 6 → Space) : Prop :=
-  Function.Injective (polygonMap v) ∧
-    ∃ m : Bool, AmbientIsotopic (range (polygonMap v)) (torusTrefoil m)
-
 /-- Six cyclically ordered points of the original embedding form an embedded polygon ambient isotopic to a trefoil of either handedness. -/
 def HasTrefoilHexagon (K : Knot) : Prop :=
   ∃ t : Fin 6 → ℝ, StrictMono t ∧ (∀ i, t i ∈ Ico 0 1) ∧
@@ -141,9 +137,6 @@ def SixAt (K : Knot) (H : Form) (s : ℝ) : Prop := H ≠ 0 ∧
 
 def SixSections (K : Knot) : Prop := ∃ H s, SixAt K H s
 
-def Zigzag (v : Fin 6 → Space) (H : Form) (s : ℝ) : Prop :=
-  s < H (v 0) ∧ H (v 1) < s ∧ s < H (v 2) ∧ H (v 3) < s ∧ s < H (v 4) ∧ H (v 5) < s
-
 /-- Set of knot points that are non-strict local maxima. -/
 def peakSet (K : Knot) (H : Form) : Set Space :=
   K.curve '' {x | IsLocalMax (H ∘ K.curve) x}
@@ -189,18 +182,6 @@ open Set
 theorem second_hull_segment (K : Knot) (kn : ¬ IsUnknot (range K.curve)) :
     ∃ P Q : Space, P ≠ Q ∧ segment ℝ P Q ⊆ Hull.secondHull K := by
   exact IndependentIntrexagon.second_hull_segment IndependentIntrexagon.all_knots (independent K) kn
-end PalomarIntrexagon.ClassicalKnots
-
-namespace PalomarIntrexagon.ClassicalKnots
-open Set
-/-- An open family of six-component sections and three-peak directions. -/
-theorem open_six (K : Knot) (kn : ¬ IsUnknot (range K.curve)) :
-    ∃ U : Set ((Space →L[ℝ] ℝ) × ℝ), IsOpen U ∧ U.Nonempty ∧
-      ∃ t : Fin 6 → ℝ, StrictMono t ∧ (∀ i, t i ∈ Ico 0 1) ∧
-      TrefoilHexagon (K.curve ∘ t) ∧ ∀ p ∈ U,
-        Zigzag (K.curve ∘ t) p.1.toLinearMap p.2 ∧ SixAt K p.1.toLinearMap p.2 ∧
-        3 ≤ peakComponents K p.1.toLinearMap := by
-  exact IndependentIntrexagon.open_six IndependentIntrexagon.all_knots (independent K) kn
 end PalomarIntrexagon.ClassicalKnots
 
 namespace PalomarIntrexagon.ClassicalKnots
