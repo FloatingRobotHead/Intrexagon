@@ -14,10 +14,6 @@ nontrivial knot, including wild knots:
 | Second hull | The second hull is nonempty; under the stated plane-contact convention, it contains a nondegenerate line segment. |
 | Milnor six-point theorem | Some plane contains six distinct points of the knot, without a finite-crookedness assumption. |
 
-The selected Palomar endpoint is the universal intrexagon theorem. The
-corollaries are described here as consequences; they are not separate
-compared declarations in this commit.
-
 ## Authors
 
 - Gabriel Aiden
@@ -32,8 +28,9 @@ compared declarations in this commit.
 
 The standalone statement is [Challenge.lean](Challenge.lean);
 [Solution.lean](Solution.lean) applies the full theorem.
-The sole compared endpoint is `PalomarIntrexagon.universal_intrexagon`, covering
-all nontrivial continuous knots, including wild knots. See
+The compared endpoints include the universal intrexagon theorem and six
+precise statements for the three corollary families, all covering nontrivial
+continuous knots, including wild knots. See
 [MATHEMATICS.md](MATHEMATICS.md) for definitions and literature,
 [formalization.yaml](formalization.yaml) for provenance, and
 [VALIDATION.md](VALIDATION.md) for reproducible verification.
