@@ -4,8 +4,8 @@
 
 ## Authors
 
-- Erez Aiden
 - Gabriel Aiden
+- Erez Aiden
 - Jason Cantarella
 - Dimos Gkountaroulis
 - Guy Nir
