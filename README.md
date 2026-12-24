@@ -42,17 +42,6 @@ All sixteen numbered poster corollaries are covered below, with related strength
 
 **There are many more corollaries of the Intrexagon theorem.**
 
-## Reading and checking the development
-
-The supporting proof is organized in [Proof/](Proof/README.md), with folders for geometry, the foundational development, and the universal theorem.
-
-- [Challenge.lean](Challenge.lean): standalone definitions and the seventeen statements of record, importing only Mathlib.
-- [Solution.lean](Solution.lean): proofs of those same statements from the development.
-- [Poster.lean](Poster.lean): entry point for the theorem and corollaries.
-- [MATHEMATICS.md](MATHEMATICS.md): conventions, source correspondence, and literature context.
-- [VALIDATION.md](VALIDATION.md): reproducible checks and verification results.
-- [formalization.yaml](formalization.yaml): authorship, provenance, and automation disclosure.
-
 ## Development and use of AI
 
 The initial concept came from a biological collaboration in which we investigated
