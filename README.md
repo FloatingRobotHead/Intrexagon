@@ -7,9 +7,9 @@ For every nontrivial continuous knot in ℝ³, there exist six distinct points o
 - Gabriel Aiden
 - Erez Aiden
 - Jason Cantarella
-- Dimos Gkountaroulis
+- Dimos Goundaroulis
 - Guy Nir
-- DeWitt Sumners
+- De Witt L. Sumners
 
 ## Corollaries
 
