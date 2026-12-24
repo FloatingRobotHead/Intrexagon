@@ -181,12 +181,12 @@ theorem visual_angle (K : Knot) (kn : ¬ IsUnknot (range K.curve)) :
       y ∉ range K.curve ∧ ENNReal.ofReal (4*Real.pi) < visualAngle K y := by
   sorry
 
-/-- Any finite cover of the knot by closed straight segments needs at least six segments. -/
+/-- If the knot image equals a finite union of closed straight segments, at least six segments are required. -/
 theorem six_sticks (K : Knot) (kn : ¬ IsUnknot (range K.curve)) {n : ℕ} (p q : Fin n → Space)
     (cov : range K.curve = ⋃ i, segment ℝ (p i) (q i)) : 6 ≤ n := by
   sorry
 
-/-- Any cover by axis-parallel closed segments needs at least twelve segments; coordinates may be real. -/
+/-- If the knot image equals a finite union of axis-parallel closed segments, at least twelve segments are required; coordinates may be real. -/
 theorem cubic_sticks (K : Knot) (kn : ¬ IsUnknot (range K.curve)) {n : ℕ} (p q : Fin n → Space)
     (cov : range K.curve = ⋃ i, segment ℝ (p i) (q i))
     (axes : ∀ j i k, p j i ≠ q j i → p j k ≠ q j k → i = k) : 12 ≤ n := by
@@ -201,7 +201,7 @@ theorem fary_projection (K : Knot) (kn : ¬ IsUnknot (range K.curve)) :
         (∀ i, d i ≠ 0) ∧ 4*Real.pi ≤ ∑ i, InnerProductGeometry.angle (d (i-1)) (d i) := by
   sorry
 
-/-- A cyclic shift or vertex reversal of the chosen hexagon forces a collision along any continuous straight-edge motion. -/
+/-- A continuous straight-edge motion from the chosen hexagon to its one-step cyclic shift or its reversal fixing the first vertex must lose embeddedness. -/
 theorem forced_collision (K : Knot) (kn : ¬ IsUnknot (range K.curve)) :
     ∃ t : Fin 6 → ℝ, StrictMono t ∧ (∀ i, t i ∈ Ico 0 1) ∧
       TrefoilHexagon (K.curve ∘ t) ∧ ∀ f : Time → V6, Continuous f →

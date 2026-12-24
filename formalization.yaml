@@ -21,10 +21,10 @@ project:
     | Four-point sections | For every nonzero normal, some plane meets the knot in at least four distinct points, avoiding any prescribed finite set of levels. |
     | Superbridge bound | The component-count index over continuous ambient-isotopic representatives is at least three. |
     | Visual angle | A nonempty open ball off the knot has visual angle greater than 4π. |
-    | Six straight sticks | A cover by straight segments needs at least six segments. |
-    | Twelve rectilinear sticks | A cover by axis-parallel segments needs at least twelve segments, including with real coordinates. |
+    | Six straight sticks | If the knot image equals a finite union of closed straight segments, at least six segments are required. |
+    | Twelve rectilinear sticks | If the knot image equals a finite union of axis-parallel closed segments, at least twelve segments are required; coordinates may be real. |
     | Fáry’s projection inequality | One six-point sample has at least 4π turning in every specified linear plane projection, with the stated collapsed-edge convention. |
-    | Calvo’s obstruction | A continuous straight-edge motion to a cyclic shift or reversal of the chosen hexagon must lose embeddedness. |
+    | Calvo’s obstruction | A continuous straight-edge motion from the chosen hexagon to its one-step cyclic shift or its reversal fixing the first vertex must lose embeddedness. |
     | Rational degree bound | A common-denominator polynomial representation covering the knot except possibly one point has degree bound at least six. |
     | Harmonic degree bound | A finite trigonometric representation covering the knot has highest frequency at least three. |
 
