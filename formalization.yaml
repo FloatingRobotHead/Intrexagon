@@ -42,256 +42,34 @@ project:
 classification:
   arxiv:
   - math.GT
-  msc2020:
-  - 57K10
-  - 68V15
 sources:
 - title: The Intrexagon theorem
   type: original-proof
   relationship: other
-  note: The Lean development presents the universal Intrexagon theorem and sixteen formal corollary statements,
-    with explicit conventions. The corollaries recover or extend classical conclusions discussed in the
-    proof-map references; originality is not claimed for each classical bound.
+  note: Original Lean development. Corollary references and conventions are documented in MATHEMATICS.md.
 - title: Inscribed Trefoil Knots
   authors:
   - Cole Hugelmeyer
   id: arXiv:1804.09818
   relationship: background
-  note: Background literature establishing an inscribed-trefoil result under additional hypotheses. The
-    submitted proof does not use that paper's proof.
-- title: Fáry, Thm. 3
-  location: https://www.numdam.org/item/BSMF_1949__77__128_0.pdf#page=10
-  relationship: background
-  note: Reference carried over from the supplied proof map. The relevant comparison and formal conventions
-    are recorded in MATHEMATICS.md; no result is imported as a custom axiom.
-- title: Milnor, Cor. 4.6
-  location: https://people.reed.edu/~ormsbyk/milnor-total-curvature.pdf#page=10
-  relationship: background
-  note: Reference carried over from the supplied proof map. The relevant comparison and formal conventions
-    are recorded in MATHEMATICS.md; no result is imported as a custom axiom.
-- title: Ekholm–White–Wienholtz, Cor. 2.2
-  location: https://arxiv.org/pdf/math/0405483#page=8
-  relationship: background
-  note: Reference carried over from the supplied proof map. The relevant comparison and formal conventions
-    are recorded in MATHEMATICS.md; no result is imported as a custom axiom.
-- title: CKKS, Main Theorem
-  location: https://arxiv.org/pdf/math/0204106#page=3
-  relationship: background
-  note: Reference carried over from the supplied proof map. The relevant comparison and formal conventions
-    are recorded in MATHEMATICS.md; no result is imported as a custom axiom.
-- title: Adams et al., before Cor. 1.9
-  location: https://arxiv.org/pdf/2008.06483#page=3
-  relationship: background
-  note: Reference carried over from the supplied proof map. The relevant comparison and formal conventions
-    are recorded in MATHEMATICS.md; no result is imported as a custom axiom.
-- title: Denne, proof of Thm. 32
-  location: https://arxiv.org/pdf/math/0510561#page=35
-  relationship: background
-  note: Reference carried over from the supplied proof map. The relevant comparison and formal conventions
-    are recorded in MATHEMATICS.md; no result is imported as a custom axiom.
-- title: survey, §4.2
-  location: https://arxiv.org/pdf/1608.02608#page=10
-  relationship: background
-  note: Reference carried over from the supplied proof map. The relevant comparison and formal conventions
-    are recorded in MATHEMATICS.md; no result is imported as a custom axiom.
-- title: Sullivan, Lemma 4.2
-  location: https://arxiv.org/pdf/math/0606007v2#page=11
-  relationship: background
-  note: Reference carried over from the supplied proof map. The relevant comparison and formal conventions
-    are recorded in MATHEMATICS.md; no result is imported as a custom axiom.
-- title: Jin, Prop. 2.2
-  location: https://da.lib.kobe-u.ac.jp/da/kernel/E0026804/E0026804.pdf#page=4
-  relationship: background
-  note: Reference carried over from the supplied proof map. The relevant comparison and formal conventions
-    are recorded in MATHEMATICS.md; no result is imported as a custom axiom.
-- title: Kuiper · Superbridge index
-  location: https://doi.org/10.1007/BF01458068
-  relationship: background
-  note: Reference carried over from the supplied proof map. The relevant comparison and formal conventions
-    are recorded in MATHEMATICS.md; no result is imported as a custom axiom.
-- title: Petrunin–Stadler, Thm. 8
-  location: https://arxiv.org/pdf/2203.15137v2#page=11
-  relationship: background
-  note: Reference carried over from the supplied proof map. The relevant comparison and formal conventions
-    are recorded in MATHEMATICS.md; no result is imported as a custom axiom.
-- title: Cantarella–Kusner–Sullivan, Cor. 16
-  location: https://arxiv.org/pdf/math/0103224#page=16
-  relationship: background
-  note: Reference carried over from the supplied proof map. The relevant comparison and formal conventions
-    are recorded in MATHEMATICS.md; no result is imported as a custom axiom.
-- title: Calvo, Thm. 1(i)
-  location: https://arxiv.org/pdf/math/9904037v2#page=3
-  relationship: background
-  note: Reference carried over from the supplied proof map. The relevant comparison and formal conventions
-    are recorded in MATHEMATICS.md; no result is imported as a custom axiom.
-- title: Janse van Rensburg–Promislow
-  location: https://doi.org/10.1142/S0218216599000328
-  relationship: background
-  note: Reference carried over from the supplied proof map. The relevant comparison and formal conventions
-    are recorded in MATHEMATICS.md; no result is imported as a custom axiom.
-- title: Huh–Oh, p. 2
-  location: https://arxiv.org/pdf/1512.03582#page=2
-  relationship: background
-  note: Reference carried over from the supplied proof map. The relevant comparison and formal conventions
-    are recorded in MATHEMATICS.md; no result is imported as a custom axiom.
-- title: Adams et al., Lemma 2.1
-  location: https://arxiv.org/pdf/1205.5256#page=2
-  relationship: background
-  note: Reference carried over from the supplied proof map. The relevant comparison and formal conventions
-    are recorded in MATHEMATICS.md; no result is imported as a custom axiom.
-- title: Björklund, Thm. 1.2
-  location: https://arxiv.org/pdf/0905.4186#page=3
-  relationship: background
-  note: Reference carried over from the supplied proof map. The relevant comparison and formal conventions
-    are recorded in MATHEMATICS.md; no result is imported as a custom axiom.
-- title: D’Mello–Gaba, p. 3
-  location: https://arxiv.org/pdf/2107.12823#page=3
-  relationship: background
-  note: Reference carried over from the supplied proof map. The relevant comparison and formal conventions
-    are recorded in MATHEMATICS.md; no result is imported as a custom axiom.
-- title: Needham, p. 11, citing Trautwein
-  location: https://arxiv.org/pdf/1708.09124#page=11
-  relationship: background
-  note: Reference carried over from the supplied proof map. The relevant comparison and formal conventions
-    are recorded in MATHEMATICS.md; no result is imported as a custom axiom.
-status:
-  scope: The universal Intrexagon theorem and all sixteen proof-map corollaries are selected as seventeen
-    Comparator endpoints. All project-specific statement definitions are explicit in Challenge.lean. The
-    complete proof sources are included in this repository.
-    The alternating-quadrisecant consequence combines the universal theorem with
-    Tame.Direct.cross_or_flip in Crossings; it is not a separate Comparator endpoint.
-  sorry_count: 0
-  sorry_in_definitions: 0
-  axioms:
-  - propext
-  - Quot.sound
-  - Classical.choice
+  note: Background for the inscribed-trefoil question.
 automation:
   methods:
   - method: agent
     tool_setup: OpenAI Codex assisted with Palomar packaging, proof integration, compilation, verification,
       and documentation under Gabriel Aiden's direction.
-  notes: 'The initial concept came from a biological collaboration in which we investigated
-
+  notes: |-
+    The initial concept came from a biological collaboration in which we investigated
     how frequently inscribed hexagonal trefoils appear in knots, with the goal of
-
     developing methods to identify knotting in cellular genomes. As part of this
-
     work, we searched online knot databases and found that every nontrivial knot
-
     we examined contained an inscribed hexagonal trefoil. We then used Claude
-
     Fable, ChatGPT Astra 6.2, and ChatGPT Astra 6.3 to prove and repeatedly
-
     generalize theorems guaranteeing the appearance of inscribed hexagonal
-
     trefoils in increasingly large classes of knots. Ultimately, we arrived at
-
     the general result submitted here. Early versions of the proofs combined
-
     arguments by the authors and ChatGPT. At later stages of generalization,
-
     we used ChatGPT to develop the substantive mathematical proof and then
-
-    formalize it in Lean.'
-fidelity:
-  divergences: 'The main theorem has no regularity hypothesis and permits either trefoil handedness. Corollary
-    conventions are explicit: alternating plane contacts for the second hull; connected section components
-    for Milnor; distinct local-maximum points for crookedness; connected maximum components over continuous
-    isotopic representatives for superbridge; a collapsed-edge convention for projections; common-denominator
-    and trigonometric image-cover hypotheses for degree bounds. The alternating quadrisecant meets
-    the inscribed hexagon, not necessarily the original knot. These statements are not silently identified
-    with stronger or differently normalized classical definitions. See MATHEMATICS.md.'
+    formalize it in Lean.
 review:
-  status: Self-assessed; local compilation and seventeen-endpoint verification passed; protected preflight is separate.
-  notes: Source inspection, statement-to-implementation checks, and reproducible verification results
-    are recorded in VALIDATION.md. No independent human mathematical review is recorded.
-alignment:
-  namespace: PalomarIntrexagon
-  statements:
-  - source: Intrexagon theorem
-    lean: PalomarIntrexagon.universal_intrexagon
-    module: Solution
-    status: proved
-    note: Implementation applies Tame.universal_intrexagon; verification status is recorded separately.
-  - source: Fáry–Milnor
-    lean: PalomarIntrexagon.fary_milnor
-    module: Solution
-    status: proved
-    note: 'Source implementation: Tame.fary_milnor. Exact conventions: Challenge.lean and MATHEMATICS.md.'
-  - source: Second hull
-    lean: PalomarIntrexagon.second_hull
-    module: Solution
-    status: proved
-    note: 'Source implementation: Tame.second_hull. Exact conventions: Challenge.lean and MATHEMATICS.md.'
-  - source: Milnor’s six-point theorem
-    lean: PalomarIntrexagon.milnor_six
-    module: Solution
-    status: proved
-    note: 'Source implementation: Tame.milnor_six. Exact conventions: Challenge.lean and MATHEMATICS.md.'
-  - source: Hull segment
-    lean: PalomarIntrexagon.second_hull_segment
-    module: Solution
-    status: proved
-    note: 'Source implementation: Tame.second_hull_segment. Exact conventions: Challenge.lean and MATHEMATICS.md.'
-  - source: Crookedness bound
-    lean: PalomarIntrexagon.crookedness
-    module: Solution
-    status: proved
-    note: 'Source implementation: Tame.crookedness. Exact conventions: Challenge.lean and MATHEMATICS.md.'
-  - source: Four-point sections
-    lean: PalomarIntrexagon.four_sections
-    module: Solution
-    status: proved
-    note: 'Source implementation: Tame.four_avoiding. Exact conventions: Challenge.lean and MATHEMATICS.md.'
-  - source: Open family of planes
-    lean: PalomarIntrexagon.open_six
-    module: Solution
-    status: proved
-    note: 'Source implementation: Tame.open_six. Exact conventions: Challenge.lean and MATHEMATICS.md.'
-  - source: Superbridge bound
-    lean: PalomarIntrexagon.superbridge_lower
-    module: Solution
-    status: proved
-    note: 'Source implementation: Tame.superbridge_lower. Exact conventions: Challenge.lean and MATHEMATICS.md.'
-  - source: Solid second hull
-    lean: PalomarIntrexagon.solid_second_hull
-    module: Solution
-    status: proved
-    note: 'Source implementation: Tame.Solid.solid_second_hull. Exact conventions: Challenge.lean and
-      MATHEMATICS.md.'
-  - source: Visual angle
-    lean: PalomarIntrexagon.visual_angle
-    module: Solution
-    status: proved
-    note: 'Source implementation: Tame.Solid.visual_angle. Exact conventions: Challenge.lean and MATHEMATICS.md.'
-  - source: Six straight sticks
-    lean: PalomarIntrexagon.six_sticks
-    module: Solution
-    status: proved
-    note: 'Source implementation: Tame.six_sticks. Exact conventions: Challenge.lean and MATHEMATICS.md.'
-  - source: Twelve rectilinear sticks
-    lean: PalomarIntrexagon.cubic_sticks
-    module: Solution
-    status: proved
-    note: 'Source implementation: Tame.cubic_sticks. Exact conventions: Challenge.lean and MATHEMATICS.md.'
-  - source: Fáry’s projection inequality
-    lean: PalomarIntrexagon.fary_projection
-    module: Solution
-    status: proved
-    note: 'Source implementation: Tame.fary_projection. Exact conventions: Challenge.lean and MATHEMATICS.md.'
-  - source: Calvo’s obstruction
-    lean: PalomarIntrexagon.forced_collision
-    module: Solution
-    status: proved
-    note: 'Source implementation: Tame.forced_collision. Exact conventions: Challenge.lean and MATHEMATICS.md.'
-  - source: Rational degree bound
-    lean: PalomarIntrexagon.rational_degree
-    module: Solution
-    status: proved
-    note: 'Source implementation: Tame.rational_degree. Exact conventions: Challenge.lean and MATHEMATICS.md.'
-  - source: Harmonic degree bound
-    lean: PalomarIntrexagon.harmonic_degree
-    module: Solution
-    status: proved
-    note: 'Source implementation: Tame.harmonic_degree. Exact conventions: Challenge.lean and MATHEMATICS.md.'
+  status: Self-assessed, with machine verification; no independent human mathematical review recorded.
