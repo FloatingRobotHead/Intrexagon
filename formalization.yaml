@@ -21,8 +21,8 @@ project:
     | Four-point sections | For every nonzero normal, some plane meets the knot in at least four distinct points. (We can avoid any finite list of levels.) |
     | Superbridge bound | The component-count index over continuous ambient-isotopic representatives is at least three. |
     | Visual angle | A nonempty open ball off the knot has visual angle greater than 4π. (We removed the finite-curvature requirement.) |
-    | Six straight sticks | A nontrivial knot made of straight segments needs at least six segments. |
-    | Twelve rectilinear sticks | A nontrivial knot made of axis-parallel straight segments needs at least twelve segments, even with arbitrary real coordinates. |
+    | Six straight sticks | If straight segments together form exactly a nontrivial knot, at least six segments are needed. |
+    | Twelve rectilinear sticks | If axis-parallel straight segments together form exactly a nontrivial knot, at least twelve segments are needed, even with arbitrary real coordinates. |
     | Fáry’s projection inequality | One six-point sample has at least 4π turning in every specified linear plane projection. (We included oblique projections and the stated collapsed-edge cases.) |
     | Calvo’s obstruction | A continuous straight-edge motion from the chosen hexagon to its one-step cyclic shift or its reversal fixing the first vertex must lose embeddedness. (We generalized this to all nontrivial knots.) |
     | Rational degree bound | A common-denominator polynomial representation covering the knot except possibly one point has degree bound at least six. |
