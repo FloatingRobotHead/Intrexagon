@@ -27,7 +27,7 @@ The complete proof sources are included in this repository and grouped under `Pr
 
 ## Correspondence with the poster
 
-The following reference labels and links are carried over from the supplied interactive proof map. They give mathematical context; they are not axioms in the Lean proof. The corollaries take `A : IntrexagonTheorem` explicitly; their import closures exclude `Intrexagon.Universal`. `Poster.lean` supplies this premise using the main theorem.
+The following reference labels and links are carried over from the supplied interactive proof map. They compare statements in the literature with results proved here; their proofs are not used in these derivations. The corollaries take `A : IntrexagonTheorem` explicitly; their import closures exclude `Intrexagon.Universal`. `Poster.lean` supplies this premise using the main theorem.
 
 | Map | Result | Source theorem | Compared theorem |
 | --- | --- | --- | --- |
@@ -60,9 +60,9 @@ A single embedded trefoil hexagon witnesses the strict inequality. The same six 
 
 ### #02 Second hull
 
-A curve with a knotted inscribed polygon has nonempty second hull.
+CKKS proves hull nonemptiness when a curve has a knotted inscribed polygon. Intrexagon supplies that hypothesis for every nontrivial continuous knot; the corollary here is proved directly.
 
-The six chords form a knotted polygon inscribed in the original curve, exactly the hypothesis of the second-hull theorem.
+CKKS counts intersection components, with glancing contacts counted twice and a curve contained in the plane counted twice. This development uses the explicit alternating weak/strict `Wave` and `FourCuts` conditions. Tangential contacts may also count twice, but equivalence of the full conventions is not asserted.
 
 [CKKS, Main Theorem](https://arxiv.org/pdf/math/0204106#page=3).
 
@@ -118,15 +118,15 @@ Here the index takes an infimum over continuous representatives. Intrexagon is a
 
 Cantarella, Kuperberg, Kusner and Sullivan (CKKS) asked about positive volume. Petrunin and Stadler prove nonempty interior for polygonal knots in Theorem 8. Their Observation 10 describes inclusion under inscription.
 
-For the continuous knot, strict alternation of four out of six marks avoids ambiguity about tangencies. The four marks may vary with the plane.
+The result here gives nonempty interior for every nontrivial continuous knot under the stated `Wave`/`FourCuts` convention. Strict alternation of four out of six marks supplies the interior; those marks may vary with the plane. Petrunin–Stadler instead defines polygonal plane counts by the upper-semicontinuous extension from generic planes. These conventions should be kept explicit in comparing the conclusions.
 
 [Cantarella–Kuperberg–Kusner–Sullivan (CKKS), end of §3](https://arxiv.org/pdf/math/0204106#page=4); [Petrunin–Stadler, Thm. 8](https://arxiv.org/pdf/2203.15137v2#page=11); [Petrunin–Stadler, Obs. 10](https://arxiv.org/pdf/2203.15137v2#page=12).
 
 ### #10 Strict visual angle
 
-Cantarella, Kusner and Sullivan and the second-hull paper give a one-point bound of at least 4π under their respective hypotheses. Petrunin and Stadler’s polygonal interior result gives another starting point for the strict estimate.
+CKKS gives a point with visual angle at least 4π for a nontrivial knot of finite total curvature. CKS also controls the point's location outside an embedded thick tube.
 
-The sum for six marks exceeds 4π on a nonempty open set disjoint from the knot. No finite-curvature assumption is needed.
+Here one six-point sample gives visual angle greater than 4π throughout a nonempty open ball off any nontrivial continuous knot. No finite-curvature assumption is needed. The result does not assert CKS's outside-the-tube conclusion.
 
 [Cantarella–Kusner–Sullivan, Cor. 16](https://arxiv.org/pdf/math/0103224#page=16); [Thm. 18](https://arxiv.org/pdf/math/0103224#page=17); [CKKS, §4](https://arxiv.org/pdf/math/0204106#page=4).
 
