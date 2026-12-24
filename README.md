@@ -2,7 +2,14 @@
 
 For every nontrivial continuous knot in ℝ³, there exist six distinct points on the knot such that connecting them by straight segments in the order they appear, and closing the polygon, forms an inscribed hexagonal trefoil.
 
-**Authors:** Gabriel Aiden · Erez Aiden · Jason Cantarella · Dimos Gkountaroulis · Guy Nir · DeWitt Sumners
+**Authors:**
+
+- Gabriel Aiden
+- Erez Aiden
+- Jason Cantarella
+- Dimos Gkountaroulis
+- Guy Nir
+- DeWitt Sumners
 
 [![Six points on a knot — the Intrexagon proof map](docs/Intrexagon-Proof-Map.webp)](docs/Intrexagon-Proof-Map.pdf)
 
