@@ -25,10 +25,10 @@ All sixteen numbered poster corollaries are covered below, with related strength
 
 | Result | Consequence |
 | --- | --- |
-| [Alternating quadrisecant](Proof/Geometry/Crossings.lean) | Every nontrivial knot contains an inscribed trefoil hexagon with an alternating quadrisecant. The four intersection points lie on the hexagon's edges. |
 | [Fáry–Milnor](Proof/Geometry/Curvature.lean) | Total curvature is strictly greater than 4π. |
 | [Second hull](Proof/Geometry/Ball.lean) | Under the stated plane-contact convention, the second hull has nonempty interior and contains a nondegenerate closed segment. |
 | [Milnor’s six-point theorem](Proof/Geometry/Family.lean) | A nonempty open family of plane equations gives sections with at least six connected components, without a finite-crookedness assumption. |
+| [Alternating quadrisecant](Proof/Geometry/Crossings.lean) | Every nontrivial knot contains an inscribed trefoil hexagon with an alternating quadrisecant. The four intersection points lie on the hexagon's edges. |
 | [Crookedness bound](Proof/Geometry/Crooked.lean) | Every nonzero linear height has at least two local-maximum points; plateau points count separately. |
 | [Four-point sections](Proof/Geometry/FourLevels.lean) | For every nonzero normal, some plane meets the knot in at least four distinct points, avoiding any prescribed finite set of levels. |
 | [Superbridge bound](Proof/Geometry/Index.lean) | The component-count index over continuous ambient-isotopic representatives is at least three. |
