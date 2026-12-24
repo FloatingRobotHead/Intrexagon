@@ -31,7 +31,7 @@ statement and are verified with Lean and con-ron. The exact conventions are in
 | [Six straight sticks](Proof/Geometry/Sticks.lean) | A nontrivial knot made of straight segments needs at least six segments. |
 | [Twelve rectilinear sticks](Proof/Geometry/Lattice.lean) | A nontrivial knot made of axis-parallel straight segments needs at least twelve segments, even with arbitrary real coordinates. |
 | [Fáry’s projection inequality](Proof/Geometry/Projection.lean) | One six-point sample has at least 4π turning in every specified linear plane projection, with the stated collapsed-edge convention. |
-| [Calvo’s obstruction](Proof/Geometry/Calvo.lean) | With the edges kept straight, the chosen hexagon cannot move continuously to its one-step cyclic shift or its reversal fixing the first vertex without a collision. |
+| [Calvo’s obstruction](Proof/Geometry/Calvo.lean) | A continuous straight-edge motion from the chosen hexagon to its one-step cyclic shift or its reversal fixing the first vertex must lose embeddedness. |
 | [Rational degree bound](Proof/Geometry/Harmonic.lean) | A common-denominator polynomial representation covering the knot except possibly one point has degree bound at least six. |
 | [Harmonic degree bound](Proof/Geometry/Harmonic.lean) | A finite trigonometric representation covering the knot has highest frequency at least three. |
 
