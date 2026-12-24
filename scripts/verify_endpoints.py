@@ -7,6 +7,7 @@ Such a local check is not Palomar's protected mechanical preflight.
 """
 import argparse,hashlib,json,os,subprocess,time
 from pathlib import Path
+from project_layout import project_sources
 p=argparse.ArgumentParser(description=__doc__)
 p.add_argument('--no-sandbox',action='store_true')
 a=p.parse_args();root=Path(__file__).resolve().parents[1]
@@ -18,11 +19,10 @@ cfg['external_kernels']={'con-ron':['con-ron','--verified','--jobs=2']}
 objects=root/'.lake/palomar-check/objects'
 build=json.loads((objects.parent/'build.json').read_text())
 records={r['module']:r for r in build}
-for source in root.rglob('*.lean'):
- if {'.lake','.git'}.intersection(source.relative_to(root).parts):continue
- module=str(source.relative_to(root).with_suffix('')).replace('/','.')
+sources,_=project_sources(root)
+for module,source in sources.items():
  record=records.get(module)
- if record is None or record['exit']!=0 or record['source_sha256']!=hashlib.sha256(source.read_bytes()).hexdigest():
+ if record is None or record['exit']!=0 or record.get('source_file')!=source.relative_to(root).as_posix() or record['source_sha256']!=hashlib.sha256(source.read_bytes()).hexdigest():
   raise SystemExit(f'Fresh successful build required for {module}')
 env=os.environ.copy();env['LEAN_PATH']=str(objects)+os.pathsep+env.get('LEAN_PATH','')
 extras=['Quot','Quot.mk','Quot.lift','Quot.ind',*cfg['permitted_axioms'],'Nat.add','Nat.sub','Nat.mul','Nat.pow','Nat.gcd','Nat.div','Nat.mod','Nat.beq','Nat.ble','Nat.land','Nat.lor','Nat.xor','Nat.shiftLeft','Nat.shiftRight','String.ofList','Char.ofNat','List','eagerReduce','Nat','String','String.mk','Char','optParam','autoParam','semiOutParam','outParam']

@@ -8,6 +8,7 @@ Outputs and logs stay under .lake/palomar-check. No historical objects are used.
 from pathlib import Path
 import argparse, concurrent.futures, graphlib, hashlib, json, os, re
 import subprocess, time, tomllib
+from project_layout import project_sources
 
 root = Path(__file__).resolve().parents[1]
 heartbeats = tomllib.loads((root/'lakefile.toml').read_text())['leanOptions']['maxHeartbeats']
@@ -22,8 +23,7 @@ objects = dest / 'objects'
 logs = dest / 'logs'
 objects.mkdir(parents=True, exist_ok=True)
 logs.mkdir(parents=True, exist_ok=True)
-sources = {str(p.relative_to(root).with_suffix('')).replace('/', '.'): p
-           for p in root.rglob('*.lean') if '.lake' not in p.relative_to(root).parts}
+sources, source_directories = project_sources(root)
 graph = {m: [d for d in re.findall(r'^(?:public )?import\s+([\w.]+)', p.read_text(), re.M)
              if d in sources] for m, p in sources.items()}
 topo = graphlib.TopologicalSorter(graph)
@@ -43,12 +43,14 @@ def build(m):
     obj = objects / (m.replace('.', '/') + '.olean')
     obj.parent.mkdir(parents=True, exist_ok=True)
     signature = {'source_sha256': sha(source),
+                 'source_file': source.relative_to(root).as_posix(),
+                 'source_root': source_directories[m].relative_to(root).as_posix(),
                  'dependencies': {d: results[d]['olean_sha256'] for d in graph[m]}}
     old = cached.get(m, {})
     if (old.get('exit') == 0 and all(old.get(k) == v for k,v in signature.items())
             and obj.exists() and old.get('olean_sha256') == sha(obj)):
         return old
-    argv = ['lean', '-j4', f'-DmaxHeartbeats={heartbeats}', '-R', '.',
+    argv = ['lean', '-j4', f'-DmaxHeartbeats={heartbeats}', '-R', signature['source_root'],
             str(source.relative_to(root)), '-o', str(obj)]
     log = logs / (m + '.log')
     start = time.monotonic()

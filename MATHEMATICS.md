@@ -6,9 +6,9 @@ A knot is a continuous period-one map from ℝ to Euclidean three-space, injecti
 
 The conclusion chooses six strictly increasing parameters in `[0,1)`. Their consecutive chords, including the last-to-first chord, form an embedded polygon ambient isotopic to a standard (2,3) torus trefoil of either handedness. It does not assert that both handednesses occur. There is no tameness, smoothness, analyticity, rectifiability, or finite-curvature premise.
 
-`Intrexagon/Universal.lean` proves `Tame.universal_intrexagon`. `Solution.lean` constructs a `Tame.Knot` with exactly the same curve and fields as the standalone `PalomarIntrexagon.Knot`, then applies that theorem. The historical namespace is not an additional hypothesis.
+`Proof/Intrexagon/Universal.lean` proves `Tame.universal_intrexagon`. `Solution.lean` constructs a `Tame.Knot` with exactly the same curve and fields as the standalone `PalomarIntrexagon.Knot`, then applies that theorem. The historical namespace is not an additional hypothesis.
 
-The submission replaces the prior selected-corollary development with the supplied `Intrexagon-Lean.zip`. It retains the source's separate modules. `provenance/source-migration.json` records every source hash and the packaging transformation; compatibility changes are separately recorded there when necessary. The source of the theorem is included in this repository.
+The submission replaces the prior selected-corollary development with the supplied `Intrexagon-Lean.zip`. The source modules are grouped under `Proof/`, with their contents and Lean import names preserved. `provenance/source-migration.json` records every source hash and the packaging transformation; compatibility changes are separately recorded there when necessary. The source of the theorem is included in this repository.
 
 ## Conventions and scope
 

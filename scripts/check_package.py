@@ -2,10 +2,11 @@
 """Check source provenance, imports, statement selection, and Palomar file limits."""
 from pathlib import Path
 import hashlib,json,re,tomllib
+from project_layout import project_sources
 root=Path(__file__).resolve().parents[1]
 def digest(s):return hashlib.sha256(s).hexdigest()
 manifest=json.loads((root/'provenance/source-migration.json').read_text())
-sources={str(p.relative_to(root).with_suffix('')).replace('/','.'):p for p in root.rglob('*.lean') if not {'.lake','.git'}.intersection(p.relative_to(root).parts)}
+sources,_=project_sources(root)
 for p in sources.values():
  s=p.read_text()
  assert not p.is_symlink(),p
@@ -14,7 +15,7 @@ for p in sources.values():
  if p.name!='Challenge.lean':
   assert not re.search(r'\b(sorry|sorryAx|admit|native_decide|implemented_by|unsafe)\b|^\s*axiom\b',s,re.M),p
 for m in manifest['modules']:
- p=root/m['path'];s=p.read_text()
+ p=root/m.get('repository_path',m['path']);s=p.read_text()
  assert digest(p.read_bytes())==m['ported_sha256'],p
  for e in reversed(m.get('compatibility_edits',[])):
   assert s.count(e['new'])==e.get('count',1),(p,e)
@@ -50,6 +51,6 @@ def closure(m,seen=None):
 for name in ['Curvature','HullPoint','Family','Segment','Crooked','FourLevels','Index','Ball','Visual','Sticks','Lattice','Projection','Calvo','Harmonic']:
  assert 'Intrexagon.Universal' not in closure(name),name
 assert len(closure('Poster'))==1654
-roots=set(tomllib.loads((root/'lakefile.toml').read_text())['lean_lib'][0]['roots'])
-assert roots==set(sources)-{'Challenge','Solution'},roots.symmetric_difference(set(sources)-{'Challenge','Solution'})
+roots={name for lib in tomllib.loads((root/'lakefile.toml').read_text())['lean_lib'] for name in lib.get('roots',[lib['name']])}
+assert roots==set(sources),roots.symmetric_difference(sources)
 print(f'PASS: {len(sources)} Lean modules; {len(manifest["modules"])} source hashes reconstructed; 17 standalone endpoints; all file limits and corollary import boundaries satisfied.')

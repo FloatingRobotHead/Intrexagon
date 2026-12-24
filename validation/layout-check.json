@@ -1,0 +1,22 @@
+{
+  "previous_commit": "d1369dad6521fb2b3031b3a43213528ce37a0a3a",
+  "lean_source_files_unchanged": 1656,
+  "compiled_modules": 1656,
+  "root_file_count_before": 665,
+  "root_file_count_after": 14,
+  "exports": {
+    "Challenge": {
+      "bytes": 86331235,
+      "sha256": "f852430d4467e1ef30002fffd4900b4b3cb700ca4f297899ada5d78224e93972",
+      "matches_previously_verified_export": true,
+      "seconds": 10.349
+    },
+    "Solution": {
+      "bytes": 638359996,
+      "sha256": "dc880dc11297369de913966b99e39ee092ef04ae875424bfff726c63136862a7",
+      "matches_previously_verified_export": true,
+      "seconds": 48.02
+    }
+  },
+  "baseline_report": "validation/endpoints.json"
+}

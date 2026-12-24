@@ -1,20 +1,21 @@
 {
   "lean_version": "leanprover/lean4:v4.36.0",
-  "date": "2026-12-23",
   "compiled_modules": 1656,
   "failed_modules": 0,
   "source_snapshot_sha256": "5a77a582f05dede6217d3654a32d94d3206b91ad52e88a3d69b2577ddaa6d073",
-  "source_manifest_sha256": "704e0802b8bb167e3c26c9914a1c6eaf1d129669cf4c4f0bbe2c7a2bf4900b0d",
-  "build_records_sha256": "bd27f70740bb23b28a8f853a3c9d2130483c14e1a22afac0cef0afc7e2cdecf3",
-  "command": "lake env python3 scripts/rebuild.py --jobs 4 --resume",
+  "source_manifest_sha256": "d6f2a1fdfa3b66c9f86c79077d9e3dbf3e9a78fc8da991b9f429283a26417d67",
+  "build_records_sha256": "2ecc95b122f6503d8536ca4e5645767441f811eb4054804e4bc79ec564841263",
+  "command": "lake env python3 scripts/rebuild.py --jobs 4",
   "challenge_holes": 17,
   "proof_module_sorry_diagnostics": 0,
   "interfaces": [
     {
       "module": "Challenge",
       "exit": 0,
-      "seconds": 2.691,
+      "seconds": 6.804,
       "source_sha256": "a4c6223a8f4a5350ab6b1d0a5b69666257eab22651fce814a41d02b0bbc3d280",
+      "source_file": "Challenge.lean",
+      "source_root": ".",
       "dependencies": {},
       "olean_sha256": "fe435dea34fb1451c1eccabf63c4b5a79dbdbd1f5691a20fedbe98e3da05ff88",
       "log_sha256": "1c8b143dc9a0a33f5f62c177beeef21dedc7b948f1fc4c7ec07831892ff28a79"
@@ -22,8 +23,10 @@
     {
       "module": "Solution",
       "exit": 0,
-      "seconds": 2.416,
+      "seconds": 3.085,
       "source_sha256": "f9fa6baccd5f2e17c3c9c558544aa730aae4929b7f6c535a2799e93c0f47e2bb",
+      "source_file": "Solution.lean",
+      "source_root": ".",
       "dependencies": {
         "Poster": "b2b2766e40669521f7697b8960eb4431ebfd2ac8358e2d5598f5e647226c9db3"
       },
@@ -31,6 +34,6 @@
       "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     }
   ],
-  "source_validation": "All 1654 archive source hashes reconstructed after reversing documented module and compatibility edits.",
+  "source_validation": "All 1654 archive source hashes reconstructed; all 1656 Lean sources unchanged by directory reorganization.",
   "protected_workflow": "Not covered by this local build report."
 }

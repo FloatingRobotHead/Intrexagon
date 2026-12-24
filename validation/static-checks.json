@@ -10,5 +10,14 @@
   "json_schema": "passed",
   "comparator_config": "passed",
   "endpoints": 17,
-  "protected_workflow": "Not run by these local static checks."
+  "protected_workflow": "Not run by these local static checks.",
+  "module_resolution": {
+    "modules_checked": 1656,
+    "lake_source_roots": [
+      "Proof",
+      "Proof/Geometry",
+      "."
+    ],
+    "result": "All configured module names resolve to their intended source files."
+  }
 }
