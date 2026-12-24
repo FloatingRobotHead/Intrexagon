@@ -1,61 +1,55 @@
 #!/usr/bin/env python3
-"""Check module limits and reconstruct the preserved baseline source bodies."""
+"""Check source provenance, imports, statement selection, and Palomar file limits."""
 from pathlib import Path
-import hashlib,json,re
-
+import hashlib,json,re,tomllib
 root=Path(__file__).resolve().parents[1]
-manifest=json.loads((root/'provenance/module-migration.json').read_text())
-edits=json.loads((root/'provenance/compatibility-edits.json').read_text())
-sources=[p for p in root.rglob('*.lean') if not {'.lake','.git'}.intersection(p.relative_to(root).parts)]
-for p in sources:
-    assert not p.is_symlink(),p
-    s=p.read_text()
-    assert s.startswith('module\n'),p
-    assert len(s.splitlines())<=10000,p
+def digest(s):return hashlib.sha256(s).hexdigest()
+manifest=json.loads((root/'provenance/source-migration.json').read_text())
+sources={str(p.relative_to(root).with_suffix('')).replace('/','.'):p for p in root.rglob('*.lean') if not {'.lake','.git'}.intersection(p.relative_to(root).parts)}
+for p in sources.values():
+ s=p.read_text()
+ assert not p.is_symlink(),p
+ assert s.startswith('module\n'),p
+ assert len(s.splitlines())<=10000,p
+ if p.name!='Challenge.lean':
+  assert not re.search(r'\b(sorry|sorryAx|admit|native_decide|implemented_by|unsafe)\b|^\s*axiom\b',s,re.M),p
 for m in manifest['modules']:
-    p=root/(m['module'].replace('.','/')+'.lean')
-    s=p.read_text()
-    start=re.search(r'^/-! ## .+ -/\nsection\n',s,re.M).start()
-    body=s[start:-len('end\n')]
-    for edit in reversed(edits):
-        if edit['file']==str(p.relative_to(root)):
-            assert body.count(edit['new'])==1,(p,edit)
-            body=body.replace(edit['new'],edit['old'])
-    assert hashlib.sha256(body.encode()).hexdigest()==m['body_sha256'],p
-challenge=(root/'Challenge.lean').read_text()
-solution=(root/'Solution.lean').read_text()
-assert len(challenge.splitlines())<300 and len(challenge.encode())<32*1024
-assert all(x.startswith('Mathlib.') for x in re.findall(r'^public import (.+)$',challenge,re.M))
-# Statement equality for all six endpoints is checked by Lake Comparator.
-assert 'public import Intrexagon.Consequences.Bridge' in solution
-assert not re.search(r'\bsorry\b', solution)
-config=json.loads((root/'comparator.json').read_text())
-assert len(config['theorem_names']) == 6
-for p in (root/'Intrexagon').rglob('*.lean'):
-    assert not re.search(r'\b(sorry|sorryAx)\b',p.read_text()),p
-    assert not re.search(r'MO202487|not_homeomorphic_knot',p.read_text()),p
-assert not re.search(r'^.*\bimport Challenge\b',solution,re.M)
-print(f'PASS: {len(sources)} Lean files, maximum {max(len(p.read_text().splitlines()) for p in sources)} lines; original main-theorem source bodies match baseline after reversing {len(edits)} recorded compatibility edits.')
-
-port=json.loads((root/'provenance/eight-corollaries.json').read_text())
-assert len(port['modules'])==40
-for m in port['modules']:
-    p=root/m['target']
-    assert hashlib.sha256(p.read_bytes()).hexdigest()==m['ported_sha256'],p
-    original=p.read_text().removeprefix('module\n\n').removesuffix('\nend\n')
-    original=original.replace('\n@[expose] public section\n\nset_option backward.isDefEq.respectTransparency false\nset_option backward.defeqAttrib.useBackward true\n','',1)
-    for edit in port.get('visibility_edits',[])+port.get('documentation_edits',[]):
-        if edit['file']==m['target']:
-            assert original.count(edit['new'])==1,(p,edit)
-            original=original.replace(edit['new'],edit['old'])
-    original=re.sub(r'^public import (.+)$',lambda x:'import '+x[1].removeprefix('Intrexagon.Consequences.'),original,flags=re.M)
-    original=re.sub(r'\bIndependentIntrexagon\b','Tame',original)
-    original=re.sub(r'\bIndependentWeave\b','Weave',original)
-    original=re.sub(r'\bIndependentGeneralPosition\b','WeakSakuma',original)
-    assert hashlib.sha256(original.encode()).hexdigest()==m['source_sha256'],p
-    imports=re.findall(r'^public import (.+)$',p.read_text(),re.M)
-    assert all(i.startswith('Mathlib.') or (i.startswith('Intrexagon.Consequences.') and i!='Intrexagon.Consequences.Bridge') for i in imports),p
-    assert not re.search(r'\bTame\.(universal|Minor)|universal_certificate',p.read_text()),p
-assert challenge.count('  sorry')==6
-assert not list((root/'Intrexagon/Corollaries').glob('*.lean'))
-print('PASS: forty independent module hashes; six standalone endpoints; independent import boundary.')
+ p=root/m['path'];s=p.read_text()
+ assert digest(p.read_bytes())==m['ported_sha256'],p
+ for e in reversed(m.get('compatibility_edits',[])):
+  assert s.count(e['new'])==e.get('count',1),(p,e)
+  s=s.replace(e['new'],e['old'],e.get('count',1))
+ if m['converted']:
+  s=s.removeprefix('module\n\n').removesuffix('\nend\n')
+  wrapper='\n@[expose] public section\n\nset_option backward.isDefEq.respectTransparency false\nset_option backward.defeqAttrib.useBackward true\n'
+  assert s.count(wrapper)==1,p
+  s=s.replace(wrapper,'',1)
+  s=re.sub(r'^public import (.+)$',r'import \1',s,flags=re.M)
+ assert digest(s.encode())==m['source_sha256'],p
+challenge=(root/'Challenge.lean').read_text();solution=(root/'Solution.lean').read_text()
+assert len(challenge.splitlines())<=1000 and len(challenge.encode())<=100*1024
+assert all(x.startswith('Mathlib.') for x in re.findall(r'^(?:public )?import (\S+)',challenge,re.M))
+assert not re.search(r'^(?:public )?import Challenge\b',solution,re.M)
+config=json.loads((root/'comparator.json').read_text());assert len(config['theorem_names'])==17
+for n in config['theorem_names']:
+ name=n.split('.')[-1]
+ assert len(re.findall(r'^theorem '+name+r'\b',challenge,re.M))==1,n
+ assert len(re.findall(r'^theorem '+name+r'\b',solution,re.M))==1,n
+assert challenge.count('  sorry')==17
+assert config['permitted_axioms']==['propext','Quot.sound','Classical.choice']
+assert 'external_kernels' not in config and config['enable_nanoda'] is True
+graph={m:re.findall(r'^(?:public )?import (\S+)',p.read_text(),re.M) for m,p in sources.items()}
+for m,imports in graph.items():
+ for i in imports:assert i in sources or i.startswith(('Mathlib.','Init.','Lean.','Std.')) or i in {'Init','Lean','Std'},(m,i)
+def closure(m,seen=None):
+ seen=set() if seen is None else seen
+ if m in seen or m not in graph:return seen
+ seen.add(m)
+ for dep in graph[m]:closure(dep,seen)
+ return seen
+for name in ['Curvature','HullPoint','Family','Segment','Crooked','FourLevels','Index','Ball','Visual','Sticks','Lattice','Projection','Calvo','Harmonic']:
+ assert 'Intrexagon.Universal' not in closure(name),name
+assert len(closure('Poster'))==1654
+roots=set(tomllib.loads((root/'lakefile.toml').read_text())['lean_lib'][0]['roots'])
+assert roots==set(sources)-{'Challenge','Solution'},roots.symmetric_difference(set(sources)-{'Challenge','Solution'})
+print(f'PASS: {len(sources)} Lean modules; {len(manifest["modules"])} source hashes reconstructed; 17 standalone endpoints; all file limits and corollary import boundaries satisfied.')

@@ -3,16 +3,28 @@
   "solution_module": "Solution",
   "theorem_names": [
     "PalomarIntrexagon.universal_intrexagon",
-    "PalomarIntrexagon.Curvature.fary_milnor",
-    "PalomarIntrexagon.ClassicalKnots.second_hull",
-    "PalomarIntrexagon.ClassicalKnots.milnor_six_intersections",
-    "PalomarIntrexagon.ClassicalKnots.second_hull_segment",
-    "PalomarIntrexagon.ClassicalKnots.superbridge_lower"
+    "PalomarIntrexagon.fary_milnor",
+    "PalomarIntrexagon.second_hull",
+    "PalomarIntrexagon.milnor_six",
+    "PalomarIntrexagon.second_hull_segment",
+    "PalomarIntrexagon.crookedness",
+    "PalomarIntrexagon.four_sections",
+    "PalomarIntrexagon.open_six",
+    "PalomarIntrexagon.superbridge_lower",
+    "PalomarIntrexagon.solid_second_hull",
+    "PalomarIntrexagon.visual_angle",
+    "PalomarIntrexagon.six_sticks",
+    "PalomarIntrexagon.cubic_sticks",
+    "PalomarIntrexagon.fary_projection",
+    "PalomarIntrexagon.forced_collision",
+    "PalomarIntrexagon.rational_degree",
+    "PalomarIntrexagon.harmonic_degree"
   ],
   "definition_names": [],
   "permitted_axioms": [
     "propext",
     "Quot.sound",
     "Classical.choice"
-  ]
+  ],
+  "enable_nanoda": true
 }

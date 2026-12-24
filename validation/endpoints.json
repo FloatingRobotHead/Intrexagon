@@ -1,0 +1,44 @@
+{
+  "sandboxed": false,
+  "endpoints": [
+    "PalomarIntrexagon.universal_intrexagon",
+    "PalomarIntrexagon.fary_milnor",
+    "PalomarIntrexagon.second_hull",
+    "PalomarIntrexagon.milnor_six",
+    "PalomarIntrexagon.second_hull_segment",
+    "PalomarIntrexagon.crookedness",
+    "PalomarIntrexagon.four_sections",
+    "PalomarIntrexagon.open_six",
+    "PalomarIntrexagon.superbridge_lower",
+    "PalomarIntrexagon.solid_second_hull",
+    "PalomarIntrexagon.visual_angle",
+    "PalomarIntrexagon.six_sticks",
+    "PalomarIntrexagon.cubic_sticks",
+    "PalomarIntrexagon.fary_projection",
+    "PalomarIntrexagon.forced_collision",
+    "PalomarIntrexagon.rational_degree",
+    "PalomarIntrexagon.harmonic_degree"
+  ],
+  "exports": {
+    "Challenge": {
+      "bytes": 86331235,
+      "sha256": "f852430d4467e1ef30002fffd4900b4b3cb700ca4f297899ada5d78224e93972",
+      "seconds": 11.511
+    },
+    "Solution": {
+      "bytes": 638359996,
+      "sha256": "dc880dc11297369de913966b99e39ee092ef04ae875424bfff726c63136862a7",
+      "seconds": 50.396
+    }
+  },
+  "comparator_exit": 0,
+  "comparator_seconds": 604.031,
+  "date": "2026-12-23",
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "challenge_source_sha256": "a4c6223a8f4a5350ab6b1d0a5b69666257eab22651fce814a41d02b0bbc3d280",
+  "solution_source_sha256": "f9fa6baccd5f2e17c3c9c558544aa730aae4929b7f6c535a2799e93c0f47e2bb"
+}

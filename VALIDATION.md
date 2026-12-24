@@ -1,55 +1,43 @@
-# Verification of this package
+# Verification of the replacement package
 
-The package combines the all-knots Intrexagon theorem with five selected independent
-corollaries. `comparator.json` selects six endpoints. `Challenge.lean` imports
-only Mathlib and has six intentional proof holes; `Solution.lean` supplies the
-six proofs with no tameness hypothesis.
+This package uses the uploaded `Intrexagon-Lean.zip`, with a standalone statement interface for the universal Intrexagon theorem and all sixteen proof-map corollaries. Historical checks of the earlier selected-corollary package do not certify this replacement.
 
-The forty independent proof modules import only Mathlib and each other.
-`Intrexagon/Consequences/Bridge.lean` supplies their theorem premise using
-`Tame.universal_intrexagon`. The compiled dependency audit checks the independent
-library separately, including opaque theorem bodies, for placeholders, local
-axioms, unsafe declarations, and references to the main proof or its certificate.
+## Reproduce the checks
 
-`provenance/eight-corollaries.json` records the source archive, source hashes,
-module-system port, and visibility edits. The definitions and proof bodies are
-preserved. `scripts/check_package.py` checks the ported hashes and the original
-main-theorem migration: it reverses the recorded compatibility modifiers and
-compares its baseline source bodies byte-for-byte.
+Use Lean 4.36.0 and the dependencies pinned in `lake-manifest.json`.
 
-Every packaged Lean file uses the module system and has fewer than 10,000 lines.
-The standalone Challenge has fewer than 300 lines and 32 KiB.
+```sh
+lake update
+python3 scripts/check_package.py
+lake env python3 scripts/rebuild.py --jobs 4
+lake env python3 scripts/verify_endpoints.py
+```
+
+The source check reverses each recorded module and compatibility edit and compares every source hash against the uploaded archive. It also checks module headers, source-size limits, the independent Challenge imports, the seventeen selected endpoints, and the corollary import boundaries.
+
+The bounded rebuild compiles every submitted Lean module from source. It rejects proof modules whose compiler diagnostics report `sorry`; the seventeen intentional Challenge proof holes are allowed. Logs and source/dependency hashes are written under `.lake/palomar-check`. `--resume` reuses an object only when its recorded source and dependency hashes match.
+
+The endpoint check exports the selected declarations from the newly built objects, runs Comparator's statement and permitted-axiom checks and Lean kernel replay, and requires acceptance by `con-ron --verified`. Logs and export hashes are written under `.lake/endpoint-check`.
+
+If the host cannot create bubblewrap's network namespace, the endpoint script accepts `--no-sandbox` for local verification. This explicitly lacks the process isolation of the official workflow and is not a substitute for it. It does not relax axiom, statement, or kernel checks.
+
+A normal Lake build and protected comparison can also be run:
 
 ```sh
 lake build
-python3 scripts/check_package.py
-bash scripts/audit_corollaries.sh
 lake comparator
 ```
 
-For a fresh build of every source with bounded concurrency:
+## Status
 
-```sh
-lake env python3 scripts/rebuild.py --jobs 2
-```
+All 1,656 submitted Lean modules compile successfully with Lean 4.36.0. All seventeen selected statements pass Comparator, the permitted-axiom check, Lean kernel replay, and the verified con-ron kernel. The local endpoint check used `--no-sandbox` because this host cannot create bubblewrap network namespaces; the protected GitHub workflow is a separate check.
 
-The rebuild writes source and dependency hashes, timings and diagnostics under
-`.lake/palomar-check`. `validation/corollary-build.json` records source hashes
-and the endpoints from verification of the independent proof library. The
-current selection in `comparator.json` is a subset of those verified results.
+The upstream source, metadata/provenance, JSON-schema, and Comparator-configuration checks pass. All 1,654 original source hashes reconstruct after reversing the recorded conversion edits.
 
-Comparator checks all six statements, the permitted axioms, and replay in
-Lean's kernel. Independent replay uses con-leche and con-ron with `--verified`.
-The export/replay commands are in `scripts/verify_corollaries.py`; they use
-Lean's bundled `leanexport` and the configured endpoints.
+Evidence: [build summary](validation/local-build.json), [endpoint/export report](validation/endpoints.json), [Comparator log](validation/comparator.log), and [upstream static checks](validation/static-checks.json). Full rebuild logs remain reproducible under `.lake/palomar-check`.
 
-The `Palomar mechanical preflight` workflow invokes Palomar's complete protected
-verifier in `full` mode at a pinned pipeline commit. Consult its result for the
-exact submitted source commit. A local build is not a substitute for that
-workflow, and a workflow pass is not an editorial decision or registration.
-This document does not predeclare a pending run's outcome. No independent human
-referee report is asserted.
+## Palomar preflight
 
-Toolchain: Lean 4.36.0. Mathlib is pinned by the committed manifest to
-`fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. The only permitted axioms are
-`propext`, `Quot.sound`, and `Classical.choice`.
+`.github/workflows/palomar.yml` invokes the full protected Palomar verifier at pinned pipeline commit `da3848c7ad9afbcc0b500209447885d2578bd38a`. Its result applies to the exact source commit displayed in the workflow. A local pass is not an editorial decision or registry registration.
+
+The only permitted axioms are `propext`, `Quot.sound`, and `Classical.choice`. No independent human referee report is asserted.
