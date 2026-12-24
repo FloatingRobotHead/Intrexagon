@@ -30,14 +30,14 @@ project:
 
     **There are many more corollaries of the Intrexagon theorem.**
   authors:
-  - Gabriel Aiden
+  - Gabriel Galileo Aiden
   - Erez Aiden
   - Jason Cantarella
   - Dimos Goundaroulis
   - Guy Nir
   - De Witt L. Sumners
   responsible_maintainers:
-  - Gabriel Aiden
+  - Gabriel Galileo Aiden
   license: Apache-2.0
 classification:
   arxiv:
@@ -91,7 +91,7 @@ automation:
   methods:
   - method: agent
     tool_setup: OpenAI Codex assisted with Palomar packaging, proof integration, compilation, verification,
-      and documentation under Gabriel Aiden's direction.
+      and documentation under Gabriel Galileo Aiden's direction.
   notes: |-
     The initial concept came from a biological collaboration in which we investigated
     how frequently inscribed hexagonal trefoils appear in knots, with the goal of

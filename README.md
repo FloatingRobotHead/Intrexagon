@@ -4,7 +4,7 @@ For every nontrivial continuous knot in ℝ³, there exist six distinct points o
 
 **Authors:**
 
-- Gabriel Aiden
+- Gabriel Galileo Aiden
 - Erez Aiden
 - Jason Cantarella
 - Dimos Goundaroulis
