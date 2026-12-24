@@ -25,13 +25,13 @@ Related strengthenings are grouped under a single result.
 
 | Result | Consequence |
 | --- | --- |
-| [Strict Fáry–Milnor](Proof/Geometry/Curvature.lean) | Total curvature is strictly greater than 4π. |
+| [Fáry–Milnor](Proof/Geometry/Curvature.lean) | Total curvature is strictly greater than 4π. |
 | [Second hull](Proof/Geometry/Ball.lean) | Under the stated plane-contact convention, the second hull has nonempty interior and contains a nondegenerate closed segment. |
 | [Milnor’s six-point theorem](Proof/Geometry/Family.lean) | A nonempty open family of plane equations gives sections with at least six connected components, without a finite-crookedness assumption. |
 | [Crookedness bound](Proof/Geometry/Crooked.lean) | Every nonzero linear height has at least two local-maximum points; plateau points count separately. |
 | [Four-point sections](Proof/Geometry/FourLevels.lean) | For every nonzero normal, some plane meets the knot in at least four distinct points, avoiding any prescribed finite set of levels. |
 | [Superbridge bound](Proof/Geometry/Index.lean) | The component-count index over continuous ambient-isotopic representatives is at least three. |
-| [Strict visual angle](Proof/Geometry/Visual.lean) | A nonempty open ball off the knot has visual angle greater than 4π. |
+| [Visual angle](Proof/Geometry/Visual.lean) | A nonempty open ball off the knot has visual angle greater than 4π. |
 | [Six straight sticks](Proof/Geometry/Sticks.lean) | A cover by straight segments needs at least six segments. |
 | [Twelve rectilinear sticks](Proof/Geometry/Lattice.lean) | A cover by axis-parallel segments needs at least twelve segments, including with real coordinates. |
 | [Fáry’s projection inequality](Proof/Geometry/Projection.lean) | One six-point sample has at least 4π turning in every specified linear plane projection, with the stated collapsed-edge convention. |
