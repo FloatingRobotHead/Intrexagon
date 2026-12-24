@@ -2,9 +2,7 @@ version: v0.4
 project:
   name: The intrexagon theorem
   description: |-
-    For every nontrivial continuous knot in ℝ³, there exist six distinct points
-    on the knot such that connecting them by straight segments in cyclic order,
-    and closing the polygon, forms an inscribed hexagonal trefoil.
+    For every nontrivial continuous knot in ℝ³, there exist six distinct points on the knot such that connecting them by straight segments in the order they appear, and closing the polygon, forms an inscribed hexagonal trefoil.
 
     ## Corollaries
 
@@ -12,17 +10,17 @@ project:
     knots, as corollaries of the Intrexagon theorem. Their proofs use the theorem's
     statement and are verified with Lean and con-ron. The exact conventions are in
     Challenge.lean and MATHEMATICS.md.
-    Related strengthenings are grouped under a single result.
 
     | Result | Consequence |
     | --- | --- |
-    | Strict Fáry–Milnor | Total curvature is strictly greater than 4π. |
+    | Fáry–Milnor | Total curvature is strictly greater than 4π. |
     | Second hull | Under the stated plane-contact convention, the second hull has nonempty interior and contains a nondegenerate closed segment. |
     | Milnor’s six-point theorem | A nonempty open family of plane equations gives sections with at least six connected components, without a finite-crookedness assumption. |
+    | Alternating quadrisecant | Every nontrivial knot contains an inscribed trefoil hexagon with an alternating quadrisecant. The four intersection points lie on the hexagon's edges. |
     | Crookedness bound | Every nonzero linear height has at least two local-maximum points; plateau points count separately. |
     | Four-point sections | For every nonzero normal, some plane meets the knot in at least four distinct points, avoiding any prescribed finite set of levels. |
     | Superbridge bound | The component-count index over continuous ambient-isotopic representatives is at least three. |
-    | Strict visual angle | A nonempty open ball off the knot has visual angle greater than 4π. |
+    | Visual angle | A nonempty open ball off the knot has visual angle greater than 4π. |
     | Six straight sticks | A cover by straight segments needs at least six segments. |
     | Twelve rectilinear sticks | A cover by axis-parallel segments needs at least twelve segments, including with real coordinates. |
     | Fáry’s projection inequality | One six-point sample has at least 4π turning in every specified linear plane projection, with the stated collapsed-edge convention. |
@@ -160,6 +158,8 @@ status:
   scope: The universal Intrexagon theorem and all sixteen proof-map corollaries are selected as seventeen
     Comparator endpoints. All project-specific statement definitions are explicit in Challenge.lean. The
     complete proof sources are included in this repository.
+    The alternating-quadrisecant consequence combines the universal theorem with
+    Tame.Direct.cross_or_flip in Crossings; it is not a separate Comparator endpoint.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:
@@ -199,7 +199,8 @@ fidelity:
     conventions are explicit: alternating plane contacts for the second hull; connected section components
     for Milnor; distinct local-maximum points for crookedness; connected maximum components over continuous
     isotopic representatives for superbridge; a collapsed-edge convention for projections; common-denominator
-    and trigonometric image-cover hypotheses for degree bounds. These statements are not silently identified
+    and trigonometric image-cover hypotheses for degree bounds. The alternating quadrisecant meets
+    the inscribed hexagon, not necessarily the original knot. These statements are not silently identified
     with stronger or differently normalized classical definitions. See MATHEMATICS.md.'
 review:
   status: Self-assessed; local compilation and seventeen-endpoint verification passed; protected preflight is separate.
@@ -213,7 +214,7 @@ alignment:
     module: Solution
     status: proved
     note: Implementation applies Tame.universal_intrexagon; verification status is recorded separately.
-  - source: Strict Fáry–Milnor
+  - source: Fáry–Milnor
     lean: PalomarIntrexagon.fary_milnor
     module: Solution
     status: proved
@@ -259,7 +260,7 @@ alignment:
     status: proved
     note: 'Source implementation: Tame.Solid.solid_second_hull. Exact conventions: Challenge.lean and
       MATHEMATICS.md.'
-  - source: Strict visual angle
+  - source: Visual angle
     lean: PalomarIntrexagon.visual_angle
     module: Solution
     status: proved
