@@ -28,10 +28,10 @@ statement and are verified with Lean and con-ron. The exact conventions are in
 | [Four-point sections](Proof/Geometry/FourLevels.lean) | For every nonzero normal, some plane meets the knot in at least four distinct points, avoiding any prescribed finite set of levels. |
 | [Superbridge bound](Proof/Geometry/Index.lean) | The component-count index over continuous ambient-isotopic representatives is at least three. |
 | [Visual angle](Proof/Geometry/Visual.lean) | A nonempty open ball off the knot has visual angle greater than 4π. |
-| [Six straight sticks](Proof/Geometry/Sticks.lean) | If the knot image equals a finite union of closed straight segments, at least six segments are required. |
-| [Twelve rectilinear sticks](Proof/Geometry/Lattice.lean) | If the knot image equals a finite union of axis-parallel closed segments, at least twelve segments are required; coordinates may be real. |
+| [Six straight sticks](Proof/Geometry/Sticks.lean) | A nontrivial knot made of straight segments needs at least six segments. |
+| [Twelve rectilinear sticks](Proof/Geometry/Lattice.lean) | A nontrivial knot made of axis-parallel straight segments needs at least twelve segments, even with arbitrary real coordinates. |
 | [Fáry’s projection inequality](Proof/Geometry/Projection.lean) | One six-point sample has at least 4π turning in every specified linear plane projection, with the stated collapsed-edge convention. |
-| [Calvo’s obstruction](Proof/Geometry/Calvo.lean) | A continuous straight-edge motion from the chosen hexagon to its one-step cyclic shift or its reversal fixing the first vertex must lose embeddedness. |
+| [Calvo’s obstruction](Proof/Geometry/Calvo.lean) | With the edges kept straight, the chosen hexagon cannot move continuously to its one-step cyclic shift or its reversal fixing the first vertex without a collision. |
 | [Rational degree bound](Proof/Geometry/Harmonic.lean) | A common-denominator polynomial representation covering the knot except possibly one point has degree bound at least six. |
 | [Harmonic degree bound](Proof/Geometry/Harmonic.lean) | A finite trigonometric representation covering the knot has highest frequency at least three. |
 
