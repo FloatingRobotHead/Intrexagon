@@ -1,7 +1,5 @@
 name: Palomar mechanical preflight
 on:
-  push:
-    branches: [palomar/full-intrexagon]
   workflow_dispatch:
 permissions:
   contents: read
