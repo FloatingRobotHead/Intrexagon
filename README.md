@@ -17,7 +17,6 @@ The following results hold for all nontrivial knots, including wild
 knots, as corollaries of the Intrexagon theorem. Their proofs use the theorem's
 statement and are verified with Lean and con-ron. The exact conventions are in
 [Challenge.lean](Challenge.lean) and [MATHEMATICS.md](MATHEMATICS.md).
-All sixteen numbered poster corollaries are covered below, with related strengthenings grouped under a single result: second hull, solid second hull, and hull segment share one row; Milnor's six-point theorem and the open family of planes share another.
 
 | Result | Consequence |
 | --- | --- |
