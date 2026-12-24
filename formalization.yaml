@@ -62,22 +62,6 @@ sources:
     polygon for hull nonemptiness and finite total curvature in its visual-angle
     corollary. Here the continuous-knot results give interior and an open ball
     of visual angles greater than 4π. Contact conventions are compared in MATHEMATICS.md.
-- title: On the Minimum Ropelength of Knots and Links
-  authors: [Jason Cantarella, Robert B. Kusner, John M. Sullivan]
-  id: arXiv:math/0103224
-  relationship: other
-  note: >-
-    Visual-angle comparison. CKS gives a point with cone angle at least 4π,
-    including an outside-the-thick-tube conclusion. The open-ball result here
-    does not assert that tube-location conclusion.
-- title: Six proofs of the Fáry–Milnor theorem
-  authors: [Anton Petrunin, Stephan Stadler]
-  id: arXiv:2203.15137v2
-  relationship: other
-  note: >-
-    Theorem 8 gives second-hull interior for polygonal knots; Observation 10
-    gives inclusion under inscription. The result here concerns every nontrivial
-    continuous knot under the stated contact convention.
 - title: On the Total Curvature of Knots
   authors: [John W. Milnor]
   id: https://people.reed.edu/~ormsbyk/milnor-total-curvature.pdf
