@@ -17,21 +17,6 @@ For every nontrivial continuous knot in ℝ³, there exist six distinct points o
 
 ## Corollaries
 
-The poster describes both the geometry of the inscribed trefoil hexagon and its consequences for the original knot.
-
-### Geometry of the inscribed hexagon
-
-Every nontrivial continuous knot contains a trefoil hexagon with the following properties.
-
-| Result | Consequence |
-| --- | --- |
-| [Alternating quadrisecant](Proof/Geometry/Crossings.lean) | A straight line meets four edges at distinct points whose order along the hexagon alternates relative to their order along the line. These points lie on the hexagon's edges, not necessarily on the original knot. |
-| [Alternating plane](Proof/Geometry/Planes.lean) | A plane strictly separates the odd and even vertices. Small changes to the plane preserve the six alternating signs. |
-| [Triangle piercing](Proof/Geometry/Core.lean) | An edge pierces each consecutive triangle of vertices. No plane weakly separates two complementary triples of vertices. |
-| [Angles](Proof/Geometry/Simple.lean) and [orientation](Proof/Geometry/Calvo.lean) | The six interior angles sum to less than 2π. During continuous motion through embedded hexagons, every consecutive quadruple of vertices keeps its orientation. |
-
-### Consequences for the knot
-
 The following results hold for all nontrivial knots, including wild
 knots, as corollaries of the Intrexagon theorem. Their proofs use the theorem's
 statement and are verified with Lean and con-ron. The exact conventions are in
@@ -40,6 +25,7 @@ All sixteen numbered poster corollaries are covered below, with related strength
 
 | Result | Consequence |
 | --- | --- |
+| [Alternating quadrisecant](Proof/Geometry/Crossings.lean) | Every nontrivial knot contains an inscribed trefoil hexagon with an alternating quadrisecant. The four intersection points lie on the hexagon's edges. |
 | [Fáry–Milnor](Proof/Geometry/Curvature.lean) | Total curvature is strictly greater than 4π. |
 | [Second hull](Proof/Geometry/Ball.lean) | Under the stated plane-contact convention, the second hull has nonempty interior and contains a nondegenerate closed segment. |
 | [Milnor’s six-point theorem](Proof/Geometry/Family.lean) | A nonempty open family of plane equations gives sections with at least six connected components, without a finite-crookedness assumption. |
