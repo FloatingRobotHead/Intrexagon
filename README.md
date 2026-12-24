@@ -17,11 +17,26 @@ For every nontrivial continuous knot in ℝ³, there exist six distinct points o
 
 ## Corollaries
 
+The poster describes both the geometry of the inscribed trefoil hexagon and its consequences for the original knot.
+
+### Geometry of the inscribed hexagon
+
+Every nontrivial continuous knot contains a trefoil hexagon with the following properties.
+
+| Result | Consequence |
+| --- | --- |
+| [Alternating quadrisecant](Proof/Geometry/Crossings.lean) | A straight line meets four edges at distinct points whose order along the hexagon alternates relative to their order along the line. These points lie on the hexagon's edges, not necessarily on the original knot. |
+| [Alternating plane](Proof/Geometry/Planes.lean) | A plane strictly separates the odd and even vertices. Small changes to the plane preserve the six alternating signs. |
+| [Triangle piercing](Proof/Geometry/Core.lean) | An edge pierces each consecutive triangle of vertices. No plane weakly separates two complementary triples of vertices. |
+| [Angles](Proof/Geometry/Simple.lean) and [orientation](Proof/Geometry/Calvo.lean) | The six interior angles sum to less than 2π. During continuous motion through embedded hexagons, every consecutive quadruple of vertices keeps its orientation. |
+
+### Consequences for the knot
+
 The following results hold for all nontrivial knots, including wild
 knots, as corollaries of the Intrexagon theorem. Their proofs use the theorem's
 statement and are verified with Lean and con-ron. The exact conventions are in
 [Challenge.lean](Challenge.lean) and [MATHEMATICS.md](MATHEMATICS.md).
-Related strengthenings are grouped under a single result.
+All sixteen numbered poster corollaries are covered below, with related strengthenings grouped under a single result: second hull, solid second hull, and hull segment share one row; Milnor's six-point theorem and the open family of planes share another.
 
 | Result | Consequence |
 | --- | --- |
