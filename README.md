@@ -11,10 +11,6 @@ For every nontrivial continuous knot in ℝ³, there exist six distinct points o
 - Guy Nir
 - DeWitt Sumners
 
-![Six points on a knot — the Intrexagon proof map](docs/Intrexagon-Proof-Map.webp)
-
-**[Open the interactive poster](https://floatingrobothead.github.io/Intrexagon/Intrexagon-Proof-Map.html)**
-
 ## Corollaries
 
 The following results hold for all nontrivial knots, including wild
@@ -41,6 +37,10 @@ All sixteen numbered poster corollaries are covered below, with related strength
 | [Harmonic degree bound](Proof/Geometry/Harmonic.lean) | A finite trigonometric representation covering the knot has highest frequency at least three. |
 
 **There are many more corollaries of the Intrexagon theorem.**
+
+![Six points on a knot — the Intrexagon proof map](docs/Intrexagon-Proof-Map.webp)
+
+**[Open the interactive poster](https://floatingrobothead.github.io/Intrexagon/Intrexagon-Proof-Map.html)**
 
 ## Development and use of AI
 
