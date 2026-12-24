@@ -14,8 +14,8 @@ For every nontrivial continuous knot in ℝ³, there exist six distinct points o
 ## Corollaries
 
 The following results hold for all nontrivial knots, including wild
-knots, as corollaries of the Intrexagon theorem. Their proofs use the theorem's
-statement and are verified with Lean and con-ron. The exact conventions are in
+knots, as corollaries of the Intrexagon theorem. The corollaries are proved here from only the Intrexagon theorem.
+Their proofs are verified with Lean and con-ron. The exact conventions are in
 [Challenge.lean](Challenge.lean) and [MATHEMATICS.md](MATHEMATICS.md).
 
 | Result | Consequence |
