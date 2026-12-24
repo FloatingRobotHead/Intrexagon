@@ -14,17 +14,17 @@ project:
     | Result | Consequence |
     | --- | --- |
     | Fáry–Milnor | Total curvature is strictly greater than 4π. |
-    | Second hull | Under the stated plane-contact convention, the second hull has nonempty interior and contains a nondegenerate closed segment. (We extended the interior result to all nontrivial continuous knots.) |
+    | Second hull | Under the stated plane-contact convention, the second hull has nonempty interior and contains a nondegenerate closed segment. (We generalized this to all nontrivial knots.) |
     | Milnor’s six-point theorem | A nonempty open family of plane equations gives sections with at least six connected components. (We removed the finite-crookedness requirement.) |
     | Alternating quadrisecant | Every nontrivial knot contains an inscribed trefoil hexagon with an alternating quadrisecant. The four intersection points lie on the hexagon's edges. |
     | Crookedness bound | Every nonzero linear height has at least two local-maximum points; plateau points count separately. |
-    | Four-point sections | For every nonzero normal, some plane meets the knot in at least four distinct points. (We added the ability to avoid any prescribed finite set of levels.) |
+    | Four-point sections | For every nonzero normal, some plane meets the knot in at least four distinct points. (We can avoid any finite list of levels.) |
     | Superbridge bound | The component-count index over continuous ambient-isotopic representatives is at least three. |
-    | Visual angle | A nonempty open ball off the knot has visual angle greater than 4π. (We removed the finite-curvature requirement and strengthened ≥ 4π at one point to > 4π throughout an open ball.) |
+    | Visual angle | A nonempty open ball off the knot has visual angle greater than 4π. (We removed the finite-curvature requirement.) |
     | Six straight sticks | A nontrivial knot made of straight segments needs at least six segments. |
     | Twelve rectilinear sticks | A nontrivial knot made of axis-parallel straight segments needs at least twelve segments, even with arbitrary real coordinates. |
     | Fáry’s projection inequality | One six-point sample has at least 4π turning in every specified linear plane projection. (We included oblique projections and the stated collapsed-edge cases.) |
-    | Calvo’s obstruction | A continuous straight-edge motion from the chosen hexagon to its one-step cyclic shift or its reversal fixing the first vertex must lose embeddedness. (We showed that every nontrivial continuous knot contains a hexagon with this obstruction.) |
+    | Calvo’s obstruction | A continuous straight-edge motion from the chosen hexagon to its one-step cyclic shift or its reversal fixing the first vertex must lose embeddedness. (We generalized this to all nontrivial knots.) |
     | Rational degree bound | A common-denominator polynomial representation covering the knot except possibly one point has degree bound at least six. |
     | Harmonic degree bound | A finite trigonometric representation covering the knot has highest frequency at least three. |
 
