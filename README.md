@@ -11,11 +11,13 @@ For every nontrivial continuous knot in ℝ³, there exist six distinct points o
 - Guy Nir
 - DeWitt Sumners
 
-[![Six points on a knot — the Intrexagon proof map](docs/Intrexagon-Proof-Map.webp)](docs/Intrexagon-Proof-Map.pdf)
+![Six points on a knot — the Intrexagon proof map](docs/Intrexagon-Proof-Map.webp)
 
-[View the full-resolution poster](docs/Intrexagon-Proof-Map.webp) · [Read the PDF](docs/Intrexagon-Proof-Map.pdf) · [Download the interactive HTML](https://github.com/FloatingRobotHead/Intrexagon/raw/refs/heads/palomar/full-intrexagon/docs/Intrexagon-Proof-Map.html)
+[View the full-resolution poster](docs/Intrexagon-Proof-Map.webp) · [Read the PDF](docs/Intrexagon-Proof-Map.pdf)
 
-The interactive HTML opens locally in a browser: select a result to see its proof idea, Lean statement, and references. The poster's line counts describe the supplied source before module conversion.
+**[Download the interactive poster (HTML)](https://github.com/FloatingRobotHead/Intrexagon/raw/refs/heads/main/docs/Intrexagon-Proof-Map.html)**
+
+Open the downloaded HTML file in your browser, then select a result to explore its proof idea, Lean statement, and references.
 
 ## Corollaries
 
