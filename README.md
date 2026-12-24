@@ -12,26 +12,29 @@ The interactive HTML opens locally in a browser: select a result to see its proo
 
 ## Corollaries
 
-The submission interface contains the Intrexagon theorem and all sixteen results on the proof map. The statements use the explicit definitions in [Challenge.lean](Challenge.lean); their implementations apply the uploaded development in [Solution.lean](Solution.lean).
+The following sixteen results hold for all nontrivial knots, including wild
+knots, as corollaries of the Intrexagon theorem. Their proofs use the theorem's
+statement and are verified with Lean and con-ron. The exact conventions are in
+[Challenge.lean](Challenge.lean) and [MATHEMATICS.md](MATHEMATICS.md).
 
-| Map | Result | Conclusion |
-| --- | --- | --- |
-| #01 | [Strict Fáry–Milnor](Curvature.lean) | Total curvature is strictly greater than 4π. |
-| #02 | [Second hull](HullPoint.lean) | The second hull is nonempty. |
-| #03 | [Milnor’s six-point theorem](Family.lean) | Some plane section has at least six connected components, without a finite-crookedness assumption. |
-| #04 | [Hull segment](Segment.lean) | The second hull contains a segment of positive length. |
-| #05 | [Crookedness bound](Crooked.lean) | Every nonzero linear height has at least two local-maximum points; plateau points count separately. |
-| #06 | [Four-point sections](FourLevels.lean) | For every nonzero normal, some plane meets the knot in at least four distinct points, avoiding any prescribed finite set of levels. |
-| #07 | [Open family of planes](Family.lean) | One six-point sample gives six section components and at least three maximum components throughout a nonempty open family of plane equations. |
-| #08 | [Superbridge bound](Index.lean) | The component-count index over continuous ambient-isotopic representatives is at least three. |
-| #09 | [Solid second hull](Ball.lean) | The second hull has nonempty interior. |
-| #10 | [Strict visual angle](Visual.lean) | A nonempty open ball off the knot has visual angle greater than 4π. |
-| #11 | [Six straight sticks](Sticks.lean) | A cover by straight segments needs at least six segments. |
-| #12 | [Twelve rectilinear sticks](Lattice.lean) | A cover by axis-parallel segments needs at least twelve segments, including with real coordinates. |
-| #13 | [Fáry’s projection inequality](Projection.lean) | One six-point sample has at least 4π turning in every specified linear plane projection, with the stated collapsed-edge convention. |
-| #14 | [Calvo’s obstruction](Calvo.lean) | A continuous straight-edge motion to a cyclic shift or reversal of the chosen hexagon must lose embeddedness. |
-| #15 | [Rational degree bound](Harmonic.lean) | A common-denominator polynomial representation covering the knot except possibly one point has degree bound at least six. |
-| #16 | [Harmonic degree bound](Harmonic.lean) | A finite trigonometric representation covering the knot has highest frequency at least three. |
+| Result | Consequence |
+| --- | --- |
+| [Strict Fáry–Milnor](Curvature.lean) | Total curvature is strictly greater than 4π. |
+| [Second hull](HullPoint.lean) | The second hull is nonempty under the stated plane-contact convention. |
+| [Milnor’s six-point theorem](Family.lean) | Some plane section has at least six connected components, without a finite-crookedness assumption. |
+| [Second-hull segment](Segment.lean) | The second hull contains a nondegenerate closed segment. |
+| [Crookedness bound](Crooked.lean) | Every nonzero linear height has at least two local-maximum points; plateau points count separately. |
+| [Four-point sections](FourLevels.lean) | For every nonzero normal, some plane meets the knot in at least four distinct points, avoiding any prescribed finite set of levels. |
+| [Open family of planes](Family.lean) | A nonempty open family of plane equations gives six section components and at least three maximum components. |
+| [Superbridge bound](Index.lean) | The component-count index over continuous ambient-isotopic representatives is at least three. |
+| [Solid second hull](Ball.lean) | The second hull has nonempty interior. |
+| [Strict visual angle](Visual.lean) | A nonempty open ball off the knot has visual angle greater than 4π. |
+| [Six straight sticks](Sticks.lean) | A cover by straight segments needs at least six segments. |
+| [Twelve rectilinear sticks](Lattice.lean) | A cover by axis-parallel segments needs at least twelve segments, including with real coordinates. |
+| [Fáry’s projection inequality](Projection.lean) | One six-point sample has at least 4π turning in every specified linear plane projection, with the stated collapsed-edge convention. |
+| [Calvo’s obstruction](Calvo.lean) | A continuous straight-edge motion to a cyclic shift or reversal of the chosen hexagon must lose embeddedness. |
+| [Rational degree bound](Harmonic.lean) | A common-denominator polynomial representation covering the knot except possibly one point has degree bound at least six. |
+| [Harmonic degree bound](Harmonic.lean) | A finite trigonometric representation covering the knot has highest frequency at least three. |
 
 **There are many more corollaries of the Intrexagon theorem.**
 

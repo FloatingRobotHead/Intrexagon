@@ -1,17 +1,38 @@
 version: v0.4
 project:
   name: The intrexagon theorem
-  description: 'Every nontrivial continuous knot in three-dimensional Euclidean space contains six points
-    in cyclic order whose consecutive straight chords form an embedded trefoil of either handedness. No
-    additional regularity hypothesis is imposed.
+  description: |-
+    For every nontrivial continuous knot in ℝ³, there exist six distinct points
+    on the knot such that connecting them by straight segments in cyclic order,
+    and closing the polygon, forms an inscribed hexagonal trefoil.
 
+    ## Corollaries
 
-    The development includes sixteen corollaries: strict Fáry–Milnor, nonempty and solid second hulls,
-    a second-hull segment, six-component and four-point plane sections, an open family of plane equations
-    with section and maximum bounds, a local-maximum-point crookedness bound, a component-count superbridge
-    bound, strict visual angle, six straight sticks, twelve rectilinear sticks, a plane-projection turning
-    inequality, a relabelling obstruction, and rational and harmonic representation degree bounds. Challenge.lean
-    states the precise contact, maximum-counting, and representation conventions.'
+    The following sixteen results hold for all nontrivial knots, including wild
+    knots, as corollaries of the Intrexagon theorem. Their proofs use the theorem's
+    statement and are verified with Lean and con-ron. The exact conventions are in
+    Challenge.lean and MATHEMATICS.md.
+
+    | Result | Consequence |
+    | --- | --- |
+    | Strict Fáry–Milnor | Total curvature is strictly greater than 4π. |
+    | Second hull | The second hull is nonempty under the stated plane-contact convention. |
+    | Milnor’s six-point theorem | Some plane section has at least six connected components, without a finite-crookedness assumption. |
+    | Second-hull segment | The second hull contains a nondegenerate closed segment. |
+    | Crookedness bound | Every nonzero linear height has at least two local-maximum points; plateau points count separately. |
+    | Four-point sections | For every nonzero normal, some plane meets the knot in at least four distinct points, avoiding any prescribed finite set of levels. |
+    | Open family of planes | A nonempty open family of plane equations gives six section components and at least three maximum components. |
+    | Superbridge bound | The component-count index over continuous ambient-isotopic representatives is at least three. |
+    | Solid second hull | The second hull has nonempty interior. |
+    | Strict visual angle | A nonempty open ball off the knot has visual angle greater than 4π. |
+    | Six straight sticks | A cover by straight segments needs at least six segments. |
+    | Twelve rectilinear sticks | A cover by axis-parallel segments needs at least twelve segments, including with real coordinates. |
+    | Fáry’s projection inequality | One six-point sample has at least 4π turning in every specified linear plane projection, with the stated collapsed-edge convention. |
+    | Calvo’s obstruction | A continuous straight-edge motion to a cyclic shift or reversal of the chosen hexagon must lose embeddedness. |
+    | Rational degree bound | A common-denominator polynomial representation covering the knot except possibly one point has degree bound at least six. |
+    | Harmonic degree bound | A finite trigonometric representation covering the knot has highest frequency at least three. |
+
+    **There are many more corollaries of the Intrexagon theorem.**
   authors:
   - Gabriel Aiden
   - Erez Aiden
