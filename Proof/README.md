@@ -7,7 +7,7 @@ The supporting Lean modules are grouped here:
 | Folder | Contents |
 | --- | --- |
 | [Geometry](Geometry/) | Geometric and topological tools, trefoil geometry, and the sixteen corollaries. |
-| [Tame](Tame/) | Foundational knot definitions and the earlier stages used by the full proof. The namespace name does not impose a hypothesis on the final theorem. |
+| [Foundations](Tame/) | Knot definitions and foundational lemmas used in the universal proof. |
 | [Intrexagon](Intrexagon/) | The universal proof, ending at [Universal.lean](Intrexagon/Universal.lean). |
 
 For the corollaries, useful starting points are [Curvature.lean](Geometry/Curvature.lean), [HullPoint.lean](Geometry/HullPoint.lean), [Family.lean](Geometry/Family.lean), and [the full result list](../README.md#corollaries).

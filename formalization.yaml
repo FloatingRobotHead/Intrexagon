@@ -51,7 +51,7 @@ sources:
 - title: The Intrexagon theorem
   type: original-proof
   relationship: other
-  note: The uploaded Lean development presents the universal Intrexagon theorem and sixteen formal corollary statements,
+  note: The Lean development presents the universal Intrexagon theorem and sixteen formal corollary statements,
     with explicit conventions. The corollaries recover or extend classical conclusions discussed in the
     proof-map references; originality is not claimed for each classical bound.
 - title: Inscribed Trefoil Knots
@@ -159,7 +159,7 @@ sources:
 status:
   scope: The universal Intrexagon theorem and all sixteen proof-map corollaries are selected as seventeen
     Comparator endpoints. All project-specific statement definitions are explicit in Challenge.lean. The
-    proof sources are the supplied Intrexagon-Lean.zip after recorded module and compatibility conversion.
+    complete proof sources are included in this repository.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:
@@ -203,10 +203,8 @@ fidelity:
     with stronger or differently normalized classical definitions. See MATHEMATICS.md.'
 review:
   status: Self-assessed; local compilation and seventeen-endpoint verification passed; protected preflight is separate.
-  notes: Source inspection and statement-to-implementation checks are part of this migration. Historical
-    verification of the earlier selected-corollary package does not certify this replacement. Current
-    reproducible checks and results are recorded in VALIDATION.md. No independent human mathematical review
-    is recorded.
+  notes: Source inspection, statement-to-implementation checks, and reproducible verification results
+    are recorded in VALIDATION.md. No independent human mathematical review is recorded.
 alignment:
   namespace: PalomarIntrexagon
   statements:

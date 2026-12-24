@@ -42,12 +42,10 @@ The supporting proof is organized in [Proof/](Proof/README.md), with folders for
 
 - [Challenge.lean](Challenge.lean): standalone definitions and the seventeen statements of record, importing only Mathlib.
 - [Solution.lean](Solution.lean): proofs of those same statements from the development.
-- [Poster.lean](Poster.lean): entry point for the uploaded theorem and corollaries.
+- [Poster.lean](Poster.lean): entry point for the theorem and corollaries.
 - [MATHEMATICS.md](MATHEMATICS.md): conventions, source correspondence, and literature context.
-- [VALIDATION.md](VALIDATION.md): reproducible checks and the status of this replacement package.
+- [VALIDATION.md](VALIDATION.md): reproducible checks and verification results.
 - [formalization.yaml](formalization.yaml): authorship, provenance, and automation disclosure.
-
-The historical `Tame` namespace does not impose a tameness hypothesis. The main theorem covers continuous knots without additional regularity assumptions.
 
 ## Development and use of AI
 

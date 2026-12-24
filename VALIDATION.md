@@ -1,6 +1,6 @@
-# Verification of the replacement package
+# Verification
 
-This package uses the uploaded `Intrexagon-Lean.zip`, with a standalone statement interface for the universal Intrexagon theorem and all sixteen proof-map corollaries. Historical checks of the earlier selected-corollary package do not certify this replacement.
+The standalone statement interface covers the universal Intrexagon theorem and all sixteen proof-map corollaries. The checks below verify the submitted development.
 
 ## Reproduce the checks
 
