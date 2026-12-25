@@ -1,47 +1,57 @@
 version: v0.4
 project:
-  name: The intrexagon theorem
+  name: All nontrivial knots contain an inscribed hexagonal trefoil
   description: |-
-    For every nontrivial continuous knot in ℝ³, there exist six distinct points on the knot such that connecting them by straight segments in the order they appear, and closing the polygon, forms an inscribed hexagonal trefoil.
+    All nontrivial knots contain an inscribed hexagonal trefoil.
 
-    ## Corollaries
+    Put another way, for any nontrivial knot, we can choose six vertices on the knot such that connecting them by straight segments in the order they appear along the knot forms a hexagonal trefoil.
 
-    The corollaries are proved here from only the Intrexagon theorem.
+    The following corollaries are proved from the Intrexagon theorem:
 
-    Their proofs are verified with Lean and con-ron. The exact conventions are in
-    [Challenge.lean](https://github.com/FloatingRobotHead/Intrexagon/blob/main/Challenge.lean) and [MATHEMATICS.md](https://github.com/FloatingRobotHead/Intrexagon/blob/main/MATHEMATICS.md).
+    Fáry–Milnor theorem: Total curvature is strictly greater than 4π.
 
-    | Result | Consequence |
-    | --- | --- |
-    | Fáry–Milnor | Total curvature is strictly greater than 4π. |
-    | Second hull | Under the stated plane-contact convention, the second hull has nonempty interior and contains a nondegenerate closed segment. (We generalized this to all nontrivial knots.) |
-    | Milnor’s six-point theorem | A nonempty open family of plane equations gives sections with at least six connected components. (We removed the finite-crookedness requirement.) |
-    | Alternating quadrisecant | Every nontrivial knot contains an inscribed trefoil hexagon with an alternating quadrisecant. The four intersection points lie on the hexagon's edges. |
-    | Crookedness bound | Every nonzero linear height has at least two local-maximum points; plateau points count separately. |
-    | Four-point sections | For every nonzero normal, some plane meets the knot in at least four distinct points. (We can avoid any finite list of levels.) |
-    | Superbridge bound | The component-count index over continuous ambient-isotopic representatives is at least three. |
-    | Visual angle | A nonempty open ball off the knot has visual angle greater than 4π. (We removed the finite-curvature requirement.) |
-    | Six straight sticks | If straight segments together form exactly a nontrivial knot, at least six segments are needed. |
-    | Twelve rectilinear sticks | If axis-parallel straight segments together form exactly a nontrivial knot, at least twelve segments are needed, even with arbitrary real coordinates. |
-    | Fáry’s projection inequality | One six-point sample has at least 4π turning in every specified linear plane projection. (We included oblique projections and the stated collapsed-edge cases.) |
-    | Calvo’s obstruction | A continuous straight-edge motion from the chosen hexagon to its one-step cyclic shift or its reversal fixing the first vertex must lose embeddedness. (We generalized this to all nontrivial knots.) |
-    | Rational degree bound | A common-denominator polynomial representation covering the knot except possibly one point has degree bound at least six. |
-    | Harmonic degree bound | A finite trigonometric representation covering the knot has highest frequency at least three. |
+    Second hull theorem: Under the stated plane-contact convention, the second hull has nonempty interior and contains a nondegenerate closed segment. (We generalized this to all nontrivial knots.)
 
-    **There are many more corollaries of the Intrexagon theorem.**
+    Milnor’s six-point theorem: A nonempty open family of plane equations gives sections with at least six connected components. (We removed the finite-crookedness requirement.)
+
+    Alternating quadrisecant: Every nontrivial knot contains an inscribed trefoil hexagon with an alternating quadrisecant. The four intersection points lie on the hexagon’s edges.
+
+    Crookedness bound: Every nonzero linear height has at least two local-maximum points; plateau points count separately.
+
+    Four-point sections: For every nonzero normal, some plane meets the knot in at least four distinct points. (We can avoid any finite list of levels.)
+
+    Superbridge bound: The component-count index over continuous ambient-isotopic representatives is at least three.
+
+    Visual angle: A nonempty open ball off the knot has visual angle greater than 4π. (We removed the finite-curvature requirement.)
+
+    Six straight sticks: If straight segments together form exactly a nontrivial knot, at least six segments are needed.
+
+    Twelve rectilinear sticks: If axis-parallel straight segments together form exactly a nontrivial knot, at least twelve segments are needed, even with arbitrary real coordinates.
+
+    Fáry’s projection inequality: One six-point sample has at least 4π turning in every specified linear plane projection. (We included oblique projections and the stated collapsed-edge cases.)
+
+    Calvo’s obstruction: A continuous straight-edge motion from the chosen hexagon to its one-step cyclic shift or its reversal fixing the first vertex must lose embeddedness. (We generalized this to all nontrivial knots.)
+
+    Rational degree bound: A common-denominator polynomial representation covering the knot except possibly one point has degree bound at least six.
+
+    Harmonic degree bound: A finite trigonometric representation covering the knot has highest frequency at least three.
+
+    There are many more corollaries of the Intrexagon theorem.
   authors:
   - Gabriel Galileo Aiden
   - Erez Aiden
   - Jason Cantarella
-  - Dimos Goundaroulis
+  - Dimos Gkountaroulis
   - Guy Nir
-  - De Witt L. Sumners
+  - DeWitt Sumners
   responsible_maintainers:
   - Gabriel Galileo Aiden
   license: Apache-2.0
 classification:
   arxiv:
   - math.GT
+  msc2020:
+  - "57K10"
 sources:
 - title: The Intrexagon theorem
   type: original-proof

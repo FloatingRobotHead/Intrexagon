@@ -7,9 +7,9 @@ For every nontrivial continuous knot in ℝ³, there exist six distinct points o
 - Gabriel Galileo Aiden
 - Erez Aiden
 - Jason Cantarella
-- Dimos Goundaroulis
+- Dimos Gkountaroulis
 - Guy Nir
-- De Witt L. Sumners
+- DeWitt Sumners
 
 ## Corollaries
 
@@ -20,10 +20,10 @@ Their proofs are verified with Lean and con-ron. The exact conventions are in
 
 | Result | Consequence |
 | --- | --- |
-| Fáry–Milnor | Total curvature is strictly greater than 4π. |
-| Second hull | Under the stated plane-contact convention, the second hull has nonempty interior and contains a nondegenerate closed segment. (We generalized this to all nontrivial knots.) |
+| Fáry–Milnor theorem | Total curvature is strictly greater than 4π. |
+| Second hull theorem | Under the stated plane-contact convention, the second hull has nonempty interior and contains a nondegenerate closed segment. (We generalized this to all nontrivial knots.) |
 | Milnor’s six-point theorem | A nonempty open family of plane equations gives sections with at least six connected components. (We removed the finite-crookedness requirement.) |
-| Alternating quadrisecant | Every nontrivial knot contains an inscribed trefoil hexagon with an alternating quadrisecant. The four intersection points lie on the hexagon's edges. |
+| Alternating quadrisecant | Every nontrivial knot contains an inscribed trefoil hexagon with an alternating quadrisecant. The four intersection points lie on the hexagon’s edges. |
 | Crookedness bound | Every nonzero linear height has at least two local-maximum points; plateau points count separately. |
 | Four-point sections | For every nonzero normal, some plane meets the knot in at least four distinct points. (We can avoid any finite list of levels.) |
 | Superbridge bound | The component-count index over continuous ambient-isotopic representatives is at least three. |
